@@ -1,0 +1,34 @@
+{
+  "makeA": "Holden",
+  "makeB": "Ford",
+  "eyebrow": "V8 Sedans · 2002 manuals",
+  "a": "VY SS",
+  "b": "BA XR8",
+  "hook": "2002. Ford dropped a quad-cam Boss 5.4 with 25 kW more than the SS. Holden answered with a six-speed and a cheaper sticker.",
+  "cta": "VY SS or BA XR8? Pick a side 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "5.7 V8 (Gen III)", "b": "5.4 V8 (Boss 260)", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "235 kW", "b": "260 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "465 Nm", "b": "500 Nm", "m": "high" },
+    { "g": "On the road", "l": "Gearbox", "a": "6-speed manual", "b": "5-speed manual", "m": "none" },
+    { "g": "On the road", "l": "Fuel city (L/100km)", "a": "13.0", "b": "12.5", "m": "low" },
+    { "g": "The wallet", "l": "Price new", "a": "$49,490", "b": "$50,130", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Pushrod vs quad-cam",
+      "a": "Simple two-valve LS-family V8, an extra gear and $640 less. The aftermarket never stopped loving it.",
+      "b": "All-alloy, 32-valve Boss 260 so big it needed a bonnet bulge. 25 kW and 35 Nm up on the SS.",
+      "take": "Ford won the spec sheet in 2002. Holden kept the cheaper ticket."
+    }
+  ],
+  "_sources": [
+    "carsales 'Holden Commodore 2002 SS Pricing & Specifications' (2002 Holden Commodore SS VY Manual) https://www.carsales.com.au/research/holden/commodore/2002/ss/ff63ebba-ce24-4d78-99b4-2faf18f08ad6 : 5.7 L GEN III V8, 235 kW @ 5200 rpm, 465 Nm @ 4400 rpm, 6-speed manual, $49,490 price new, 13.0 L/100km city / 7.4 highway",
+    "GoAuto 'First drive: Commodore Evo V' (11 Sep 2002): VY SS 235 kW / 465 Nm",
+    "carsales 'Ford Falcon 2002 XR8 Pricing & Specifications' (2002 Ford Falcon XR8 BA Manual) https://www.carsales.com.au/research/ford/falcon/2002/xr8/fad86616-a657-4df8-8269-4f98cd70bc7f/ : 5.4 L Boss 260 V8, 260 kW @ 5250 rpm, 500 Nm @ 4250 rpm, 5-speed manual, $50,130 price new, 12.5 L/100km city / 9.0 highway",
+    "GoAuto 'First drive: XR8 now shares the throne' (27 Jan 2003): BA XR8 260 kW / 500 Nm, quad-cam 32-valve, sedan manual $50,130 / auto $51,050",
+    "GoAuto 'New Falcon: XR8 bulges with power' (4 Sep 2002): all-alloy 5.4 V8 needed a bonnet bulge",
+    "No combined fuel figure published for either; city cycle figures used. Kerb weight dropped (BA XR8 sources disagree: 1740 vs 1795 kg). 0-100 dropped (no like-for-like figure)."
+  ]
+}

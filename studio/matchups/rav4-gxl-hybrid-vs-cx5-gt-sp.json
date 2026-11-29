@@ -1,0 +1,34 @@
+{
+  "makeA": "Toyota",
+  "makeB": "Mazda",
+  "eyebrow": "Mid-size SUVs · 2026 AWD",
+  "a": "RAV4 GXL Hybrid",
+  "b": "CX-5 G25 GT SP",
+  "hook": "Both all-new. $650 apart. Toyota went hybrid-only, Mazda stuck with petrol. Australia's favourite SUV fight.",
+  "cta": "RAV4 or CX-5? Pick one 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Powertrain", "a": "2.5 hybrid", "b": "2.5 petrol", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "143 kW", "b": "132 kW", "m": "high" },
+    { "g": "Family duty", "l": "Fuel (L/100km)", "a": "4.6", "b": "7.4", "m": "low" },
+    { "g": "Family duty", "l": "Towing (braked)", "a": "1,500 kg", "b": "1,800 kg", "m": "high" },
+    { "g": "Family duty", "l": "Weight (kerb)", "a": "1,675 kg", "b": "1,720 kg", "m": "low" },
+    { "g": "The wallet", "l": "Price (+ORC)", "a": "$52,340", "b": "$52,990", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Sipper vs tower",
+      "a": "Uses 2.8 L/100km less fuel, makes more power and costs a bit less.",
+      "b": "Tows 300 kg more, no hybrid battery, and that Mazda cabin.",
+      "take": "Commuters pick the RAV4. Caravan owners might not."
+    }
+  ],
+  "_sources": [
+    "CarExpert '2026 Toyota RAV4 hybrid review': GXL AWD 2.5L 4cyl petrol-electric, 143 kW system output, $52,340 before on-roads, 1500 kg braked towing",
+    "CarExpert '2026 Toyota RAV4 price and specs': GXL AWD $52,340, 143 kW",
+    "CarExpert 'Toyota RAV4 GXL (2026) price & specs' https://www.carexpert.com.au/toyota/rav4/2026-gxl-2-5l-suv-4x4-petrol-automatic-js5w8s5520251111 : 4.6 L/100km combined, 1675 kg kerb, 1500 kg braked towing",
+    "CarExpert 'Mazda CX-5 GT SP (2026) price & specs' (released 4 Jul 2026) https://www.carexpert.com.au/mazda/cx-5/2026-gt-sp-2-5l-suv-4x4-petrol-automatic-jskf5ag820260709 : $52,990 before on-roads, 1800 kg braked towing, kerb 1720 kg",
+    "CarExpert '2026 Mazda CX-5 priced for Australia' + carsales 'Mazda CX-5 2026 G25 GT SP Pricing & Specifications': 2.5L NA 4cyl, 132 kW @ 6000 rpm (91 RON), 7.4 L/100km combined; launch price was $51,990",
+    "Torque dropped (Toyota publishes no combined system torque). Boot dropped (RAV4 705 L not confirmed for GXL). 0-100 dropped (no figure published for new CX-5)."
+  ]
+}

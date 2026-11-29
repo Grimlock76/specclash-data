@@ -7,68 +7,8 @@ X-WR-CALNAME:Spec Clash posts
 X-WR-TIMEZONE:Australia/Perth
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:raptor-vs-hilux-gr-sport@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
-DTSTART:20261103T094000Z
-DTEND:20261103T095500Z
-SUMMARY:Post TikTok: Ranger Raptor vs HiLux GR Sport
-DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
- on:\n$90k petrol V6 Raptor vs the $74k diesel GR Sport. One wins on grunt
- \, one wins on the tow bar. Which one's in your driveway? 👇\n#rangerrapt
- or #hilux #grsport #ute #4x4australia #carsoftiktok #specclash\n\nSound i
- deas:\n- Search 'phonk' in TikTok sounds and pick one from the trending r
- ow\n- Search 'ute' or '4x4' for something outback-y\n- Any trending sound
-  from your For You page right now (trending beats niche for reach)
-URL:https://spec-clash.vercel.app/queue/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Post Ranger Raptor vs HiLux GR Sport in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ve-ss-vs-fg-xr6-turbo@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
-DTSTART:20261105T105000Z
-DTEND:20261105T110500Z
-SUMMARY:Post TikTok: VE SS vs FG XR6 Turbo
-DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
- on:\nSame 270 kW\, just $300 apart new. V8 or Barra? There's no wrong ans
- wer... but there is a right one 😏 LS or Barra?\n#commodore #falcon #xr6t
- urbo #barra #holdenvsford #aussiecars #specclash\n\nSound ideas:\n- Searc
- h 'V8 sound' or 'Barra' for a real engine note under the music\n- Search 
- 'phonk drift' and pick a trending one\n- A trending Aussie meme sound to 
- lean into the Holden vs Ford war
-URL:https://spec-clash.vercel.app/queue/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Post VE SS vs FG XR6 Turbo in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:w1-vs-gtf-351@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
-DTSTART:20261107T091500Z
-DTEND:20261107T093000Z
-SUMMARY:Post TikTok: HSV GTSR W1 vs FPV GT F 351
-DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
- on:\nThe final hero cars. 474 kW LS9 vs FPV's last GT. Only one goes in t
- he shed 👇 (full clash\, stick around for the mod-ability round)\n#hsv #g
- tsrw1 #fpv #gtf #aussiemuscle #carsoftiktok #specclash\n\nSound ideas:\n-
-  Something cinematic: search 'epic orchestral' or 'trailer'\n- Search 'LS
- 9' or 'supercharger whine'\n- A slower trending sound\, since this one's 
- the long full clash (about 2 min)
-URL:https://spec-clash.vercel.app/queue/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Post HSV GTSR W1 vs FPV GT F 351 in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ranger-phev-vs-shark-6-performance@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261110T102500Z
 DTEND:20261110T104000Z
 SUMMARY:Post TikTok: Ranger PHEV Wildtrak vs Shark 6 Performance
@@ -89,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wrx-sti-vs-evo-x-final-edition@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261112T093500Z
 DTEND:20261112T095000Z
 SUMMARY:Post TikTok: WRX STI vs Lancer Evo X Final Edition
@@ -109,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gts-e3-vs-fpv-gt-rspec@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261114T100500Z
 DTEND:20261114T102000Z
 SUMMARY:Post TikTok: HSV GTS (E3) vs FPV GT R-SPEC
@@ -128,7 +68,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prado-gxl-vs-everest-sport-v6@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261117T101000Z
 DTEND:20261117T102500Z
 SUMMARY:Post TikTok: Prado 250 GXL vs Everest Sport V6
@@ -148,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nissan-z-vs-gr-supra-gts@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261119T092500Z
 DTEND:20261119T094000Z
 SUMMARY:Post TikTok: Nissan Z vs GR Supra GTS
@@ -167,7 +107,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:xr8-sprint-vs-clubsport-r8-lsa@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261121T104500Z
 DTEND:20261121T110000Z
 SUMMARY:Post TikTok: Falcon XR8 Sprint vs HSV Clubsport R8 LSA
@@ -187,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tasman-xpro-vs-ranger-wildtrak@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261124T095000Z
 DTEND:20261124T100500Z
 SUMMARY:Post TikTok: Kia Tasman X-Pro vs Ranger Wildtrak
@@ -208,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:civic-type-r-vs-gr-corolla@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261126T103500Z
 DTEND:20261126T105000Z
 SUMMARY:Post TikTok: Civic Type R vs GR Corolla GTS
@@ -228,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vz-ss-vs-bf-xr8@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261128T092000Z
 DTEND:20261128T093500Z
 SUMMARY:Post TikTok: VZ Commodore SS vs BF Falcon XR8
@@ -248,7 +188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:triton-gsr-vs-hilux-sr5@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261201T095500Z
 DTEND:20261201T101000Z
 SUMMARY:Post TikTok: Triton GSR vs HiLux SR5
@@ -269,7 +209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mx5-gt-sp-vs-gr86-gts@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261203T104000Z
 DTEND:20261203T105500Z
 SUMMARY:Post TikTok: Mazda MX-5 GT SP vs Toyota GR86 GTS
@@ -288,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ve-ss-vs-fg-xr8@spec-clash.vercel.app
-DTSTAMP:20261122T001425Z
+DTSTAMP:20261129T002852Z
 DTSTART:20261205T091000Z
 DTEND:20261205T092500Z
 SUMMARY:Post TikTok: VE Commodore SS vs FG Falcon XR8
@@ -303,6 +243,65 @@ URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Post VE Commodore SS vs FG Falcon XR8 in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rav4-gxl-hybrid-vs-cx5-gt-sp@spec-clash.vercel.app
+DTSTAMP:20261129T002852Z
+DTSTART:20261208T101500Z
+DTEND:20261208T103000Z
+SUMMARY:Post TikTok: Toyota RAV4 GXL Hybrid vs Mazda CX-5 GT SP
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nBoth brand new\, $650 apart. RAV4 uses 2.8 L/100km less. CX-5 tows 3
+ 00 kg more. Which one's in your garage? 👇\n#rav4 #mazdacx5 #toyota #mazd
+ a #suv #carsoftiktok #specclash\n\nSound ideas:\n- Search 'road trip' or 
+ 'feel good drive' for a family weekend vibe\n- Search 'debate' or 'which 
+ one' style meme sounds to drive comments\n- Search 'lofi drive' for a cal
+ m\, clean spec-reveal backing
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Toyota RAV4 GXL Hybrid vs Mazda CX-5 GT SP in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gr-yaris-vs-wrx-ts-spec-b@spec-clash.vercel.app
+DTSTAMP:20261129T002852Z
+DTSTART:20261210T094500Z
+DTEND:20261210T100000Z
+SUMMARY:Post TikTok: Toyota GR Yaris GTS vs Subaru WRX tS Spec B
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nThree cylinders vs four. 19 kW more\, 282 kg lighter and $1\,700 che
+ aper. Is the GR Yaris the new WRX? 👇\n#gryaris #wrx #subaru #jdm #hothat
+ ch #carsoftiktok #specclash\n\nSound ideas:\n- Search 'eurobeat' or 'init
+ ial d' for the JDM feel\n- Search 'rally' or 'anti-lag' for a real turbo/
+ rally sound\n- Search 'phonk' and time the drop to the weight reveal
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Toyota GR Yaris GTS vs Subaru WRX tS Spec B in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vy-ss-vs-ba-xr8@spec-clash.vercel.app
+DTSTAMP:20261129T002852Z
+DTSTART:20261212T103000Z
+DTEND:20261212T104500Z
+SUMMARY:Post TikTok: VY Commodore SS vs BA Falcon XR8
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\n2002. Ford's Boss 260 had 25 kW on the SS\, but Holden had six gears
+  and a cheaper sticker. Whose side were you on? 👇\n#commodore #falcon #x
+ r8 #vyss #holdenvsford #aussiemuscle #specclash\n\nSound ideas:\n- Search
+  'V8 burnout' or 'V8 cold start' for a real engine note\n- Search '2000s 
+ aussie rock' for a 2002 throwback feel\n- A Holden vs Ford meme sound to 
+ get the comments going
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post VY Commodore SS vs BA Falcon XR8 in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

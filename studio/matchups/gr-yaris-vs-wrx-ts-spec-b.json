@@ -1,0 +1,33 @@
+{
+  "makeA": "Toyota",
+  "makeB": "Subaru",
+  "eyebrow": "AWD Manuals · 2026",
+  "a": "GR Yaris GTS",
+  "b": "WRX tS Spec B",
+  "hook": "Rally DNA, all-wheel drive, six-speed manuals, $1,700 apart. A three-cylinder Toyota against the WRX.",
+  "cta": "GR Yaris or WRX? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "1.6 turbo 3cyl", "b": "2.4 turbo flat-four", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "221 kW", "b": "202 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "400 Nm", "b": "350 Nm", "m": "high" },
+    { "g": "Feel", "l": "Weight (kerb)", "a": "1,280 kg", "b": "1,562 kg", "m": "low" },
+    { "g": "Feel", "l": "Fuel (L/100km)", "a": "8.2", "b": "10.4", "m": "low" },
+    { "g": "The wallet", "l": "Price (+ORC)", "a": "$60,490", "b": "$62,190", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Pocket rocket vs the sedan",
+      "a": "Three cylinders, 221 kW and 282 kg less to haul. Built for homologation.",
+      "b": "Four doors, a real boot and the badge that defined rally cars in Australia.",
+      "take": "The Toyota wins every number. The Subaru fits the kids."
+    }
+  ],
+  "_sources": [
+    "carsales 'Toyota Yaris 2026 overview' (GR GTS manual) https://www.carsales.com.au/research/toyota/yaris/2026/gr-gts/a6fee1d3-f691-4e0e-84c8-f3d597895733/ : 1.6 L 3cyl turbo petrol, 221 kW @ 6500 rpm, 400 Nm, 8.2 L/100km, kerb 1280 kg, GR-Four AWD",
+    "CarExpert '2026 Toyota GR Yaris rally-bred hot hatch gets more performance parts': GTS manual $60,490 / auto $62,990 before on-roads, no price change",
+    "CarExpert 'Subaru WRX Ts Spec B (2026) price & specs' (2.4L sedan 4x4 petrol manual): 202 kW, $62,190 before on-roads, 10.4 L/100km combined, kerb 1562 kg, 6-speed manual",
+    "carsales 'Subaru WRX 2026 overview' (tS Spec B): 2.4 L 4cyl petrol, 350 Nm @ 2000-5200 rpm, $62,190",
+    "0-100 dropped: GR Yaris 5.1 s is a Toyota claim but no labelled claim/test found for the WRX tS Spec B"
+  ]
+}
