@@ -1,0 +1,85 @@
+{
+  "make": "Chery",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Chery|E5|2025|Ultimate": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 7.1,
+      "topSpeed": 170,
+      "towing": 750,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 155,
+      "torque": 325,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1776,
+      "price": "$37,990",
+      "body": "SUV",
+      "src": "/research/chery/e5/2025/ultimate/b4536443-49bd-4863-9798-18a125800881 (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.3 sec"
+    },
+    "Chery|E5|2025|Urban": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 6.9,
+      "topSpeed": 170,
+      "towing": 750,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 155,
+      "torque": 325,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1735,
+      "price": "$36,990",
+      "body": "SUV",
+      "src": "/research/chery/e5/2025/urban/13eb1560-82ad-40a1-a250-23ba589c429c (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "payload": 511,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.1 sec"
+    },
+    "Chery|E5|2026|Ultimate": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 7.1,
+      "topSpeed": 170,
+      "towing": 750,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 155,
+      "torque": 325,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1776,
+      "price": "$37,990",
+      "body": "SUV",
+      "src": "/research/chery/e5/2026/ultimate/96dad6b0-d67f-4b8e-ac36-ce7c198cb838 (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.3 sec"
+    }
+  }
+}

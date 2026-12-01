@@ -1,0 +1,58 @@
+{
+  "make": "Geely",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Geely|EX2|2026|E22H Complete": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 14.2,
+      "topSpeed": 130,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 60,
+      "torque": 125,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1290,
+      "price": "$26,490",
+      "body": "Hatch",
+      "src": "/research/geely/ex2/2026/complete/fff66af0-1357-425d-a017-a9b794ef895c (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~19.9 sec"
+    },
+    "Geely|EX2|2026|E22H Inspire": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 11.5,
+      "topSpeed": 145,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 85,
+      "torque": 175,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1365,
+      "price": "$30,990",
+      "body": "Hatch",
+      "src": "/research/geely/ex2/2026/inspire/80c69d0a-99a4-4fbd-8c5c-22b03bdb0039 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~18.5 sec"
+    }
+  }
+}

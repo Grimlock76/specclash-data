@@ -1,0 +1,88 @@
+{
+  "make": "Subaru",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Subaru|Trailseeker|2026|H-1 AWD": {
+      "fuelType": "electric",
+      "drivetrain": "AWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 4.5,
+      "topSpeed": 205,
+      "towing": 1500,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 280,
+      "torque": 585,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2040,
+      "price": "$63,990",
+      "body": "SUV",
+      "src": "/research/subaru/trailseeker/2026/awd/81e1e91f-0148-4f43-b928-2f4ae7c4b740 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "accelClaimed": true,
+      "payload": 520,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~12.8 sec"
+    },
+    "Subaru|Trailseeker|2026|H-1 AWD Touring": {
+      "fuelType": "electric",
+      "drivetrain": "AWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 4.5,
+      "topSpeed": 200,
+      "towing": 1500,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 280,
+      "torque": 585,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2070,
+      "price": "$69,990",
+      "body": "SUV",
+      "src": "/research/subaru/trailseeker/2026/awd-touring/410635a0-ff6a-4868-a23f-ab2eaf74c6dd (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "accelClaimed": true,
+      "payload": 490,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~12.8 sec"
+    },
+    "Subaru|Uncharted|2026|E2-1 AWD": {
+      "fuelType": "electric",
+      "drivetrain": "AWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 5.2,
+      "topSpeed": 195,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 252,
+      "torque": 525,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2025,
+      "price": "$59,990",
+      "body": "SUV",
+      "src": "/research/subaru/uncharted/2026/awd/16b6f679-7a39-4631-8304-787a672d7385 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "payload": 535,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~13.5 sec"
+    }
+  }
+}

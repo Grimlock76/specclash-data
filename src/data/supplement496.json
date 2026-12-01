@@ -1,0 +1,110 @@
+{
+  "make": "Mazda",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Mazda|6e|2026|E35 Atenza": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 6.6,
+      "topSpeed": 175,
+      "towing": 1500,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 190,
+      "torque": 395,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2015,
+      "price": "$52,990",
+      "body": "Hatch",
+      "src": "/research/mazda/6e/2026/e35-atenza/159607ec-6c3e-4827-93af-157a2490d6d2 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~14.9 sec"
+    },
+    "Mazda|6e|2026|E35 GT": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 6.6,
+      "topSpeed": 175,
+      "towing": 1500,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 190,
+      "torque": 395,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2015,
+      "price": "$49,990",
+      "body": "Hatch",
+      "src": "/research/mazda/6e/2026/e35-gt/1085fcb2-cc9b-4041-9483-f81edf7f7a27 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~14.9 sec"
+    },
+    "Mazda|CX-6e|2026|GR E35 Azami": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 7,
+      "topSpeed": 175,
+      "towing": 1500,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 190,
+      "torque": 395,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2155,
+      "body": "SUV",
+      "src": "/research/mazda/cx-6e/2026/e35-azami/18e6b9c8-5b09-4f15-981d-f4ae23c767ed (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "payload": 435,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.2 sec"
+    },
+    "Mazda|CX-6e|2026|GR E35 GT": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 7,
+      "topSpeed": 175,
+      "towing": 1500,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 190,
+      "torque": 395,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2155,
+      "body": "SUV",
+      "src": "/research/mazda/cx-6e/2026/e35-gt/f8a4566a-f836-4c45-8964-b4d0544fb873 (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "payload": 435,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.2 sec"
+    }
+  }
+}

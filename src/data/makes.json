@@ -5159,6 +5159,28 @@
       "2026": [
         "RS Q8 e-tron"
       ]
+    },
+    "RS e-tron GT": {
+      "2024": [
+        "F83",
+        "F83 performance"
+      ],
+      "2025": [
+        "F83",
+        "F83 performance"
+      ],
+      "2026": [
+        "F83",
+        "F83 performance"
+      ]
+    },
+    "S e-tron GT": {
+      "2024": [
+        "F83"
+      ],
+      "2025": [
+        "F83"
+      ]
     }
   },
   "Austin": {
@@ -9059,6 +9081,263 @@
         "Coupe",
         "Roadster"
       ]
+    },
+    "M6": {
+      "1984": [
+        "E24"
+      ],
+      "1987": [
+        "E24"
+      ],
+      "2005": [
+        "E63"
+      ],
+      "2006": [
+        "E63",
+        "E64"
+      ],
+      "2007": [
+        "E63",
+        "E64"
+      ],
+      "2008": [
+        "E63",
+        "E64"
+      ],
+      "2009": [
+        "E63",
+        "E64"
+      ],
+      "2010": [
+        "E63",
+        "E64"
+      ],
+      "2012": [
+        "F12",
+        "F13"
+      ],
+      "2013": [
+        "F06",
+        "F12",
+        "F13"
+      ],
+      "2014": [
+        "F06",
+        "F12",
+        "F13"
+      ],
+      "2015": [
+        "F06",
+        "F06 LCI",
+        "F12 LCI",
+        "F13 LCI"
+      ],
+      "2016": [
+        "F06 LCI",
+        "F12 LCI",
+        "F13 LCI"
+      ],
+      "2017": [
+        "F06 LCI",
+        "F12 LCI",
+        "F13 LCI"
+      ],
+      "2018": [
+        "F06 LCI",
+        "F12 LCI"
+      ]
+    },
+    "M8": {
+      "2019": [
+        "F92 Competition"
+      ],
+      "2020": [
+        "F92 Competition",
+        "F93 Competition"
+      ],
+      "2021": [
+        "F92 Competition",
+        "F93 Competition"
+      ],
+      "2022": [
+        "F92 Competition",
+        "F93 Competition",
+        "F93 LCI Competition"
+      ],
+      "2023": [
+        "F92 LCI Competition",
+        "F93 LCI Competition"
+      ],
+      "2024": [
+        "F92 LCI Competition",
+        "F93 LCI Competition"
+      ],
+      "2025": [
+        "F92 LCI Competition",
+        "F93 LCI Competition"
+      ]
+    },
+    "X3 M": {
+      "2019": [
+        "F97 Competition"
+      ],
+      "2020": [
+        "F97 Competition"
+      ],
+      "2021": [
+        "F97 Competition",
+        "F97 LCI Competition"
+      ],
+      "2022": [
+        "F97 LCI Competition"
+      ],
+      "2023": [
+        "F97 LCI Competition"
+      ],
+      "2024": [
+        "F97 LCI Competition"
+      ]
+    },
+    "X4 M": {
+      "2019": [
+        "F98 Competition"
+      ],
+      "2020": [
+        "F98 Competition"
+      ],
+      "2021": [
+        "F98 Competition",
+        "F98 LCI Competition"
+      ],
+      "2022": [
+        "F98 LCI Competition"
+      ],
+      "2023": [
+        "F98 LCI Competition"
+      ],
+      "2024": [
+        "F98 LCI Competition"
+      ],
+      "2025": [
+        "F98 LCI Competition"
+      ]
+    },
+    "X5 M": {
+      "2009": [
+        "E70"
+      ],
+      "2010": [
+        "E70"
+      ],
+      "2011": [
+        "E70"
+      ],
+      "2012": [
+        "E70"
+      ],
+      "2013": [
+        "E70"
+      ],
+      "2015": [
+        "F85"
+      ],
+      "2016": [
+        "F85"
+      ],
+      "2017": [
+        "F85",
+        "F85 Black Fire Edition"
+      ],
+      "2018": [
+        "F85"
+      ],
+      "2019": [
+        "F95 Competition"
+      ],
+      "2020": [
+        "F95 Competition"
+      ],
+      "2021": [
+        "F95 Competition",
+        "F95 Competition First Edition"
+      ],
+      "2022": [
+        "F95 Competition"
+      ],
+      "2023": [
+        "F95 Competition",
+        "F95 LCI Competition"
+      ],
+      "2024": [
+        "F95 LCI Competition"
+      ],
+      "2025": [
+        "F95 LCI Competition"
+      ],
+      "2026": [
+        "F95 LCI Competition"
+      ]
+    },
+    "X6 M": {
+      "2009": [
+        "E71"
+      ],
+      "2010": [
+        "E71"
+      ],
+      "2011": [
+        "E71"
+      ],
+      "2012": [
+        "E71",
+        "E71 LCI"
+      ],
+      "2013": [
+        "E71 LCI"
+      ],
+      "2014": [
+        "E71 LCI"
+      ],
+      "2015": [
+        "F86"
+      ],
+      "2016": [
+        "F86"
+      ],
+      "2017": [
+        "F86",
+        "F86 Black Fire Edition"
+      ],
+      "2018": [
+        "F86"
+      ],
+      "2019": [
+        "F86",
+        "F96 Competition"
+      ],
+      "2020": [
+        "F96 Competition"
+      ],
+      "2021": [
+        "F96 Competition",
+        "F96 Competition First Edition"
+      ],
+      "2022": [
+        "F96 Competition"
+      ],
+      "2023": [
+        "F96 Competition",
+        "F96 LCI Competition"
+      ],
+      "2024": [
+        "F96 LCI Competition"
+      ],
+      "2025": [
+        "F96 LCI Competition"
+      ],
+      "2026": [
+        "F96 LCI Competition"
+      ]
     }
   },
   "Bristol": {
@@ -10958,6 +11237,50 @@
         "Extended Range",
         "Standard Range"
       ]
+    },
+    "Atto 1": {
+      "2025": [
+        "Essential",
+        "Premium"
+      ],
+      "2026": [
+        "Essential",
+        "Premium"
+      ]
+    },
+    "Atto 2 DM-i": {
+      "2026": [
+        "SC3H Essential",
+        "SC3H Premium"
+      ]
+    },
+    "M9": {
+      "2026": [
+        "Dynamic",
+        "Premium"
+      ]
+    },
+    "Sealion 5": {
+      "2025": [
+        "Essential",
+        "Premium"
+      ],
+      "2026": [
+        "Essential",
+        "Premium"
+      ]
+    },
+    "Sealion 8": {
+      "2025": [
+        "Dynamic FWD",
+        "Dynamic AWD",
+        "Premium AWD"
+      ],
+      "2026": [
+        "Dynamic FWD",
+        "Dynamic AWD",
+        "Premium AWD"
+      ]
     }
   },
   "Cadillac": {
@@ -12203,6 +12526,24 @@
         "RWD",
         "Sport AWD"
       ]
+    },
+    "Optiq": {
+      "2025": [
+        "SPORT"
+      ],
+      "2026": [
+        "SPORT"
+      ]
+    },
+    "Vistiq": {
+      "2025": [
+        "Platinum",
+        "Premium Luxury"
+      ],
+      "2026": [
+        "Platinum",
+        "Premium Luxury"
+      ]
     }
   },
   "Caterham": {
@@ -12464,6 +12805,43 @@
       "2026": [
         "Super Hybrid Ultimate",
         "Super Hybrid Urban"
+      ]
+    },
+    "C5": {
+      "2025": [
+        "Ultimate",
+        "Urban"
+      ],
+      "2026": [
+        "T34 Hybrid Urban",
+        "T34 Hybrid Ultimate",
+        "Ultimate",
+        "Urban"
+      ]
+    },
+    "E5": {
+      "2025": [
+        "Ultimate",
+        "Urban"
+      ],
+      "2026": [
+        "Ultimate"
+      ]
+    },
+    "Tiggo 8 Pro Max": {
+      "2024": [
+        "Elite",
+        "Ultimate AWD",
+        "Urban"
+      ],
+      "2025": [
+        "Elite",
+        "Ultimate AWD",
+        "Urban"
+      ],
+      "2026": [
+        "Ultimate AWD",
+        "Urban"
       ]
     }
   },
@@ -24031,6 +24409,23 @@
       "2022": [
         "GTS"
       ]
+    },
+    "296 Speciale": {
+      "2026": [
+        "F171",
+        "F171 A"
+      ]
+    },
+    "849 Testarossa": {
+      "2026": [
+        "F173",
+        "F173 Assetto Fiorano"
+      ]
+    },
+    "Amalfi": {
+      "2026": [
+        "F169M"
+      ]
     }
   },
   "Fiat": {
@@ -25737,6 +26132,40 @@
       ],
       "2026": [
         "600e"
+      ]
+    },
+    "Scudo": {
+      "2008": [
+        "Comfort"
+      ],
+      "2009": [
+        "Comfort"
+      ],
+      "2010": [
+        "Comfort"
+      ],
+      "2011": [
+        "Comfort"
+      ],
+      "2012": [
+        "Standard"
+      ],
+      "2013": [
+        "Standard"
+      ],
+      "2014": [
+        "Standard"
+      ],
+      "2015": [
+        "Standard"
+      ],
+      "2025": [
+        "Series 3",
+        "Series 3 Primo"
+      ],
+      "2026": [
+        "Series 3",
+        "Series 3 Primo"
       ]
     }
   },
@@ -29508,6 +29937,15 @@
       "1968": [
         "Mk IV Zodiac"
       ]
+    },
+    "Ranger Super Duty": {
+      "2025": [
+        "Standard"
+      ],
+      "2026": [
+        "Standard",
+        "XLT"
+      ]
     }
   },
   "FPV": {
@@ -29718,6 +30156,12 @@
       ],
       "2026": [
         "Complete"
+      ]
+    },
+    "EX2": {
+      "2026": [
+        "E22H Complete",
+        "E22H Inspire"
       ]
     }
   },
@@ -31359,6 +31803,34 @@
       ],
       "2026": [
         "Vanta"
+      ]
+    },
+    "Haval H6GT": {
+      "2022": [
+        "B03 Lux",
+        "B03 Ultra"
+      ]
+    },
+    "Haval H8": {
+      "2015": [
+        "LUX",
+        "Premium 2WD",
+        "Premium AWD"
+      ],
+      "2016": [
+        "LUX",
+        "Premium 2WD",
+        "Premium AWD"
+      ],
+      "2017": [
+        "LUX",
+        "Premium 2WD",
+        "Premium AWD"
+      ],
+      "2018": [
+        "LUX",
+        "Premium 2WD",
+        "Premium AWD"
       ]
     }
   },
@@ -37973,6 +38445,47 @@
         "Active",
         "Elite"
       ]
+    },
+    "Elexio": {
+      "2025": [
+        "OE1.V1 Elite"
+      ],
+      "2026": [
+        "OE1.V1",
+        "OE1.V1 Elite"
+      ]
+    },
+    "Staria Load": {
+      "2021": [
+        "US4.V1 Limited Release",
+        "US4.V1"
+      ],
+      "2022": [
+        "US4.V1",
+        "US4.V2",
+        "US4.V2 Premium"
+      ],
+      "2023": [
+        "US4.V2",
+        "US4.V2 Premium"
+      ],
+      "2024": [
+        "US4.V2",
+        "US4.V2 Premium",
+        "US4.V3",
+        "US4.V3 Premium"
+      ],
+      "2025": [
+        "US4.V3",
+        "US4.V3 Premium"
+      ],
+      "2026": [
+        "US4.V3",
+        "US4.V3 Premium",
+        "US4.V4",
+        "US4.V4 Hybrid",
+        "US4.V4 Hybrid Premium"
+      ]
     }
   },
   "Imperial": {
@@ -39002,6 +39515,36 @@
       ],
       "2026": [
         "Ridge AWD",
+        "Track"
+      ]
+    },
+    "J5": {
+      "2026": [
+        "Hybrid Summit"
+      ]
+    },
+    "J7": {
+      "2024": [
+        "Core",
+        "Ridge",
+        "SHS Summit",
+        "Track"
+      ],
+      "2025": [
+        "Core",
+        "Ridge",
+        "SHS Track",
+        "SHS Summit",
+        "Track"
+      ],
+      "2026": [
+        "Ridge",
+        "SHS Track",
+        "SHS Summit",
+        "SHS-P Track",
+        "SHS-P Summit 2WD",
+        "SHS-P Summit AWD",
+        "SHS-P Black Edition",
         "Track"
       ]
     }
@@ -44732,6 +45275,211 @@
       "2025": [
         "Elite"
       ]
+    },
+    "D90": {
+      "2017": [
+        "SV9A Mode",
+        "SV9A Deluxe 4x2",
+        "SV9A Deluxe 4x4",
+        "SV9A Luxe"
+      ],
+      "2018": [
+        "SV9A Mode",
+        "SV9A Deluxe 4x2",
+        "SV9A Deluxe 4x4",
+        "SV9A Luxe"
+      ],
+      "2019": [
+        "SV9A",
+        "SV9A Mode",
+        "SV9A Executive 4x2",
+        "SV9A Executive 4x4",
+        "SV9A Deluxe 4x2",
+        "SV9A Deluxe 4x4",
+        "SV9A Luxe"
+      ],
+      "2020": [
+        "SV9A",
+        "SV9A Executive 2.0T 4x2",
+        "SV9A Executive 2.0T 4x4",
+        "SV9A Executive 2.0 TD 4x4"
+      ],
+      "2021": [
+        "SV9A",
+        "SV9A Executive 2.0T 4x2",
+        "SV9A Executive 2.0T 4x4",
+        "SV9A Executive 2.0 TD 4x4"
+      ],
+      "2022": [
+        "SV9A",
+        "SV9A Executive 2.0T 4x2",
+        "SV9A Executive 2.0T 4x4",
+        "SV9A Executive 2.0 TD 4x4"
+      ],
+      "2023": [
+        "SV9A",
+        "SV9A Executive 2.0T 4x2",
+        "SV9A Executive 2.0T 4x4",
+        "SV9A Executive 2.0 TD 4x4"
+      ],
+      "2024": [
+        "SV9A",
+        "SV9A Executive 2.0T 4x2",
+        "SV9A Mode",
+        "SV9A Executive 2.0T 4x4",
+        "SV9A Executive 2.0 TD 4x4"
+      ],
+      "2025": [
+        "SV9A Mode",
+        "SV9A Executive 4x2",
+        "SV9A Executive 4x4"
+      ],
+      "2026": [
+        "SV9A Executive 2.5 TD 4x4",
+        "SV9A Luxe",
+        "SV9A Mode",
+        "SV9A Executive 2.0T 4x2",
+        "SV9A Executive 2.0T 4x4"
+      ]
+    },
+    "Deliver 7": {
+      "2024": [
+        "Standard"
+      ],
+      "2025": [
+        "Standard"
+      ],
+      "2026": [
+        "Standard"
+      ]
+    },
+    "eDeliver 7": {
+      "2023": [
+        "Standard"
+      ],
+      "2024": [
+        "Standard"
+      ],
+      "2025": [
+        "Standard"
+      ],
+      "2026": [
+        "Standard"
+      ]
+    },
+    "G10": {
+      "2015": [
+        "SV7A",
+        "SV7C 2.4",
+        "SV7C 2.0T"
+      ],
+      "2016": [
+        "SV7A",
+        "SV7C 2.4",
+        "SV7C 1.9 TD",
+        "SV7C 2.0T"
+      ],
+      "2017": [
+        "SV7A",
+        "SV7C 2.4",
+        "SV7C 1.9 TD",
+        "SV7C 2.0T"
+      ],
+      "2018": [
+        "SV7A",
+        "SV7A Executive",
+        "SV7C 2.4",
+        "SV7C 1.9 TD",
+        "SV7C 2.0T"
+      ],
+      "2019": [
+        "SV7A",
+        "SV7A Executive",
+        "SV7C 2.4",
+        "SV7C 1.9 TD",
+        "SV7C 2.0T"
+      ],
+      "2020": [
+        "SV7A",
+        "SV7A Executive",
+        "SV7C 1.9 TD",
+        "SV7C 2.0T"
+      ],
+      "2021": [
+        "SV7A",
+        "SV7A Executive",
+        "SV7C 2.0T",
+        "SV7C 1.9 TD",
+        "SV7C + 2.0 TD",
+        "SV7C + 2.0T"
+      ],
+      "2022": [
+        "SV7C + 2.0 TD",
+        "SV7C + 2.0T"
+      ],
+      "2023": [
+        "SV7C + 2.0 TD",
+        "SV7C + 2.0T"
+      ],
+      "2024": [
+        "SV7C + 2.0 TD",
+        "SV7C + 2.0T",
+        "SV7C"
+      ],
+      "2025": [
+        "SV7C"
+      ],
+      "2026": [
+        "SV7C"
+      ]
+    },
+    "Terron 9": {
+      "2025": [
+        "EKK1C Origin",
+        "EKK1C Evolve"
+      ],
+      "2026": [
+        "EKK1C Origin",
+        "EKK1C Evolve"
+      ]
+    },
+    "V80": {
+      "2013": [
+        "Cargo"
+      ],
+      "2014": [
+        "Standard"
+      ],
+      "2015": [
+        "Standard"
+      ],
+      "2016": [
+        "Standard"
+      ],
+      "2017": [
+        "Standard"
+      ],
+      "2018": [
+        "Standard"
+      ],
+      "2019": [
+        "Standard"
+      ],
+      "2020": [
+        "Standard"
+      ],
+      "2021": [
+        "Standard"
+      ],
+      "2022": [
+        "Standard"
+      ],
+      "2023": [
+        "Standard"
+      ],
+      "2024": [
+        "Standard"
+      ]
     }
   },
   "Leapmotor": {
@@ -44756,6 +45504,12 @@
     "B10": {
       "2026": [
         "Design"
+      ]
+    },
+    "B05": {
+      "2026": [
+        "A03 Design LR",
+        "A03 Style"
       ]
     }
   },
@@ -48125,6 +48879,20 @@
         "Cielo",
         "Coupe"
       ]
+    },
+    "GT2 Stradale": {
+      "2025": [
+        "M240"
+      ],
+      "2026": [
+        "M240"
+      ]
+    },
+    "MCPura": {
+      "2026": [
+        "M240",
+        "M240 Cielo"
+      ]
     }
   },
   "Matra": {
@@ -49749,6 +50517,18 @@
         "GT",
         "GT PHEV",
         "GT SP"
+      ]
+    },
+    "6e": {
+      "2026": [
+        "E35 GT",
+        "E35 Atenza"
+      ]
+    },
+    "CX-6e": {
+      "2026": [
+        "GR E35 Azami",
+        "GR E35 GT"
       ]
     }
   },
@@ -51842,6 +52622,79 @@
         "SLC 300",
         "SLC 43 AMG"
       ]
+    },
+    "V-Class": {
+      "2015": [
+        "447 V250 BlueTEC Avantgarde",
+        "447 V250 d Avantgarde"
+      ],
+      "2016": [
+        "447 V250 d Avantgarde"
+      ],
+      "2017": [
+        "447 V220 d",
+        "447 V250 d Avantgarde"
+      ],
+      "2018": [
+        "447 V220 d",
+        "447 V250 d Avantgarde"
+      ],
+      "2019": [
+        "447 V220 d",
+        "447 V250 d Avantgarde"
+      ],
+      "2020": [
+        "447 V220 d",
+        "447 V250 d Avantgarde"
+      ],
+      "2021": [
+        "447 V220 d",
+        "447 V250 d Avantgarde"
+      ],
+      "2022": [
+        "447 V220 d",
+        "447 V250 d Avantgarde",
+        "447 V250 d",
+        "447 V300 d AMG Avantgarde"
+      ],
+      "2023": [
+        "447 V250 d",
+        "447 V300 d AMG Avantgarde"
+      ],
+      "2024": [
+        "447 V250 d",
+        "447 V250 Avantgarde",
+        "447 V300 d AMG Avantgarde",
+        "447 V300 AMG",
+        "447 V300 Exclusive"
+      ],
+      "2025": [
+        "447 V250 Avantgarde",
+        "447 V300 AMG",
+        "447 V300 Exclusive"
+      ],
+      "2026": [
+        "447 V250 Avantgarde",
+        "447 V300 AMG",
+        "447 V300 Exclusive"
+      ]
+    },
+    "Vito Tourer": {
+      "2022": [
+        "447 116CDI"
+      ],
+      "2023": [
+        "447 116CDI"
+      ],
+      "2024": [
+        "447 116CDI"
+      ],
+      "2025": [
+        "447 116CDI"
+      ],
+      "2026": [
+        "447 116CDI"
+      ]
     }
   },
   "Mercury": {
@@ -53276,6 +54129,72 @@
         "Hybrid+ Essence",
         "Super Hybrid Excite",
         "Super Hybrid Essence"
+      ]
+    },
+    "IM5": {
+      "2025": [
+        "P12L Premium",
+        "P12L Platinum",
+        "P12L Performance"
+      ],
+      "2026": [
+        "P12L Premium",
+        "P12L Platinum",
+        "P12L Performance"
+      ]
+    },
+    "IM6": {
+      "2025": [
+        "S12L Premium",
+        "S12L Platinum",
+        "S12L Performance"
+      ],
+      "2026": [
+        "S12L Premium",
+        "S12L Platinum",
+        "S12L Performance"
+      ]
+    },
+    "MG4 EV Urban": {
+      "2025": [
+        "AH4E Essence 43",
+        "AH4E Essence 54"
+      ],
+      "2026": [
+        "AH4E Essence 43",
+        "AH4E Essence 54",
+        "AH4E Essence 54 Special Edition"
+      ]
+    },
+    "MG7": {
+      "2025": [
+        "IP42 Essence"
+      ],
+      "2026": [
+        "IP42 Essence"
+      ]
+    },
+    "MGS6 EV": {
+      "2026": [
+        "IS3E Essence 2WD",
+        "IS3E Essence AWD"
+      ]
+    },
+    "QS": {
+      "2025": [
+        "IS31 Excite",
+        "IS31 Essence"
+      ],
+      "2026": [
+        "IS31 Excite",
+        "IS31 Essence"
+      ]
+    },
+    "U9": {
+      "2025": [
+        "EKK1C Explore",
+        "EKK1C Explore Pro",
+        "EKK1C Explore X"
       ]
     }
   },
@@ -61158,6 +62077,14 @@
         "BX",
         "EX"
       ]
+    },
+    "Omoda 9": {
+      "2025": [
+        "Virtue"
+      ],
+      "2026": [
+        "Virtue"
+      ]
     }
   },
   "Opel": {
@@ -64098,6 +65025,185 @@
         "GT",
         "GT Long Range",
         "GT Long Range 4x4"
+      ]
+    },
+    "Boxer": {
+      "2019": [
+        "X250 160 HDI"
+      ],
+      "2020": [
+        "X250 160 HDI"
+      ],
+      "2021": [
+        "X250 160 HDI",
+        "X250 Pro"
+      ],
+      "2022": [
+        "X250 Pro 2.0 TD",
+        "X250 Pro 2.2 TD"
+      ],
+      "2023": [
+        "X250 Pro"
+      ],
+      "2024": [
+        "X250 Pro"
+      ],
+      "2025": [
+        "X250 Pro"
+      ],
+      "2026": [
+        "X250 Pro"
+      ]
+    },
+    "Expert": {
+      "2008": [
+        "G9P L1",
+        "G9P L2",
+        "G9P Professional"
+      ],
+      "2009": [
+        "G9P L1",
+        "G9P L2",
+        "G9P Professional"
+      ],
+      "2010": [
+        "G9P L1",
+        "G9P L2",
+        "G9P Professional"
+      ],
+      "2011": [
+        "G9P L1",
+        "G9P L2",
+        "G9P Professional"
+      ],
+      "2012": [
+        "B9P",
+        "G9P L1",
+        "G9P L2"
+      ],
+      "2013": [
+        "B9P"
+      ],
+      "2018": [
+        "K0 115 HDI",
+        "K0 150 HDI",
+        "K0 180 HDI"
+      ],
+      "2019": [
+        "K0 115 HDI",
+        "K0 150 HDI",
+        "K0 180 HDI"
+      ],
+      "2020": [
+        "K0 150 HDI",
+        "K0 180 HDI"
+      ],
+      "2021": [
+        "K0 City",
+        "K0 150 HDI",
+        "K0 Pro",
+        "K0 180 HDI",
+        "K0 Premium",
+        "K0 Sport",
+        "K0 Premium 180 L.E."
+      ],
+      "2022": [
+        "K0 City",
+        "K0 Pro",
+        "K0 Premium",
+        "K0 Premium 180 L.E."
+      ],
+      "2023": [
+        "K0 City",
+        "K0 Pro",
+        "K0 Premium"
+      ],
+      "2024": [
+        "K0 City",
+        "K0 Pro",
+        "K0 Premium"
+      ],
+      "2025": [
+        "K0 Pro",
+        "K0 Premium"
+      ],
+      "2026": [
+        "K0 Pro",
+        "K0 Premium"
+      ]
+    },
+    "Partner": {
+      "2008": [
+        "B9P L1 1.6",
+        "B9P L1 1.6 TD",
+        "B9P L2",
+        "TePee"
+      ],
+      "2009": [
+        "B9P L1 1.6",
+        "B9P L1 1.6 TD",
+        "B9P L2"
+      ],
+      "2010": [
+        "B9P L1",
+        "B9P L2"
+      ],
+      "2011": [
+        "B9P L1",
+        "B9P L2"
+      ],
+      "2012": [
+        "B9P L1",
+        "B9P L2"
+      ],
+      "2013": [
+        "B9P L1",
+        "B9P L2"
+      ],
+      "2014": [
+        "B9P L1",
+        "B9P L2"
+      ],
+      "2019": [
+        "K9 110 THP",
+        "K9 92 HDI",
+        "K9 130 THP"
+      ],
+      "2020": [
+        "K9 110 THP",
+        "K9 92 HDI",
+        "K9 130 THP"
+      ],
+      "2021": [
+        "K9 110 THP",
+        "K9 City",
+        "K9 92 HDI",
+        "K9 130 THP",
+        "K9 Pro",
+        "K9",
+        "K9 Premium"
+      ],
+      "2022": [
+        "K9 City",
+        "K9 Pro",
+        "K9 Premium"
+      ],
+      "2023": [
+        "K9 City",
+        "K9 Pro",
+        "K9 Premium"
+      ],
+      "2024": [
+        "K9 Pro",
+        "K9 Premium"
+      ],
+      "2025": [
+        "K9 Pro",
+        "K9 Premium"
+      ],
+      "2026": [
+        "K9 Pro",
+        "K9 Premium"
       ]
     }
   },
@@ -68108,6 +69214,121 @@
         "Techno",
         "Techno 4x4"
       ]
+    },
+    "Master": {
+      "2004": [
+        "X70 Air",
+        "X70 Integral"
+      ],
+      "2005": [
+        "X70 Air"
+      ],
+      "2006": [
+        "X70 Air"
+      ],
+      "2007": [
+        "X70 Air",
+        "X70"
+      ],
+      "2008": [
+        "X70"
+      ],
+      "2009": [
+        "X70"
+      ],
+      "2010": [
+        "X70"
+      ],
+      "2011": [
+        "X62"
+      ],
+      "2012": [
+        "X62"
+      ],
+      "2013": [
+        "X62 2WD Van",
+        "X62 2WD"
+      ],
+      "2014": [
+        "X62 2WD Van",
+        "X62 2WD"
+      ],
+      "2015": [
+        "X62 2WD",
+        "X62 2WD Van"
+      ],
+      "2016": [
+        "X62 2WD Van",
+        "X62 2WD"
+      ],
+      "2017": [
+        "X62 2WD Van",
+        "X62 2WD"
+      ],
+      "2018": [
+        "X62 2WD Van",
+        "X62 2WD"
+      ],
+      "2019": [
+        "X62 2WD",
+        "X62 Phase 2 Pro 120kW 2WD Van",
+        "X62 Phase 2 Pro 110kW",
+        "X62 2WD Van",
+        "X62 Phase 2 Pro 120kW 2WD"
+      ],
+      "2020": [
+        "X62 Phase 2 Pro 120kW 2WD",
+        "X62 Phase 2 Pro 110kW",
+        "X62 Phase 2 Pro 120kW 2WD Van"
+      ],
+      "2021": [
+        "X62 Phase 2 Pro 120kW 2WD",
+        "X62 Phase 2 Pro 110kW",
+        "X62 Phase 2 Pro 120kW 2WD Van"
+      ],
+      "2022": [
+        "X62 Phase 2 Pro 120kW 2WD",
+        "X62 Phase 2 Pro 110kW",
+        "X62 Phase 2 Pro 120kW 2WD Van"
+      ],
+      "2023": [
+        "X62 Phase 2 Pro 120kW 2WD",
+        "X62 Phase 2 Pro 110kW",
+        "X62 Phase 2 110kW",
+        "X62 Phase 2 Pro 120kW 2WD Van"
+      ],
+      "2024": [
+        "X62 Phase 2 Pro 120kW 2WD Van",
+        "X62 Phase 2 110kW",
+        "X62 Phase 2 Pro 110kW",
+        "X62 Phase 2 Pro 120kW 2WD"
+      ],
+      "2025": [
+        "X62 Phase 2 Pro 110kW",
+        "X62 Phase 2 Pro 120kW"
+      ],
+      "2026": [
+        "XDD"
+      ]
+    },
+    "Scenic E-Tech": {
+      "2025": [
+        "XCB Techno EV60",
+        "XCB Techno Long Range EV87",
+        "XCB Esprit Alpine EV87"
+      ],
+      "2026": [
+        "XCB Techno EV60",
+        "XCB Techno Long Range EV87",
+        "XCB Esprit Alpine EV87"
+      ]
+    },
+    "Symbioz": {
+      "2026": [
+        "Esprit Alpine Full Hybrid E-Tech",
+        "Techno Full Hybrid E-Tech",
+        "Techno Mild Hybrid"
+      ]
     }
   },
   "Riley": {
@@ -72064,6 +73285,44 @@
         "Ambition",
         "Style"
       ]
+    },
+    "Scala": {
+      "2020": [
+        "NW 110TSI",
+        "NW 110TSI Monte Carlo",
+        "NW 110TSI Launch Edition"
+      ],
+      "2021": [
+        "NW 110TSI",
+        "NW 110TSI Ambition",
+        "NW 110TSI Monte Carlo",
+        "NW 110TSI Launch Edition",
+        "NW 110TSI Signature"
+      ],
+      "2022": [
+        "NW 110TSI Ambition",
+        "NW 85TSI Ambition",
+        "NW 110TSI Monte Carlo",
+        "NW 110TSI Signature"
+      ],
+      "2023": [
+        "NW 85TSI Ambition",
+        "NW 110TSI Signature"
+      ],
+      "2024": [
+        "NW 85TSI Select",
+        "NW 85TSI Ambition",
+        "NW 110TSI Signature",
+        "NW 110TSI Monte Carlo"
+      ],
+      "2025": [
+        "NW 85TSI Select",
+        "NW 110TSI Monte Carlo"
+      ],
+      "2026": [
+        "NW 85TSI Select",
+        "NW 110TSI Monte Carlo"
+      ]
     }
   },
   "Smart": {
@@ -74507,6 +75766,17 @@
         "2.0S",
         "Hybrid L",
         "Hybrid S"
+      ]
+    },
+    "Trailseeker": {
+      "2026": [
+        "H-1 AWD",
+        "H-1 AWD Touring"
+      ]
+    },
+    "Uncharted": {
+      "2026": [
+        "E2-1 AWD"
       ]
     }
   },
@@ -79443,6 +80713,105 @@
         "Performance Hybrid Sahara ZX",
         "Performance Hybrid GR Sport"
       ]
+    },
+    "Tundra": {
+      "2000": [
+        "Standard"
+      ],
+      "2005": [
+        "Limited",
+        "Standard"
+      ],
+      "2006": [
+        "Limited"
+      ],
+      "2007": [
+        "SR5"
+      ],
+      "2009": [
+        "Platinum"
+      ],
+      "2010": [
+        "Standard"
+      ],
+      "2011": [
+        "Platinum Limited",
+        "SR5"
+      ],
+      "2012": [
+        "Platinum Limited",
+        "SR5",
+        "Standard"
+      ],
+      "2013": [
+        "1794 Edition",
+        "Platinum",
+        "Work Truck"
+      ],
+      "2014": [
+        "1794 Edition",
+        "Limited",
+        "Platinum 4x2",
+        "Platinum 4x4"
+      ],
+      "2015": [
+        "1794 Edition",
+        "Platinum",
+        "SR5",
+        "TRD PRO"
+      ],
+      "2016": [
+        "1794 Edition",
+        "Platinum",
+        "SR5",
+        "TRD PRO"
+      ],
+      "2017": [
+        "1794 Edition",
+        "Platinum",
+        "TRD PRO"
+      ],
+      "2018": [
+        "1794 Edition",
+        "Platinum",
+        "SR5"
+      ],
+      "2019": [
+        "1794 Edition",
+        "Platinum",
+        "SR5",
+        "TRD PRO"
+      ],
+      "2020": [
+        "1794 Edition",
+        "Platinum",
+        "SR5",
+        "TRD PRO"
+      ],
+      "2021": [
+        "1794 Edition",
+        "Platinum",
+        "SR5",
+        "TRD PRO"
+      ],
+      "2022": [
+        "Limited",
+        "Platinum"
+      ],
+      "2023": [
+        "VXKH75L Limited"
+      ],
+      "2024": [
+        "VXKH75L Limited"
+      ],
+      "2025": [
+        "VXKH75L Limited",
+        "VXKH75L Platinum"
+      ],
+      "2026": [
+        "VXKH75L Limited",
+        "VXKH75L Platinum"
+      ]
     }
   },
   "Trabant": {
@@ -83200,6 +84569,202 @@
         "195TSI R-Line",
         "200TSI eHybrid R-Line"
       ]
+    },
+    "Caddy": {
+      "2005": [
+        "2KN 1.6",
+        "2KN 1.9 TD"
+      ],
+      "2006": [
+        "2K",
+        "2KN 1.6",
+        "2KN 1.9 TD"
+      ],
+      "2007": [
+        "2K",
+        "2KN 1.6",
+        "2KN 1.9 TD"
+      ],
+      "2008": [
+        "2K",
+        "2KN 1.6",
+        "2KN 1.9 TD"
+      ],
+      "2009": [
+        "2K",
+        "2KN 1.6",
+        "2KN 1.9 TD"
+      ],
+      "2010": [
+        "2K",
+        "2K TDI250",
+        "2K TDI320",
+        "2KN 1.6",
+        "2KN TSI160",
+        "2KN TSI175",
+        "2KN 1.9 TD",
+        "2KN TDI250",
+        "2KN TDI320"
+      ],
+      "2011": [
+        "2K TDI250 Startline",
+        "2K TDI250",
+        "2K TDI250 Comfortline",
+        "2K TDI320",
+        "2K TDI320 Comfortline 4x2",
+        "2K TDI320 Comfortline 4x4",
+        "2KN TSI160",
+        "2KN TSI175",
+        "2KN TDI250",
+        "2KN TDI320 4x2",
+        "2KN TDI320 4x4"
+      ],
+      "2012": [
+        "2K TDI250 Startline",
+        "2K TDI250 Trendline",
+        "2K TDI320 Edition 30",
+        "2K TDI250 Comfortline",
+        "2K TDI320 Comfortline 4x2",
+        "2K TDI320 Comfortline 4x4",
+        "2KN TSI160 Runner",
+        "2KN TSI160",
+        "2KN TSI175",
+        "2KN TDI250",
+        "2KN TDI250 SE",
+        "2KN TDI320 4x2",
+        "2KN TDI320 4x4"
+      ],
+      "2013": [
+        "2K TDI250 Trendline",
+        "2K TDI320 Edition 30",
+        "2K TDI250 Comfortline",
+        "2K TDI320 Comfortline 4x2",
+        "2K TDI320 Comfortline 4x4",
+        "2KN TSI160 Runner",
+        "2KN TSI160",
+        "2KN TSI175",
+        "2KN TDI250",
+        "2KN TDI250 BlueMOTION",
+        "2KN TDI320 4x2",
+        "2KN TDI320 4x4"
+      ],
+      "2014": [
+        "2K TDI250 Trendline",
+        "2K TDI250 Comfortline",
+        "2K TDI320 Comfortline 4x2",
+        "2K TDI320 Comfortline 4x4",
+        "2KN TSI160",
+        "2KN TSI160 Runner",
+        "2KN TSI175",
+        "2KN TDI250",
+        "2KN TDI250 BlueMOTION",
+        "2KN TDI320 4x2",
+        "2KN TDI320 4x4"
+      ],
+      "2015": [
+        "2K TDI250 Trendline",
+        "2K TSI220 Trendline",
+        "2K TSI220 Comfortline",
+        "2K TDI250 Comfortline",
+        "2K TDI320 Comfortline 4x2",
+        "2K TDI320 Comfortline 4x4",
+        "2KN TSI160",
+        "2KN TSI160 Runner",
+        "2KN TSI175",
+        "2KN TDI250",
+        "2KN TSI220",
+        "2KN TDI250 BlueMOTION",
+        "2KN TDI320 4x2",
+        "2KN TDI320 4x4"
+      ],
+      "2016": [
+        "2K TSI220 Trendline",
+        "2K TSI220 Comfortline",
+        "2KN TSI160 Runner",
+        "2KN TSI220"
+      ],
+      "2017": [
+        "2K TSI220 Trendline",
+        "2K TSI220 Comfortline",
+        "2KN TSI160 Runner",
+        "2KN TSI220",
+        "2KN TDI250"
+      ],
+      "2018": [
+        "2K TSI220 Trendline",
+        "2K TSI220 Comfortline",
+        "2K TSI220 Beach",
+        "2KN TSI160 Runner",
+        "2KN TSI220",
+        "2KN TDI250"
+      ],
+      "2019": [
+        "2K TSI220 Trendline",
+        "2K TSI220 Comfortline",
+        "2K TSI220 Beach",
+        "2KN TSI160",
+        "2KN TSI220",
+        "2KN TDI250"
+      ],
+      "2020": [
+        "2K TSI220 Trendline",
+        "2K TSI220 Comfortline",
+        "2KN TSI160",
+        "2KN TSI220",
+        "2KN TDI250",
+        "2KN TSI220 Urban Edition"
+      ],
+      "2021": [
+        "5 TDI280",
+        "5 TSI220",
+        "5 TDI320",
+        "5 TDI320 Life",
+        "5 TSI220 Life",
+        "5 California 2.0 TD",
+        "5 California 1.5T"
+      ],
+      "2022": [
+        "5 TSI220",
+        "5 TDI280",
+        "5 TDI320",
+        "5 TSI220 Life",
+        "5 TDI320 Life",
+        "5 California 1.5T",
+        "5 California 2.0 TD"
+      ],
+      "2023": [
+        "5 TSI220",
+        "5 TDI280",
+        "5 TDI320",
+        "5 TSI220 Life",
+        "5 TDI320 Life",
+        "5 California 1.5T",
+        "5 California 2.0 TD"
+      ],
+      "2024": [
+        "5 TSI220",
+        "5 TDI280",
+        "5 TDI320",
+        "5 TSI220 Life",
+        "5 TDI320 Life",
+        "5 California 1.5T",
+        "5 California 2.0 TD"
+      ],
+      "2025": [
+        "5 TSI220",
+        "5 TDI280",
+        "5 TDI320",
+        "5 TSI220 Life",
+        "5 TDI320 Life",
+        "5 California 1.5T",
+        "5 California 2.0 TD"
+      ],
+      "2026": [
+        "5 TSI220",
+        "5 TDI320",
+        "5 California 1.5T",
+        "5 California 2.0 TD"
+      ]
     }
   },
   "Volvo": {
@@ -83971,6 +85536,25 @@
       ],
       "2012": [
         "T5"
+      ]
+    },
+    "ES90": {
+      "2025": [
+        "Plus Single Motor",
+        "Ultra Single Motor"
+      ],
+      "2026": [
+        "Plus Single Motor",
+        "Ultra Single Motor"
+      ]
+    },
+    "EX30 Cross Country": {
+      "2025": [
+        "Standard"
+      ],
+      "2026": [
+        "P8",
+        "Standard"
       ]
     }
   },
@@ -85208,6 +86792,24 @@
       "2026": [
         "Premium"
       ]
+    },
+    "B8": {
+      "2025": [
+        "Standard"
+      ],
+      "2026": [
+        "Standard"
+      ]
+    },
+    "D9": {
+      "2025": [
+        "Standard 2WD",
+        "Standard AWD"
+      ],
+      "2026": [
+        "Standard 2WD",
+        "Standard AWD"
+      ]
     }
   },
   "Iveco": {
@@ -85257,6 +86859,346 @@
       ],
       "2026": [
         "LWB"
+      ]
+    }
+  },
+  "GAC": {
+    "Aion UT": {
+      "2026": [
+        "Luxury",
+        "Premium"
+      ]
+    },
+    "Aion V": {
+      "2025": [
+        "Luxury",
+        "Premium"
+      ],
+      "2026": [
+        "Luxury",
+        "Premium"
+      ]
+    },
+    "Emzoom": {
+      "2025": [
+        "Luxury"
+      ],
+      "2026": [
+        "Luxury",
+        "Premium"
+      ]
+    },
+    "M8": {
+      "2025": [
+        "PHEV Premium",
+        "PHEV Luxury"
+      ],
+      "2026": [
+        "PHEV Luxury",
+        "PHEV Premium"
+      ]
+    }
+  },
+  "Great Wall": {
+    "SA220": {
+      "2009": [
+        "Super Luxury"
+      ],
+      "2010": [
+        "Super Luxury"
+      ]
+    },
+    "Steed": {
+      "2016": [
+        "NBP 2.4 4x2",
+        "NBP 2.0 TD 4x2",
+        "NBP 2.0 TD 4x4"
+      ],
+      "2017": [
+        "K2",
+        "NBP 2.4 4x2",
+        "NBP 2.0 TD 4x2",
+        "NBP 2.0 TD 4x4"
+      ],
+      "2018": [
+        "K2",
+        "NBP 2.4 4x2",
+        "NBP 2.0 TD 4x2",
+        "NBP 2.0 TD 4x4"
+      ],
+      "2019": [
+        "K2",
+        "NBP 2.4 4x2",
+        "NBP 2.0 TD 4x2",
+        "NBP 2.0 TD 4x4"
+      ],
+      "2020": [
+        "K2",
+        "NBP 2.4 4x2",
+        "NBP 2.0 TD 4x2",
+        "NBP 2.0 TD 4x4"
+      ]
+    },
+    "V200": {
+      "2011": [
+        "K2 4x4",
+        "K2 4x2"
+      ],
+      "2012": [
+        "K2 4x4",
+        "K2 4x2"
+      ],
+      "2013": [
+        "K2 4x4",
+        "K2 4x2"
+      ],
+      "2014": [
+        "K2 4x4",
+        "K2 4x2"
+      ]
+    },
+    "V240": {
+      "2009": [
+        "K2 Super Luxury 4x2",
+        "K2 Super Luxury 4x4"
+      ],
+      "2010": [
+        "K2 4x2",
+        "K2 4x4",
+        "K2 Super Luxury 4x2",
+        "K2 Super Luxury 4x4"
+      ],
+      "2011": [
+        "K2 4x2",
+        "K2 Super Luxury 4x2",
+        "K2 4x4",
+        "K2 Super Luxury 4x4"
+      ],
+      "2012": [
+        "K2 4x2",
+        "K2 4x4"
+      ],
+      "2013": [
+        "K2 4x2",
+        "K2 4x4"
+      ],
+      "2014": [
+        "K2 4x2",
+        "K2 4x4"
+      ]
+    },
+    "X200": {
+      "2011": [
+        "K2"
+      ],
+      "2012": [
+        "K2"
+      ],
+      "2013": [
+        "K2"
+      ],
+      "2014": [
+        "K2"
+      ]
+    },
+    "X240": {
+      "2009": [
+        "Standard"
+      ],
+      "2010": [
+        "Standard"
+      ],
+      "2011": [
+        "CC6460KY",
+        "CC6461KY"
+      ],
+      "2012": [
+        "CC6461KY"
+      ],
+      "2013": [
+        "CC6461KY"
+      ]
+    }
+  },
+  "HDT": {
+    "Aero": {
+      "1989": [
+        "VN"
+      ],
+      "1990": [
+        "VN",
+        "VN Series II"
+      ],
+      "1991": [
+        "VN Series II"
+      ]
+    },
+    "Bathurst Group III": {
+      "1989": [
+        "Standard"
+      ]
+    },
+    "VC Retro": {
+      "2008": [
+        "VE Group 1",
+        "VE Group 2"
+      ],
+      "2009": [
+        "VE Group 1",
+        "VE Group 2 3.6",
+        "VE Group 2 6.0",
+        "VE Group 3",
+        "VE Group 3 Stage 2"
+      ],
+      "2010": [
+        "VE Group 2",
+        "VE Group 3",
+        "VE Group 3 Stage 2",
+        "VE Group 4 30th Anniversary"
+      ]
+    },
+    "VH Retro": {
+      "2008": [
+        "VE Group 1",
+        "VE Group 2"
+      ],
+      "2009": [
+        "VE Group 3",
+        "VE Group 1",
+        "VE Group 2 3.6",
+        "VE Group 2 6.0",
+        "VE Group 3 Stage 2"
+      ],
+      "2010": [
+        "VE Group 2",
+        "VE Group 3",
+        "VE Group 3 Stage 2"
+      ]
+    },
+    "VK LM5000": {
+      "1987": [
+        "Standard"
+      ]
+    },
+    "VK Retro": {
+      "2012": [
+        "VE Group A"
+      ]
+    },
+    "VL Corsa": {
+      "1986": [
+        "Standard"
+      ]
+    },
+    "VL Group 3": {
+      "1987": [
+        "Standard"
+      ]
+    },
+    "VL Group A": {
+      "1986": [
+        "SS Group A"
+      ]
+    },
+    "VL Retro": {
+      "2011": [
+        "VE SS Group A",
+        "VE SS Group A Plus"
+      ],
+      "2012": [
+        "VE SS Group A Plus"
+      ]
+    }
+  },
+  "JMC": {
+    "Vigus": {
+      "2013": [
+        "LX"
+      ],
+      "2014": [
+        "LX 2.4 4x2",
+        "LX 2.4 4x4",
+        "LX 2.4 TD 4x2",
+        "LX 2.4 TD 4x4",
+        "SLX 2.4 4x2",
+        "SLX 2.4 TD 4x2",
+        "SLX 2.4 TD 4x4"
+      ],
+      "2015": [
+        "LX 2.4 4x2",
+        "LX 2.4 4x4",
+        "LX 2.4 TD 4x2",
+        "LX 2.4 TD 4x4",
+        "SLX 2.4 4x2",
+        "SLX 2.4 TD 4x2",
+        "SLX 2.4 TD 4x4"
+      ],
+      "2017": [
+        "LX 4x2",
+        "LX 4x4",
+        "SLX"
+      ],
+      "2018": [
+        "LX 4x2",
+        "LX 4x4",
+        "SLX"
+      ],
+      "2026": [
+        "Plus",
+        "Standard"
+      ]
+    }
+  },
+  "Leyland": {
+    "Force 7V": {
+      "1974": [
+        "Standard"
+      ]
+    },
+    "Marina": {
+      "1972": [
+        "Deluxe 1.5",
+        "Deluxe 1.7",
+        "Super Deluxe 1.7",
+        "Super Deluxe 1.5",
+        "TC"
+      ],
+      "1973": [
+        "Deluxe 1.5",
+        "Deluxe 1.7",
+        "Deluxe 2.6",
+        "Super Deluxe 1.5",
+        "Super Deluxe 1.7",
+        "Super Deluxe 2.6",
+        "TC"
+      ],
+      "1974": [
+        "Deluxe 1.7",
+        "Deluxe 2.6",
+        "Super Deluxe 1.7",
+        "Super Deluxe 2.6"
+      ],
+      "1975": [
+        "Deluxe 1.7",
+        "Deluxe 2.6",
+        "Super Deluxe 1.7",
+        "Super Deluxe 2.6"
+      ]
+    },
+    "P76": {
+      "1973": [
+        "Deluxe",
+        "Executive",
+        "Super 4.4",
+        "Super 2.6",
+        "V8"
+      ],
+      "1974": [
+        "Deluxe",
+        "Executive",
+        "Super",
+        "Targa",
+        "V8"
       ]
     }
   }

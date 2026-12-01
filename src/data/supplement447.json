@@ -43018,7 +43018,7 @@
       "transmission": "1-speed automatic",
       "seats": 4,
       "cargo": null,
-      "acceleration": 9.0,
+      "acceleration": 11.3,
       "topSpeed": 161,
       "fuelTank": 35,
       "engine": "1.4L I4 Petrol + Electric (range extender)",
@@ -43026,15 +43026,18 @@
       "cylinders": 4,
       "aspiration": "NA",
       "power": 111,
-      "torque": 370,
+      "torque": 215,
       "fc": 0.9,
       "fh": 1.3,
       "fx": 1.2,
       "weight": 1721,
       "price": "$59,990",
       "body": "Hatch",
-      "src": "/research/holden/volt/2012/no-badge/888b1a26-bd8a-4379-9c5a-aa6a41af3956",
-      "quarterMile": "~16.9 sec"
+      "src": "/research/holden/volt/2012/no-badge/888b1a26-bd8a-4379-9c5a-aa6a41af3956 (combined system output)",
+      "est": [
+        "torque"
+      ],
+      "quarterMile": "~18.4 sec"
     },
     "Holden|Volt|2013|Standard": {
       "fuelType": "plug-in hybrid",
@@ -43042,7 +43045,7 @@
       "transmission": "1-speed automatic",
       "seats": 4,
       "cargo": null,
-      "acceleration": 9.0,
+      "acceleration": 11.3,
       "topSpeed": 161,
       "fuelTank": 35,
       "engine": "1.4L I4 Petrol + Electric (range extender)",
@@ -43050,15 +43053,18 @@
       "cylinders": 4,
       "aspiration": "NA",
       "power": 111,
-      "torque": 370,
+      "torque": 215,
       "fc": 0.9,
       "fh": 1.3,
       "fx": 1.2,
       "weight": 1721,
       "price": "$59,990",
       "body": "Hatch",
-      "src": "/research/holden/volt/2013/no-badge/41126471-19ea-4e64-a0dd-ad250845ca1c",
-      "quarterMile": "~16.9 sec"
+      "src": "/research/holden/volt/2013/no-badge/41126471-19ea-4e64-a0dd-ad250845ca1c (combined system output)",
+      "est": [
+        "torque"
+      ],
+      "quarterMile": "~18.4 sec"
     }
   }
 }

@@ -1,0 +1,110 @@
+{
+  "make": "Denza",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Denza|D9|2025|Standard AWD": {
+      "fuelType": "electric",
+      "drivetrain": "AWD",
+      "transmission": "1-speed automatic",
+      "seats": 7,
+      "cargo": null,
+      "acceleration": 6.9,
+      "topSpeed": 185,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 275,
+      "torque": 575,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2865,
+      "price": "$97,123",
+      "body": "People Mover",
+      "src": "/research/denza/d9/2025/no-badge/50a83b04-1a4d-4323-b590-1ba0d09b0c35 (power/torque: carexpert.com.au (JATO data, matched on nearest list price))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.1 sec"
+    },
+    "Denza|D9|2025|Standard 2WD": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 7,
+      "cargo": null,
+      "acceleration": 9.5,
+      "topSpeed": 175,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 230,
+      "torque": 480,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2764,
+      "price": "$88,185",
+      "body": "People Mover",
+      "src": "/research/denza/d9/2025/no-badge/5d4284a9-e9ef-4687-b8cc-1215eed6f4f4 (power/torque: carexpert.com.au (JATO data, matched on nearest list price))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~17.2 sec"
+    },
+    "Denza|D9|2026|Standard 2WD": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 7,
+      "cargo": null,
+      "acceleration": 9.5,
+      "topSpeed": 175,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 230,
+      "torque": 480,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2764,
+      "price": "$88,185",
+      "body": "People Mover",
+      "src": "/research/denza/d9/2026/no-badge/3909508e-50e0-4999-a672-843da1876a2b (power/torque: carexpert.com.au (JATO data, matched on nearest list price))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~17.2 sec"
+    },
+    "Denza|D9|2026|Standard AWD": {
+      "fuelType": "electric",
+      "drivetrain": "AWD",
+      "transmission": "1-speed automatic",
+      "seats": 7,
+      "cargo": null,
+      "acceleration": 6.9,
+      "topSpeed": 185,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 275,
+      "torque": 575,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2865,
+      "price": "$97,123",
+      "body": "People Mover",
+      "src": "/research/denza/d9/2026/no-badge/af635bd5-de51-4845-9979-1615e6f80e26 (power/torque: carexpert.com.au (JATO data, matched on nearest list price))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.1 sec"
+    }
+  }
+}

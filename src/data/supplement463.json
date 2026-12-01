@@ -1,0 +1,70 @@
+{
+  "make": "Omoda",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Omoda|Omoda 9|2025|Virtue": {
+      "fuelType": "plug-in hybrid",
+      "drivetrain": "AWD",
+      "transmission": "CVT",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 4.9,
+      "topSpeed": 275,
+      "fuelTank": 70,
+      "engine": "1.5L I4 Turbo Petrol PHEV",
+      "displacement": 1499,
+      "cylinders": 4,
+      "aspiration": "Turbo",
+      "power": 395,
+      "torque": 770,
+      "fc": 1.8,
+      "fh": 0.9,
+      "fx": 1.4,
+      "weight": 2195,
+      "price": "$61,990",
+      "body": "SUV",
+      "src": "/research/omoda/omoda-9/2025/virtue/01b199e3-8224-43ca-a6c5-307b01fe2368 (combined system output)",
+      "accelClaimed": true,
+      "payload": 375,
+      "est": [
+        "fc",
+        "fh",
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~13.2 sec"
+    },
+    "Omoda|Omoda 9|2026|Virtue": {
+      "fuelType": "plug-in hybrid",
+      "drivetrain": "AWD",
+      "transmission": "CVT",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 4.9,
+      "topSpeed": 275,
+      "fuelTank": 70,
+      "engine": "1.5L I4 Turbo Petrol PHEV",
+      "displacement": 1499,
+      "cylinders": 4,
+      "aspiration": "Turbo",
+      "power": 395,
+      "torque": 770,
+      "fc": 1.8,
+      "fh": 0.9,
+      "fx": 1.4,
+      "weight": 2195,
+      "price": "$61,990",
+      "body": "SUV",
+      "src": "/research/omoda/omoda-9/2026/virtue/c491a0ef-0a69-43a3-8119-b64ad7d52292 (combined system output)",
+      "accelClaimed": true,
+      "payload": 375,
+      "est": [
+        "fc",
+        "fh",
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~13.2 sec"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "make": "Hyundai",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Hyundai|Elexio|2025|OE1.V1 Elite": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 8,
+      "topSpeed": 165,
+      "towing": 1250,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 160,
+      "torque": 335,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2105,
+      "price": "$61,990",
+      "body": "SUV",
+      "src": "/research/hyundai/elexio/2025/elite/f04c63af-e06d-4474-9584-14ec236d37b9 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~16.1 sec"
+    },
+    "Hyundai|Elexio|2026|OE1.V1": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 8,
+      "topSpeed": 165,
+      "towing": 1250,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 160,
+      "torque": 335,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2105,
+      "price": "$58,990",
+      "body": "SUV",
+      "src": "/research/hyundai/elexio/2026/no-badge/28573b89-04f2-4db0-b707-a60b8340adb4 (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~16.1 sec"
+    },
+    "Hyundai|Elexio|2026|OE1.V1 Elite": {
+      "fuelType": "electric",
+      "drivetrain": "FWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 8,
+      "topSpeed": 165,
+      "towing": 1250,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 160,
+      "torque": 335,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 2105,
+      "price": "$61,990",
+      "body": "SUV",
+      "src": "/research/hyundai/elexio/2026/elite/79bd349c-5a3d-42a6-8ee6-c2c2b9d8288b (power/torque: carexpert.com.au (JATO data, matched on list price))",
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~16.1 sec"
+    }
+  }
+}

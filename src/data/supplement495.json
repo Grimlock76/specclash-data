@@ -1,0 +1,56 @@
+{
+  "make": "Leapmotor",
+  "source": "carsales structure/prices + power/torque cross-checked from WhichCar, CarsGuide, boostedfalcon, aussiefords, uniquecarsandparts, GoAuto (2026-12)",
+  "specs": {
+    "Leapmotor|B05|2026|A03 Design LR": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 6.7,
+      "topSpeed": 170,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 160,
+      "torque": 335,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1780,
+      "body": "Hatch",
+      "src": "/research/leapmotor/b05/2026/design-lr/5d53a4a9-5602-4d3a-b90e-f653631719ac (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~14.9 sec"
+    },
+    "Leapmotor|B05|2026|A03 Style": {
+      "fuelType": "electric",
+      "drivetrain": "RWD",
+      "transmission": "1-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 7.5,
+      "topSpeed": 175,
+      "engine": "Electric",
+      "aspiration": "Electric",
+      "power": 160,
+      "torque": 335,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": 1700,
+      "body": "Hatch",
+      "src": "/research/leapmotor/b05/2026/style/34886c6c-469c-4271-b94d-f8331c23af92 (power/torque: carexpert.com.au (JATO data, single output across range))",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed"
+      ],
+      "quarterMile": "~15.6 sec"
+    }
+  }
+}

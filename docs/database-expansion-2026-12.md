@@ -59,3 +59,45 @@ Weights and 0-100 times for these are "~" estimates.
 **Left out on purpose:**
 - Cortina TD 2.0, Fairlane ZA–ZC and LTD P5/P6/FD, because the sources disagreed or didn't have figures.
 - Gemini 1.8 diesel.
+
+## v3.43: vans, new 2025–26 models and missing makes
+Totals after this release: 200 makes, 1,827 models, 46,935 trim-years. Every trim resolves in the app.
+
+**Added from carsales, including structure, price and specs:**
+- **Vans and utes:** LDV G10/D90/V80/Deliver 7/Terron 9, Peugeot Partner/Expert/Boxer, Renault Master/Symbioz, VW Caddy, Mercedes V-Class/Vito Tourer, Fiat Scudo, Hyundai Staria Load, Toyota Tundra, Ford Ranger Super Duty, JMC Vigus
+- **New Chinese models:** BYD Sealion 5/8, Atto 2 DM-i, M9; Chery C5/Tiggo 8 Pro Max; Jaecoo J5/J7; MG QS/MG7/U9; Omoda 9; Denza B8; GAC M8/Emzoom
+- **Performance and luxury:** BMW M6/M8/X3 M/X4 M/X5 M/X6 M; Ferrari Amalfi, 849 Testarossa, 296 Speciale; Maserati GT2 Stradale, MCPura; Skoda Scala
+- **New makes:**
+  - HDT: VC/VH/VK/VL Retro, Group A/3, LM5000, Corsa
+  - Great Wall: V200/V240/X200/X240/SA220/Steed
+  - Leyland: Marina, Force 7V, P76 (P76 figures from CarsGuide/WhichCar)
+  - GWM Haval H6GT/H8
+
+**Power from CarExpert:** carsales has no power figures yet for some brand-new models, so these use CarExpert's JATO power figure, matched on list price. Torque is a "~" estimate.
+- Audi RS/S e-tron GT
+- BYD Atto 1
+- Cadillac Optiq/Vistiq
+- Chery E5
+- Denza D9
+- GAC Aion V/UT
+- Geely EX2
+- Hyundai Elexio
+- LDV eDeliver 7
+- Leapmotor B05
+- Mazda 6e/CX-6e
+- MG IM5/IM6/MGS6 EV/MG4 Urban
+- Renault Scenic E-Tech
+- Subaru Trailseeker/Uncharted
+- Volvo ES90/EX30 CC
+
+**Hybrid and PHEV fix:** carsales' headline power figure for hybrids is the petrol engine alone. These entries now use the combined system output instead, taken from carsales' "Combined Power", CarExpert/JATO, or the manufacturer and press (Jaecoo J7 SHS/SHS-P, BYD Atto 2 DM-i). Examples:
+- Tundra hybrid: 326 kW
+- Ferrari 849 Testarossa: 772 kW
+- Omoda 9: 395 kW
+- Sealion 8: 205/359 kW
+
+**Cross-check:** 2022+ entries were compared with CarExpert's power figures. The remaining differences are older-generation vans, because CarExpert only lists the current range.
+
+**Still missing:**
+- Peugeot e-Partner/e-Expert, Mercedes eVito/eSprinter, Ford E-Transit Custom, Kia PV5, Farizon, Leapmotor B03X, Suzuki e Vitara, Volvo EX60, Audi SQ6 e-tron: no power figure from any source yet
+- Holden/HSV/Ford performance variants, plus about 1,700 pre-2000 or obscure classic nameplates (Daimler, Bolwell, Elfin, Bedford, etc.)
