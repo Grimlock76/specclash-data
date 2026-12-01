@@ -40,7 +40,7 @@
       "cylinders": 4,
       "aspiration": "Naturally Aspirated",
       "fuelType": "hybrid",
-      "power": 110,
+      "power": 145,
       "torque": 195,
       "fc": 7.5,
       "fh": 6.2,
@@ -55,7 +55,8 @@
         "torque",
         "topSpeed"
       ],
-      "quarterMile": "~17.9 sec"
+      "quarterMile": "~17.9 sec",
+      "powerNote": "carsales combined output"
     },
     "Subaru|Forester|2025|Hybrid S (S5)": {
       "topSpeed": 175,
@@ -69,7 +70,7 @@
       "cylinders": 4,
       "aspiration": "Naturally Aspirated",
       "fuelType": "hybrid",
-      "power": 110,
+      "power": 145,
       "torque": 195,
       "fc": 7.5,
       "fh": 6.2,
@@ -84,7 +85,8 @@
         "torque",
         "topSpeed"
       ],
-      "quarterMile": "~17.9 sec"
+      "quarterMile": "~17.9 sec",
+      "powerNote": "carsales combined output"
     },
     "Subaru|Forester|2025|Premium": {
       "topSpeed": 195,

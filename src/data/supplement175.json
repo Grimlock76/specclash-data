@@ -351,7 +351,7 @@
       "cylinders": 3,
       "drivetrain": "FWD",
       "transmission": "1-speed auto",
-      "power": 150,
+      "power": 157,
       "torque": 330,
       "weight": 1745,
       "seats": 5,
@@ -366,7 +366,8 @@
       "cargo": 388,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales (e-4ORCE 157 kW)"
     },
     "Nissan|X-Trail|2023|ST-L e-Power": {
       "engine": "1.5L I3 VC-Turbo e-POWER",
@@ -375,7 +376,7 @@
       "cylinders": 3,
       "drivetrain": "FWD",
       "transmission": "1-speed auto",
-      "power": 150,
+      "power": 157,
       "torque": 330,
       "weight": 1745,
       "seats": 5,
@@ -390,7 +391,8 @@
       "cargo": 388,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales (e-4ORCE 157 kW)"
     },
     "Nissan|X-Trail|2023|Ti e-Power": {
       "engine": "1.5L I3 VC-Turbo e-POWER",
@@ -399,7 +401,7 @@
       "cylinders": 3,
       "drivetrain": "FWD",
       "transmission": "1-speed auto",
-      "power": 150,
+      "power": 157,
       "torque": 330,
       "weight": 1745,
       "seats": 5,
@@ -414,7 +416,8 @@
       "cargo": 388,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales (e-4ORCE 157 kW)"
     },
     "Nissan|X-Trail|2023|Ti-L e-4ORCE": {
       "engine": "1.5L I3 VC-Turbo e-POWER e-4ORCE",

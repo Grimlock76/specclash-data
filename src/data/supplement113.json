@@ -220,7 +220,7 @@
       "engine": "1.5L Turbo PHEV",
       "displacement": 1477,
       "cylinders": 3,
-      "power": 183,
+      "power": 192,
       "torque": 330,
       "transmission": "7sp DCT",
       "drivetrain": "FWD",
@@ -232,7 +232,8 @@
       "seats": 5,
       "price": "~$64,990",
       "aspiration": "BorgWarner Single-Turbo",
-      "fx": 1.7
+      "fx": 1.7,
+      "powerNote": "carsales combined output"
     },
     "Volvo|XC40|2021|T4 Momentum": {
       "engine": "2.0L Turbo T4",
@@ -298,7 +299,7 @@
       "engine": "1.5L Turbo PHEV",
       "displacement": 1477,
       "cylinders": 3,
-      "power": 183,
+      "power": 192,
       "torque": 330,
       "transmission": "7sp DCT",
       "drivetrain": "FWD",
@@ -317,7 +318,8 @@
         "fc",
         "fh"
       ],
-      "fh": 1.5
+      "fh": 1.5,
+      "powerNote": "carsales combined output"
     },
     "Volvo|XC40|2022|T4 Momentum": {
       "engine": "2.0L Turbo T4",
@@ -416,7 +418,7 @@
       "engine": "1.5L Turbo PHEV",
       "displacement": 1477,
       "cylinders": 3,
-      "power": 183,
+      "power": 192,
       "torque": 330,
       "transmission": "7sp DCT",
       "drivetrain": "FWD",
@@ -437,7 +439,8 @@
         "cargo"
       ],
       "fh": 1.5,
-      "cargo": 460
+      "cargo": 460,
+      "powerNote": "carsales combined output"
     },
     "Volvo|XC40|2023|T4 Momentum": {
       "engine": "2.0L Turbo T4",

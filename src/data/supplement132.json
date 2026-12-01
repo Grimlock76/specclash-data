@@ -977,7 +977,7 @@
       "cylinders": 4,
       "drivetrain": "FWD",
       "transmission": "e-CVT",
-      "power": 97,
+      "power": 171,
       "torque": 210,
       "weight": 2335,
       "seats": 9,
@@ -993,7 +993,8 @@
       "est": [
         "fc",
         "fh"
-      ]
+      ],
+      "powerNote": "carsales + Ford (171 kW)"
     },
     "Ford|Transit Custom|2026|Trend": {
       "engine": "2.0L 4-cyl EcoBlue Diesel",
@@ -1050,7 +1051,7 @@
       "cylinders": 4,
       "drivetrain": "FWD",
       "transmission": "e-CVT",
-      "power": 97,
+      "power": 171,
       "torque": 210,
       "weight": 2335,
       "seats": 9,
@@ -1066,7 +1067,8 @@
       "est": [
         "fc",
         "fh"
-      ]
+      ],
+      "powerNote": "carsales + Ford (171 kW)"
     }
   }
 }

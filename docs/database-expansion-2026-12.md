@@ -101,3 +101,38 @@ Totals after this release: 200 makes, 1,827 models, 46,935 trim-years. Every tri
 **Still missing:**
 - Peugeot e-Partner/e-Expert, Mercedes eVito/eSprinter, Ford E-Transit Custom, Kia PV5, Farizon, Leapmotor B03X, Suzuki e Vitara, Volvo EX60, Audi SQ6 e-tron: no power figure from any source yet
 - Holden/HSV/Ford performance variants, plus about 1,700 pre-2000 or obscure classic nameplates (Daimler, Bolwell, Elfin, Bedford, etc.)
+
+## v3.44: audit of hybrids already in the database
+I checked all 841 hybrid and PHEV trims against carsales' published "Combined Power". 486 already matched. These ones were corrected:
+
+| Model | Years | Before | After |
+|---|---|---|---|
+| Ford Transit Custom PHEV | | 97 kW | 171 kW |
+| GWM Tank 500 PHEV | | 348 kW, wrong 3.0 V6 engine | 300 kW / 750 Nm, 2.0T I4 |
+| GWM Tank 300 PHEV | | 220–240 kW | 255 kW |
+| Mitsubishi Outlander PHEV | 2020–21 | | 157 kW |
+| Mitsubishi Outlander PHEV | 2022–23 | | 185 kW |
+| Toyota Corolla Cross Hybrid | 2022–23 | 112 kW | 146 kW |
+| Toyota Kluger Hybrid | 2021 | | 184 kW |
+| Toyota Yaris Cross AWD | | | 85 kW |
+| Toyota Corolla Hybrid | 2023 | | 103 kW |
+| Toyota Crown | 2025 | | 172 kW |
+| Nissan X-Trail e-Power | 2023 | | 157 kW |
+| Subaru Forester Hybrid | 2025 | | 145 kW |
+| Kia Sorento HEV | 2022–23 | | 169 kW |
+| Honda Accord e:HEV | | | 158 kW, then 152 kW from 2024 |
+| Haval Jolion HEV | | | 140 kW |
+| Haval H6 GT HEV | | | 179 kW |
+| CUPRA Leon e-Hybrid | | | 180 kW |
+| Volvo XC40 T5 PHEV | | | 192 kW |
+| Peugeot 408 PHEV | | | 165 kW |
+| Bentley Flying Spur Hybrid | 2021–23 | | 400 kW |
+| Mercedes E300 BlueTEC Hybrid | | 150 kW, wrong engine | 170 kW / 750 Nm, 2.1 I4 diesel |
+
+**Left as they were on purpose:**
+- Santa Fe and Sportage PHEV at 195 kW, which is the official figure; carsales lists the HEV.
+- Porsche E-Hybrids and Eclipse Cross PHEV, where the variant match was ambiguous.
+- Jaecoo J7 SHS, where carsales' 206 kW conflicts with the manufacturer and press.
+- Gen-1 Outlander PHEV, which never had an official combined figure.
+
+Not checked: models not sold here (no carsales data, e.g. Acura, Lincoln, Chrysler Pacifica).

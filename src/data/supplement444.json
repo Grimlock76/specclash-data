@@ -6524,7 +6524,7 @@
       "aspiration": "IHI Single-Turbo",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 130,
+      "power": 140,
       "torque": 265,
       "weight": 1500,
       "seats": 5,
@@ -6537,13 +6537,14 @@
       "topSpeed": 170,
       "price": "~$36,990",
       "accelClaimed": false,
-      "quarterMile": "~16.5 sec"
+      "quarterMile": "~16.5 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Jolion|2024|Hybrid Ultra": {
       "engine": "1.5L Turbo + Electric",
       "displacement": 1498,
       "cylinders": 4,
-      "power": 145,
+      "power": 140,
       "torque": 375,
       "transmission": "2sp DHT",
       "drivetrain": "FWD",
@@ -6558,7 +6559,8 @@
       "price": "~$37,390",
       "aspiration": "BorgWarner Single-Turbo",
       "accelClaimed": false,
-      "quarterMile": "~16.5 sec"
+      "quarterMile": "~16.5 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Jolion|2024|Lux": {
       "engine": "1.5L I4 Turbo",
@@ -6591,7 +6593,7 @@
       "aspiration": "IHI Single-Turbo PHEV",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 145,
+      "power": 140,
       "torque": 530,
       "weight": 1620,
       "seats": 5,
@@ -6604,7 +6606,8 @@
       "topSpeed": 175,
       "price": "~$39,990",
       "accelClaimed": false,
-      "quarterMile": "~15.9 sec"
+      "quarterMile": "~15.9 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Jolion|2024|Premium": {
       "engine": "4B15A 1.5T I4",

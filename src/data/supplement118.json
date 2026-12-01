@@ -773,7 +773,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "FWD",
-      "power": 112,
+      "power": 146.0,
       "torque": 199,
       "weight": 1435,
       "seats": 5,
@@ -784,7 +784,8 @@
       "topSpeed": 180,
       "price": "~$38,990",
       "aspiration": "NA",
-      "quarterMile": "~16.8 sec"
+      "quarterMile": "~16.8 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Corolla Cross|2022|GXL Hybrid": {
       "engine": "2.0L Hybrid",
@@ -793,7 +794,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "FWD",
-      "power": 112,
+      "power": 146.0,
       "torque": 199,
       "weight": 1435,
       "seats": 5,
@@ -804,7 +805,8 @@
       "topSpeed": 180,
       "price": "~$42,990",
       "aspiration": "NA",
-      "quarterMile": "~16.8 sec"
+      "quarterMile": "~16.8 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Corolla Cross|2022|ZR Hybrid AWD": {
       "engine": "2.0L Hybrid",
@@ -833,7 +835,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "FWD",
-      "power": 112,
+      "power": 146.0,
       "torque": 199,
       "weight": 1435,
       "seats": 5,
@@ -844,7 +846,8 @@
       "topSpeed": 180,
       "price": "~$39,990",
       "aspiration": "NA",
-      "quarterMile": "~16.8 sec"
+      "quarterMile": "~16.8 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Corolla Cross|2023|GXL Hybrid": {
       "engine": "2.0L Hybrid",
@@ -853,7 +856,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "FWD",
-      "power": 112,
+      "power": 146.0,
       "torque": 199,
       "weight": 1435,
       "seats": 5,
@@ -864,7 +867,8 @@
       "topSpeed": 180,
       "price": "~$43,990",
       "aspiration": "NA",
-      "quarterMile": "~16.8 sec"
+      "quarterMile": "~16.8 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Corolla Cross|2023|ZR Hybrid AWD": {
       "engine": "2.0L Hybrid",
@@ -873,7 +877,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "AWD",
-      "power": 135,
+      "power": 146,
       "torque": 199,
       "weight": 1530,
       "seats": 5,
@@ -884,7 +888,8 @@
       "topSpeed": 180,
       "price": "~$50,990",
       "aspiration": "NA",
-      "quarterMile": "~16.2 sec"
+      "quarterMile": "~16.2 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|HiLux|2020|SR5+": {
       "engine": "2.8L Turbo Diesel Inline-4",
@@ -1039,7 +1044,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "AWD",
-      "power": 91,
+      "power": 85,
       "torque": 141,
       "weight": 1385,
       "seats": 5,
@@ -1054,7 +1059,8 @@
       "cargo": 270,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Toyota|Yaris Cross|2022|GX Hybrid": {
       "engine": "1.5L Hybrid Inline-3",
@@ -1103,7 +1109,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "AWD",
-      "power": 91,
+      "power": 85,
       "torque": 141,
       "weight": 1385,
       "seats": 5,
@@ -1114,7 +1120,8 @@
       "topSpeed": 170,
       "price": "~$43,490",
       "aspiration": "NA",
-      "quarterMile": "~17.8 sec"
+      "quarterMile": "~17.8 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Yaris Cross|2023|GX Hybrid": {
       "engine": "1.5L Hybrid Inline-3",
@@ -1163,7 +1170,7 @@
       "transmission": "CVT",
       "fuelType": "hybrid",
       "drivetrain": "AWD",
-      "power": 91,
+      "power": 85,
       "torque": 141,
       "weight": 1385,
       "seats": 5,
@@ -1174,7 +1181,8 @@
       "topSpeed": 170,
       "price": "~$43,990",
       "aspiration": "NA",
-      "quarterMile": "~17.8 sec"
+      "quarterMile": "~17.8 sec",
+      "powerNote": "carsales combined output"
     },
     "Mazda|CX-60|2023|PHEV GT": {
       "engine": "2.5L PHEV Inline-4 + Motor",
@@ -1367,7 +1375,7 @@
       "transmission": "Auto",
       "drivetrain": "AWD",
       "fuelType": "hybrid",
-      "power": 165,
+      "power": 185,
       "torque": 332,
       "weight": 2030,
       "seats": 7,
@@ -1378,7 +1386,8 @@
       "acceleration": 5.8,
       "topSpeed": 180,
       "price": "~$54,490",
-      "aspiration": "NA"
+      "aspiration": "NA",
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2022|PHEV LS": {
       "engine": "2.4L PHEV Inline-4 + Dual Motor",
@@ -1387,7 +1396,7 @@
       "transmission": "Auto",
       "drivetrain": "AWD",
       "fuelType": "hybrid",
-      "power": 165,
+      "power": 185,
       "torque": 332,
       "weight": 2030,
       "seats": 7,
@@ -1398,7 +1407,8 @@
       "acceleration": 5.8,
       "topSpeed": 180,
       "price": "~$59,490",
-      "aspiration": "NA"
+      "aspiration": "NA",
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2022|PHEV Exceed": {
       "engine": "2.4L PHEV Inline-4 + Dual Motor",
@@ -1407,7 +1417,7 @@
       "transmission": "Auto",
       "drivetrain": "AWD",
       "fuelType": "hybrid",
-      "power": 165,
+      "power": 185,
       "torque": 332,
       "weight": 2030,
       "seats": 7,
@@ -1418,7 +1428,8 @@
       "acceleration": 5.8,
       "topSpeed": 180,
       "price": "~$64,490",
-      "aspiration": "NA"
+      "aspiration": "NA",
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2023|PHEV ES": {
       "engine": "2.4L PHEV Inline-4 + Dual Motor",
@@ -1427,7 +1438,7 @@
       "transmission": "Auto",
       "drivetrain": "AWD",
       "fuelType": "hybrid",
-      "power": 165,
+      "power": 185,
       "torque": 332,
       "weight": 2030,
       "seats": 7,
@@ -1443,7 +1454,8 @@
       "cargo": 892,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2023|PHEV LS": {
       "engine": "2.4L PHEV Inline-4 + Dual Motor",
@@ -1452,7 +1464,7 @@
       "transmission": "Auto",
       "drivetrain": "AWD",
       "fuelType": "hybrid",
-      "power": 165,
+      "power": 185,
       "torque": 332,
       "weight": 2030,
       "seats": 7,
@@ -1468,7 +1480,8 @@
       "cargo": 892,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2023|PHEV Exceed": {
       "engine": "2.4L PHEV Inline-4 + Dual Motor",
@@ -1477,7 +1490,7 @@
       "transmission": "Auto",
       "drivetrain": "AWD",
       "fuelType": "hybrid",
-      "power": 165,
+      "power": 185,
       "torque": 332,
       "weight": 2030,
       "seats": 7,
@@ -1493,7 +1506,8 @@
       "cargo": 892,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Eclipse Cross|2022|PHEV ES": {
       "engine": "2.4L PHEV Inline-4 + Dual Motor",

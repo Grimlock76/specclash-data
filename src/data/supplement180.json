@@ -351,7 +351,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "1-speed auto",
-      "power": 165,
+      "power": 185,
       "torque": 350,
       "weight": 1930,
       "seats": 7,
@@ -368,7 +368,8 @@
         "fh",
         "cargo"
       ],
-      "cargo": 892
+      "cargo": 892,
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2022|PHEV LS": {
       "engine": "2.4L I4 PHEV",
@@ -377,7 +378,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "1-speed auto",
-      "power": 165,
+      "power": 185,
       "torque": 350,
       "weight": 1935,
       "seats": 7,
@@ -394,7 +395,8 @@
         "fh",
         "cargo"
       ],
-      "cargo": 892
+      "cargo": 892,
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     },
     "Mitsubishi|Outlander|2022|PHEV Exceed": {
       "engine": "2.4L I4 PHEV",
@@ -403,7 +405,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "1-speed auto",
-      "power": 165,
+      "power": 185,
       "torque": 350,
       "weight": 1940,
       "seats": 7,
@@ -420,7 +422,8 @@
         "fh",
         "cargo"
       ],
-      "cargo": 892
+      "cargo": 892,
+      "powerNote": "carsales + Mitsubishi (185 kW)"
     }
   }
 }

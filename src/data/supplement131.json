@@ -292,7 +292,7 @@
       "cylinders": 4,
       "drivetrain": "FWD",
       "transmission": "8-spd EAT8 Auto",
-      "power": 133,
+      "power": 165.0,
       "torque": 360,
       "weight": 1720,
       "seats": 5,
@@ -308,7 +308,8 @@
       "est": [
         "fc",
         "fh"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Peugeot|408|2024|408": {
       "engine": "1.2L 3-cyl PureTech 130",
@@ -365,7 +366,7 @@
       "cylinders": 4,
       "drivetrain": "FWD",
       "transmission": "8-spd EAT8 Auto",
-      "power": 133,
+      "power": 165.0,
       "torque": 360,
       "weight": 1720,
       "seats": 5,
@@ -381,7 +382,8 @@
       "est": [
         "fc",
         "fh"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Peugeot|408|2025|408": {
       "engine": "1.2L 3-cyl PureTech 130",

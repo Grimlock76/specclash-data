@@ -5713,11 +5713,11 @@
       "aspiration": "NA"
     },
     "Mercedes-Benz|E-Class|2009|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
       "power": 150,
-      "torque": 440,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -5860,11 +5860,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2010|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
       "power": 150,
-      "torque": 440,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6007,11 +6007,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2011|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
       "power": 150,
-      "torque": 440,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6154,11 +6154,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2012|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
       "power": 150,
-      "torque": 440,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6301,11 +6301,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2013|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
-      "power": 150,
-      "torque": 440,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
+      "power": 170.0,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6319,7 +6319,8 @@
       "topSpeed": 240,
       "cargo": 450,
       "quarterMile": "~15.1 sec",
-      "aspiration": "BorgWarner VGT Diesel Turbo"
+      "aspiration": "BorgWarner VGT Diesel Turbo",
+      "powerNote": "carsales combined output"
     },
     "Mercedes-Benz|E-Class|2014|E200": {
       "engine": "M271.860 1.8T I4",
@@ -6448,11 +6449,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2014|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
-      "power": 150,
-      "torque": 440,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
+      "power": 170.0,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6466,7 +6467,8 @@
       "topSpeed": 240,
       "cargo": 450,
       "quarterMile": "~15.1 sec",
-      "aspiration": "BorgWarner VGT Diesel Turbo"
+      "aspiration": "BorgWarner VGT Diesel Turbo",
+      "powerNote": "carsales combined output"
     },
     "Mercedes-Benz|E-Class|2015|E200": {
       "engine": "M271.860 1.8T I4",
@@ -6595,11 +6597,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2015|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
-      "power": 150,
-      "torque": 440,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
+      "power": 170.0,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6613,7 +6615,8 @@
       "topSpeed": 240,
       "cargo": 450,
       "quarterMile": "~15.1 sec",
-      "aspiration": "BorgWarner VGT Diesel Turbo"
+      "aspiration": "BorgWarner VGT Diesel Turbo",
+      "powerNote": "carsales combined output"
     },
     "Mercedes-Benz|E-Class|2016|E200": {
       "engine": "M264.914 1.5T MHEV I4",
@@ -6742,11 +6745,11 @@
       "aspiration": "BorgWarner VGT Diesel Turbo"
     },
     "Mercedes-Benz|E-Class|2016|E300 Bluetec Hybrid": {
-      "engine": "OM642.858 3.0L TDI Hybrid V6",
-      "displacement": 2987,
-      "cylinders": 6,
-      "power": 150,
-      "torque": 440,
+      "engine": "2.1L I4 Turbo Diesel Hybrid (OM651)",
+      "displacement": 2143,
+      "cylinders": 4,
+      "power": 170.0,
+      "torque": 750,
       "transmission": "7-speed automatic",
       "fuelType": "diesel",
       "fc": 7.8,
@@ -6760,7 +6763,8 @@
       "topSpeed": 240,
       "cargo": 540,
       "quarterMile": "~15.1 sec",
-      "aspiration": "BorgWarner VGT Diesel Turbo"
+      "aspiration": "BorgWarner VGT Diesel Turbo",
+      "powerNote": "carsales combined output"
     },
     "Mercedes-Benz|E-Class|2016|E43 AMG": {
       "engine": "M276.823 3.0T V6 AWD",

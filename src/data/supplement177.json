@@ -331,7 +331,7 @@
       "cylinders": 4,
       "drivetrain": "FWD",
       "transmission": "e-CVT",
-      "power": 147,
+      "power": 158,
       "torque": 335,
       "weight": 1640,
       "seats": 5,
@@ -346,7 +346,8 @@
       "cargo": 519,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "BMW|M3|2023|CS": {
       "engine": "3.0L I6 Twin-Turbo M TwinPower",

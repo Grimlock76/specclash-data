@@ -756,7 +756,7 @@
       "aspiration": "IHI Single-Turbo",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 182,
+      "power": 179,
       "torque": 375,
       "weight": 1820,
       "seats": 5,
@@ -768,7 +768,8 @@
       "acceleration": 6.5,
       "topSpeed": 188,
       "price": "~$43,990",
-      "quarterMile": "~14.8 sec"
+      "quarterMile": "~14.8 sec",
+      "powerNote": "carsales combined output"
     },
     "GWM|Haval H6|2023|Ultra": {
       "engine": "4C20C 2.0T I4",
@@ -844,7 +845,7 @@
       "aspiration": "IHI Single-Turbo",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 182,
+      "power": 179,
       "torque": 375,
       "weight": 1820,
       "seats": 5,
@@ -856,7 +857,8 @@
       "acceleration": 6.5,
       "topSpeed": 188,
       "price": "~$43,990",
-      "quarterMile": "~14.8 sec"
+      "quarterMile": "~14.8 sec",
+      "powerNote": "carsales combined output"
     },
     "GWM|Haval H9|2015|Lux": {
       "engine": "GW4C20 2.0T I4",
@@ -1262,7 +1264,7 @@
       "aspiration": "IHI Single-Turbo",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 130,
+      "power": 140,
       "torque": 265,
       "weight": 1500,
       "seats": 5,
@@ -1274,7 +1276,8 @@
       "acceleration": 8.5,
       "topSpeed": 170,
       "price": "~$36,990",
-      "quarterMile": "~16.5 sec"
+      "quarterMile": "~16.5 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Jolion|2023|Premium": {
       "engine": "4B15A 1.5T I4",
@@ -1328,7 +1331,7 @@
       "aspiration": "IHI Single-Turbo",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 130,
+      "power": 140,
       "torque": 265,
       "weight": 1500,
       "seats": 5,
@@ -1340,7 +1343,8 @@
       "acceleration": 8.5,
       "topSpeed": 170,
       "price": "~$36,990",
-      "quarterMile": "~16.5 sec"
+      "quarterMile": "~16.5 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Jolion|2023|PHEV": {
       "engine": "1.5T PHEV I4 + Electric",
@@ -1350,7 +1354,7 @@
       "aspiration": "IHI Single-Turbo PHEV",
       "transmission": "2-speed DHT",
       "drivetrain": "FWD",
-      "power": 145,
+      "power": 140,
       "torque": 530,
       "weight": 1620,
       "seats": 5,
@@ -1362,7 +1366,8 @@
       "acceleration": 7.8,
       "topSpeed": 175,
       "price": "~$39,990",
-      "quarterMile": "~15.9 sec"
+      "quarterMile": "~15.9 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Hunter|2022|Standard": {
       "engine": "4D20J 2.0T Diesel I4",

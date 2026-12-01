@@ -275,7 +275,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "8-speed auto",
-      "power": 220,
+      "power": 255,
       "torque": 530,
       "weight": 2450,
       "seats": 5,
@@ -286,7 +286,8 @@
       "topSpeed": 195,
       "price": "~$67,990",
       "aspiration": "BorgWarner Single-Turbo",
-      "quarterMile": "~15.6 sec"
+      "quarterMile": "~15.6 sec",
+      "powerNote": "carsales + GWM (255 kW)"
     },
     "Renault|Megane E-Tech|2024|EV40": {
       "engine": "Electric 40 kWh",

@@ -2033,7 +2033,7 @@
       "engine": "2.0L e:HEV",
       "displacement": 1993,
       "cylinders": 4,
-      "power": 147,
+      "power": 158,
       "torque": 315,
       "transmission": "e-CVT",
       "drivetrain": "FWD",
@@ -2046,13 +2046,14 @@
       "weight": 1590,
       "seats": 5,
       "price": "~$50,990",
-      "aspiration": "NA"
+      "aspiration": "NA",
+      "powerNote": "carsales combined output"
     },
     "Honda|Accord|2023|e:HEV Sport": {
       "engine": "2.0L e:HEV",
       "displacement": 1993,
       "cylinders": 4,
-      "power": 147,
+      "power": 158,
       "torque": 315,
       "transmission": "e-CVT",
       "drivetrain": "FWD",
@@ -2070,13 +2071,14 @@
       "cargo": 519,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Honda|Accord|2024|e:HEV Sport": {
       "engine": "2.0L e:HEV",
       "displacement": 1993,
       "cylinders": 4,
-      "power": 147,
+      "power": 152,
       "torque": 315,
       "transmission": "e-CVT",
       "drivetrain": "FWD",
@@ -2094,13 +2096,14 @@
       "cargo": 519,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Honda|Accord|2025|e:HEV Sport": {
       "engine": "2.0L e:HEV",
       "displacement": 1993,
       "cylinders": 4,
-      "power": 147,
+      "power": 152,
       "torque": 315,
       "transmission": "e-CVT",
       "drivetrain": "FWD",
@@ -2118,13 +2121,14 @@
       "cargo": 519,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Honda|Accord|2026|e:HEV Sport": {
       "engine": "2.0L e:HEV",
       "displacement": 1993,
       "cylinders": 4,
-      "power": 147,
+      "power": 152,
       "torque": 315,
       "transmission": "e-CVT",
       "drivetrain": "FWD",
@@ -2142,7 +2146,8 @@
       "cargo": 519,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     }
   }
 }

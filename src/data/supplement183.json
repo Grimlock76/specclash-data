@@ -358,7 +358,7 @@
       "cylinders": 4,
       "drivetrain": "FWD",
       "transmission": "e-CVT",
-      "power": 145,
+      "power": 158,
       "torque": 315,
       "weight": 1570,
       "seats": 5,
@@ -373,7 +373,8 @@
       "cargo": 519,
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "carsales combined output"
     },
     "Ford|F-150|2022|Lightning": {
       "engine": "Dual Motor Electric",

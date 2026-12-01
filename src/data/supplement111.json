@@ -5398,7 +5398,7 @@
       "engine": "1.5L Turbo + Electric",
       "displacement": 1498,
       "cylinders": 4,
-      "power": 145,
+      "power": 140,
       "torque": 375,
       "transmission": "2sp DHT",
       "drivetrain": "FWD",
@@ -5412,7 +5412,8 @@
       "seats": 5,
       "price": "~$35,790",
       "aspiration": "BorgWarner Single-Turbo",
-      "quarterMile": "~16.5 sec"
+      "quarterMile": "~16.5 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "GWM|Haval Jolion|2023|Ultra": {
       "engine": "1.5L Turbo",
@@ -5456,7 +5457,7 @@
       "engine": "1.5L Turbo + Electric",
       "displacement": 1498,
       "cylinders": 4,
-      "power": 145,
+      "power": 140,
       "torque": 375,
       "transmission": "2sp DHT",
       "drivetrain": "FWD",
@@ -5470,7 +5471,8 @@
       "seats": 5,
       "price": "~$36,590",
       "aspiration": "BorgWarner Single-Turbo",
-      "quarterMile": "~16.5 sec"
+      "quarterMile": "~16.5 sec",
+      "powerNote": "GWM 140 kW (carsales 139-140)"
     },
     "Isuzu|D-MAX|2012|SX Crew Cab": {
       "engine": "3.0L Turbo Diesel",

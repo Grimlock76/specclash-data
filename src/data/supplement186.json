@@ -371,7 +371,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "e-CVT",
-      "power": 179,
+      "power": 184,
       "torque": 227,
       "weight": 1985,
       "seats": 8,
@@ -382,7 +382,8 @@
       "topSpeed": 180,
       "price": "~$52,300",
       "aspiration": "NA",
-      "quarterMile": "~16.2 sec"
+      "quarterMile": "~16.2 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Kluger|2021|GXL Hybrid": {
       "engine": "2.5L I4 Atkinson Multi-Stage Hybrid",
@@ -391,7 +392,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "e-CVT",
-      "power": 179,
+      "power": 184,
       "torque": 227,
       "weight": 1995,
       "seats": 7,
@@ -402,7 +403,8 @@
       "topSpeed": 180,
       "price": "~$60,800",
       "aspiration": "NA",
-      "quarterMile": "~16.2 sec"
+      "quarterMile": "~16.2 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Kluger|2021|Grande Hybrid": {
       "engine": "2.5L I4 Atkinson Multi-Stage Hybrid",
@@ -411,7 +413,7 @@
       "cylinders": 4,
       "drivetrain": "AWD",
       "transmission": "e-CVT",
-      "power": 179,
+      "power": 184,
       "torque": 227,
       "weight": 2010,
       "seats": 7,
@@ -422,7 +424,8 @@
       "topSpeed": 180,
       "price": "~$73,300",
       "aspiration": "NA",
-      "quarterMile": "~16.2 sec"
+      "quarterMile": "~16.2 sec",
+      "powerNote": "carsales combined output"
     },
     "Toyota|Corolla|2021|GR Sport": {
       "engine": "2.0L I4 NA Dynamic Force",

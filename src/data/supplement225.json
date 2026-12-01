@@ -3220,7 +3220,7 @@
       "aspiration": "BorgWarner Single-Turbo PHEV",
       "transmission": "8-speed auto",
       "drivetrain": "4WD",
-      "power": 240,
+      "power": 255,
       "torque": 530,
       "weight": 2250,
       "seats": 5,
@@ -3232,7 +3232,8 @@
       "acceleration": 7.5,
       "topSpeed": 185,
       "price": "~$65,990",
-      "quarterMile": "~15.6 sec"
+      "quarterMile": "~15.6 sec",
+      "powerNote": "carsales + GWM (255 kW)"
     },
     "GWM|Tank 300|2023|Lux": {
       "engine": "4N20 2.0T I4",
@@ -3286,7 +3287,7 @@
       "aspiration": "BorgWarner Single-Turbo PHEV",
       "transmission": "8-speed auto",
       "drivetrain": "4WD",
-      "power": 240,
+      "power": 255,
       "torque": 530,
       "weight": 2250,
       "seats": 5,
@@ -3298,7 +3299,8 @@
       "acceleration": 7.5,
       "topSpeed": 185,
       "price": "~$65,990",
-      "quarterMile": "~15.6 sec"
+      "quarterMile": "~15.6 sec",
+      "powerNote": "carsales + GWM (255 kW)"
     },
     "GWM|Tank 300|2024|Lux": {
       "engine": "4N20 2.0T I4",
@@ -3352,7 +3354,7 @@
       "aspiration": "BorgWarner Single-Turbo PHEV",
       "transmission": "8-speed auto",
       "drivetrain": "4WD",
-      "power": 240,
+      "power": 255,
       "torque": 530,
       "weight": 2250,
       "seats": 5,
@@ -3364,7 +3366,8 @@
       "acceleration": 7.5,
       "topSpeed": 185,
       "price": "~$65,990",
-      "quarterMile": "~15.6 sec"
+      "quarterMile": "~15.6 sec",
+      "powerNote": "carsales + GWM (255 kW)"
     },
     "GWM|Tank 500|2023|Lux": {
       "engine": "4V20 3.0T V6",
@@ -3417,14 +3420,14 @@
       ]
     },
     "GWM|Tank 500|2023|PHEV": {
-      "engine": "3.0T V6 PHEV + Electric",
+      "engine": "2.0L I4 Turbo PHEV",
       "fuelType": "petrol plug-in hybrid",
-      "displacement": 2999,
-      "cylinders": 6,
-      "aspiration": "BorgWarner Twin-Turbo PHEV",
+      "displacement": 1967,
+      "cylinders": 4,
+      "aspiration": "Turbo",
       "transmission": "9-speed auto",
       "drivetrain": "4WD",
-      "power": 348,
+      "power": 300,
       "torque": 750,
       "weight": 2720,
       "seats": 7,
@@ -3439,7 +3442,8 @@
       "quarterMile": "~13.8 sec",
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "GWM 300 kW/750 Nm (carsales lists 300)"
     },
     "GWM|Tank 500|2024|Lux": {
       "engine": "4V20 3.0T V6",
@@ -3492,14 +3496,14 @@
       ]
     },
     "GWM|Tank 500|2024|PHEV": {
-      "engine": "3.0T V6 PHEV + Electric",
+      "engine": "2.0L I4 Turbo PHEV",
       "fuelType": "petrol plug-in hybrid",
-      "displacement": 2999,
-      "cylinders": 6,
-      "aspiration": "BorgWarner Twin-Turbo PHEV",
+      "displacement": 1967,
+      "cylinders": 4,
+      "aspiration": "Turbo",
       "transmission": "9-speed auto",
       "drivetrain": "4WD",
-      "power": 348,
+      "power": 300,
       "torque": 750,
       "weight": 2720,
       "seats": 7,
@@ -3514,7 +3518,8 @@
       "quarterMile": "~13.8 sec",
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "GWM 300 kW/750 Nm (carsales lists 300)"
     },
     "GWM|Tank 500|2025|Lux": {
       "engine": "4V20 3.0T V6",
@@ -3567,14 +3572,14 @@
       ]
     },
     "GWM|Tank 500|2025|PHEV": {
-      "engine": "3.0T V6 PHEV + Electric",
+      "engine": "2.0L I4 Turbo PHEV",
       "fuelType": "petrol plug-in hybrid",
-      "displacement": 2999,
-      "cylinders": 6,
-      "aspiration": "BorgWarner Twin-Turbo PHEV",
+      "displacement": 1967,
+      "cylinders": 4,
+      "aspiration": "Turbo",
       "transmission": "9-speed auto",
       "drivetrain": "4WD",
-      "power": 348,
+      "power": 300,
       "torque": 750,
       "weight": 2720,
       "seats": 7,
@@ -3589,7 +3594,8 @@
       "quarterMile": "~13.8 sec",
       "est": [
         "cargo"
-      ]
+      ],
+      "powerNote": "GWM 300 kW/750 Nm (carsales lists 300)"
     },
     "GWM|Tank 700|2024|Hi4-T": {
       "engine": "3.0T V6 + Electric",

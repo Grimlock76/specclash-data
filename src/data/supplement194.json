@@ -563,7 +563,7 @@
       "cylinders": 3,
       "drivetrain": "AWD",
       "transmission": "7-speed DCT",
-      "power": 195,
+      "power": 192,
       "torque": 425,
       "weight": 1890,
       "seats": 5,
@@ -580,7 +580,8 @@
         "fh",
         "cargo"
       ],
-      "cargo": 460
+      "cargo": 460,
+      "powerNote": "carsales combined output"
     },
     "Volvo|XC90|2020|B5": {
       "engine": "2.0L I4 Turbo MHEV",
