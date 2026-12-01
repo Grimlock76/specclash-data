@@ -25775,114 +25775,1588 @@
     }
   },
   "Ford": {
-    "Falcon (XK)": {
-      "1960": [
-        "Deluxe",
+    "Anglia": {
+      "1949": [
+        "A494A"
+      ],
+      "1951": [
+        "10 Tourer"
+      ],
+      "1953": [
+        "E494C"
+      ]
+    },
+    "Bronco": {
+      "2021": [
+        "Badlands",
+        "Base",
+        "Big Bend",
+        "Wildtrak"
+      ],
+      "2022": [
+        "Badlands",
+        "Base",
+        "Big Bend",
+        "Raptor",
+        "Wildtrak"
+      ],
+      "2023": [
+        "Badlands",
+        "Base",
+        "Big Bend",
+        "Raptor",
+        "Wildtrak"
+      ],
+      "2024": [
+        "Badlands",
+        "Base",
+        "Big Bend",
+        "Raptor",
+        "Wildtrak"
+      ],
+      "2025": [
+        "Badlands",
+        "Base",
+        "Big Bend",
+        "Raptor",
+        "Wildtrak"
+      ],
+      "2026": [
+        "Badlands",
+        "Base",
+        "Big Bend",
+        "Raptor",
+        "Wildtrak"
+      ]
+    },
+    "Capri": {
+      "2025": [
+        "AWD",
         "Standard"
       ],
-      "1961": [
-        "Deluxe",
+      "2026": [
+        "AWD",
         "Standard"
       ]
     },
-    "Falcon (XL)": {
+    "Consul": {
       "1962": [
-        "Deluxe",
-        "Futura",
+        "Capri"
+      ]
+    },
+    "Cortina": {
+      "1965": [
+        "Mk I by Lotus"
+      ],
+      "1967": [
+        "MK I GT",
+        "MkII Lotus"
+      ],
+      "1969": [
+        "MkII Lotus"
+      ],
+      "1971": [
+        "Mk II 440L"
+      ]
+    },
+    "Cougar": {
+      "1999": [
+        "SW"
+      ],
+      "2000": [
+        "SW",
+        "SW EiBach"
+      ],
+      "2001": [
+        "SW",
+        "SX"
+      ],
+      "2002": [
+        "SX"
+      ]
+    },
+    "Courier": {
+      "1985": [
+        "PC",
+        "PC XL"
+      ],
+      "1986": [
+        "PC 2.2D",
+        "PC XL",
+        "PC 2.1D"
+      ],
+      "1987": [
+        "PC",
+        "PC XL 2.2D 4x2",
+        "PC XL 2.6 4x4"
+      ],
+      "1988": [
+        "PC 2.0 4x2",
+        "PC XL 2.0 4x2",
+        "PC 2.2D 4x2",
+        "PC XLT 2.0 4x2",
+        "PC XL 2.2D 4x2",
+        "PC 2.6 4x4",
+        "PC XL 2.6 4x4",
+        "PC XLT 2.6 4x4"
+      ],
+      "1989": [
+        "PC 2.0 4x2",
+        "PC 2.2D 4x2",
+        "PC XL 2.0 4x2",
+        "PC 2.6 4x4",
+        "PC XL 2.6 4x4"
+      ],
+      "1990": [
+        "PC 2.0 4x2",
+        "PC 2.2D 4x2",
+        "PC XL 2.0 4x2",
+        "PC 2.6 4x4",
+        "PC XL 2.6 4x4",
+        "PC XLT"
+      ],
+      "1991": [
+        "PC 2.0 4x2",
+        "PC 2.2D 4x2",
+        "PC XL 2.0 4x2",
+        "PC 2.6 4x4",
+        "PC XL 2.6 4x4",
+        "PC XLT"
+      ],
+      "1992": [
+        "PC 2.2 4x2",
+        "PC 2.6 4x2",
+        "PC XL 2.2 4x2",
+        "PC 2.2D 4x2",
+        "PC 2.6 4x4",
+        "PC XL 2.6 4x4",
+        "PC XLT"
+      ],
+      "1993": [
+        "PC 2.2 4x2",
+        "PC 2.6 4x2",
+        "PC XL 4x2",
+        "PC 2.2D 4x2",
+        "PC 2.6 4x4",
+        "PC XLT",
+        "PC XL 4x4"
+      ],
+      "1994": [
+        "PC 2.6",
+        "PC XL 4x2",
+        "PC 2.2D",
+        "PC XL 4x4"
+      ],
+      "1995": [
+        "PC 2.6",
+        "PC XL 4x2",
+        "PC 2.2D",
+        "PC XL 4x4"
+      ],
+      "1996": [
+        "PC 2.6",
+        "PC XL 4x2",
+        "PC 2.2D",
+        "PC XL 4x4",
+        "PD 2.6",
+        "PD XL 2.6 4x2",
+        "PD 2.5D",
+        "PD XL 2.6 4x4",
+        "PD XL 2.5D 4x4"
+      ],
+      "1997": [
+        "PD 2.6",
+        "PD 2.5D",
+        "PD XL 2.6 4x2",
+        "PD XL 2.6 4x4",
+        "PD XL 2.5D 4x4"
+      ],
+      "1998": [
+        "PD 2.6",
+        "PD 2.5D",
+        "PD XL 2.6 4x2",
+        "PD XL 2.6 4x4",
+        "PD XL 2.5D 4x2",
+        "PD XL 2.5D 4x4",
+        "PE GL"
+      ],
+      "1999": [
+        "PD 2.6",
+        "PD 2.5D",
+        "PD XL 2.6 4x2",
+        "PD XL 2.6 4x4",
+        "PD XL 2.5D 4x2",
+        "PD XL 2.5D 4x4",
+        "PE GL 2.6 4x2",
+        "PE XL 2.6 4x2",
+        "PE GL 2.5 TD 4x2",
+        "PE GL 2.6 4x4",
+        "PE XL 2.6 4x4",
+        "PE XL 2.5 TD 4x4",
+        "PE GL 2.5 TD 4x4"
+      ],
+      "2000": [
+        "PE GL 2.6 4x2",
+        "PE XL 2.6 4x2",
+        "PE GL 2.5 TD 4x2",
+        "PE GL 2.6 4x4",
+        "PE XL 2.6 4x4",
+        "PE GL 2.5 TD 4x4",
+        "PE XL 2.5 TD 4x4",
+        "PE XLT"
+      ],
+      "2001": [
+        "PE GL 2.6 4x2",
+        "PE XL 2.6 4x2",
+        "PE GL 2.5 TD 4x2",
+        "PE GL 2.6 4x4",
+        "PE XL 2.6 4x4",
+        "PE GL 2.5 TD 4x4",
+        "PE XL 2.5 TD 4x4",
+        "PE XLT"
+      ],
+      "2002": [
+        "PE GL 2.6 4x2",
+        "PE XL 2.6 4x2",
+        "PE GL 2.5 TD 4x2",
+        "PE GL 2.6 4x4",
+        "PE XL 2.6 4x4",
+        "PE GL 2.5 TD 4x4",
+        "PE XL 2.5 TD 4x4",
+        "PE XLT",
+        "PG GL 2.6 4x2",
+        "PG XL 2.6 4x2",
+        "PG XLT 2.6 4x2",
+        "PG GL 2.5 TD 4x2",
+        "PG GL 2.6 4x4",
+        "PG XL 2.6 4x4",
+        "PG GL 2.5 TD 4x4",
+        "PG XL 2.5 TD 4x4",
+        "PG XLT 2.5 TD 4x4"
+      ],
+      "2003": [
+        "PG GL 2.6 4x2",
+        "PG XL 2.6 4x2",
+        "PG XLT 2.6 4x2",
+        "PG GL 2.5 TD 4x2",
+        "PG GL 2.6 4x4",
+        "PG XL 2.6 4x4",
+        "PG GL 2.5 TD 4x4",
+        "PG XL 2.5 TD 4x4",
+        "PG XLT 2.5 TD 4x4"
+      ],
+      "2004": [
+        "PG GL 2.6 4x2",
+        "PG XL 2.6 4x2",
+        "PG XLT 2.6 4x2",
+        "PG GL 2.5 TD 4x2",
+        "PG GL 2.6 4x4",
+        "PG XL 2.6 4x4",
+        "PG GL 2.5 TD 4x4",
+        "PG XL 2.5 TD 4x4",
+        "PG XLT 2.5 TD 4x4",
+        "PG XLT Hurricane",
+        "PH GL 4.0 4x2",
+        "PH GL 2.6 4x2",
+        "PH XL 2.6 4x2",
+        "PH XLT 2.6 4x2",
+        "PH GL 2.5 TD 4x2",
+        "PH XLT 4.0 4x2",
+        "PH GL 2.6 4x4",
+        "PH XL 2.6 4x4",
+        "PH GL 2.5 TD 4x4",
+        "PH XL 2.5 TD 4x4",
+        "PH XLT 2.5 TD 4x4",
+        "PH XLT Hurricane"
+      ],
+      "2005": [
+        "PH GL 2.6 4x2",
+        "PH Upgrade GL 2.6 4x2",
+        "PH XL 2.6 4x2",
+        "PH Upgrade XL 2.6 4x2",
+        "PH XLT 2.6 4x2",
+        "PH GL 4.0 4x2",
+        "PH Upgrade GL 4.0 4x2",
+        "PH Upgrade XLT 2.6 4x2",
+        "PH GL 2.5 TD 4x2",
+        "PH Upgrade XLT 4.0 4x2",
+        "PH XLT 4.0 4x2",
+        "PH Upgrade GL 2.5 TD 4x2",
+        "PH GL 2.6 4x4",
+        "PH XL 2.6 4x4",
+        "PH Upgrade GL 2.6 4x4",
+        "PH Upgrade XL 2.6 4x4",
+        "PH GL 4.0 4x4",
+        "PH Upgrade GL 4.0 4x4",
+        "PH GL 2.5 TD 4x4",
+        "PH XL 2.5 TD 4x4",
+        "PH Upgrade GL 2.5 TD 4x4",
+        "PH Upgrade XL 2.5 TD 4x4",
+        "PH XLT 2.5 TD 4x4",
+        "PH Upgrade XLT 4.0 4x4",
+        "PH XLT 4.0 4x4",
+        "PH Upgrade XLT 2.5 TD 4x4"
+      ],
+      "2006": [
+        "PH Upgrade GL 2.5 TD 4x2",
+        "PH Upgrade GL 4.0 4x2",
+        "PH Upgrade XLT 4.0 4x2",
+        "PH Upgrade GL 4.0 4x4",
+        "PH Upgrade GL 2.5 TD 4x4",
+        "PH Upgrade XL",
+        "PH Upgrade XLT 4.0 4x4",
+        "PH Upgrade XLT 2.5 TD 4x4"
+      ]
+    },
+    "E-Transit": {
+      "2023": [
+        "350 L2 H2",
+        "350 L3 H3"
+      ],
+      "2024": [
+        "350 L2 H2",
+        "350 L3 H3"
+      ],
+      "2025": [
+        "350 L2 H2",
+        "350 L3 H3"
+      ],
+      "2026": [
+        "350 L2 H2",
+        "350 L3 H3"
+      ]
+    },
+    "Econovan": {
+      "1984": [
+        "Maxi 1.8",
+        "Maxi 2.2D"
+      ],
+      "1985": [
+        "Maxi 1.8",
+        "Maxi 2.2D",
+        "Maxi 2.0",
         "Standard"
+      ],
+      "1986": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard 2.0 4x4",
+        "Standard 1.8 4x2"
+      ],
+      "1987": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard 1.8 4x2",
+        "Standard 2.0 4x4"
+      ],
+      "1988": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard 1.8 4x2",
+        "Standard 2.0 4x4"
+      ],
+      "1989": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard 1.8 4x2",
+        "Standard 2.0 4x4"
+      ],
+      "1990": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1991": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1992": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1993": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1994": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1995": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1996": [
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1997": [
+        "JG",
+        "JG Maxi",
+        "Maxi 2.0",
+        "Maxi 2.2D",
+        "Standard",
+        "XL",
+        "XL Maxi"
+      ],
+      "1998": [
+        "JG",
+        "JG Maxi"
+      ],
+      "1999": [
+        "JG",
+        "JG Maxi",
+        "JH",
+        "JH Maxi"
+      ],
+      "2000": [
+        "JH",
+        "JH Maxi"
+      ],
+      "2001": [
+        "JH",
+        "JH Maxi"
+      ],
+      "2002": [
+        "JH"
+      ],
+      "2003": [
+        "JH 1.8",
+        "JH 2.0"
+      ],
+      "2004": [
+        "JH 1.8",
+        "JH 2.0"
+      ],
+      "2005": [
+        "JH 1.8",
+        "JH 2.0"
+      ]
+    },
+    "EcoSport": {
+      "2013": [
+        "BK Ambiente",
+        "BK Trend 1.0T",
+        "BK Trend 1.5",
+        "BK Titanium 1.0T",
+        "BK Titanium 1.5"
+      ],
+      "2014": [
+        "BK Ambiente",
+        "BK Trend 1.0T",
+        "BK Trend 1.5",
+        "BK Titanium 1.0T",
+        "BK Titanium 1.5"
+      ],
+      "2015": [
+        "BK Ambiente",
+        "BK Trend 1.0T",
+        "BK Trend 1.5",
+        "BK Titanium 1.0T",
+        "BK Titanium 1.5"
+      ],
+      "2016": [
+        "BK Ambiente",
+        "BK Trend 1.0T",
+        "BK Trend 1.5",
+        "BK Titanium 1.0T",
+        "BK Titanium 1.5",
+        "BK Shadow"
+      ],
+      "2017": [
+        "BK Ambiente",
+        "BK Trend 1.0T",
+        "BK Trend 1.5",
+        "BK Titanium",
+        "BL Ambiente",
+        "BL Trend",
+        "BL Titanium"
+      ],
+      "2018": [
+        "BL Ambiente",
+        "BL Trend",
+        "BL Titanium"
+      ],
+      "2019": [
+        "BL Ambiente",
+        "BL Trend",
+        "BL Titanium"
+      ]
+    },
+    "Endura": {
+      "2018": [
+        "CA Trend 2WD",
+        "CA Trend AWD",
+        "CA ST-Line 2WD",
+        "CA ST-Line AWD",
+        "CA Titanium 2WD",
+        "CA Titanium AWD"
+      ],
+      "2019": [
+        "CA Trend 2WD",
+        "CA Trend AWD",
+        "CA ST-Line 2WD",
+        "CA ST-Line AWD",
+        "CA Titanium 2WD",
+        "CA Titanium AWD"
+      ]
+    },
+    "Escape": {
+      "2001": [
+        "ZA Ambiente",
+        "ZA Freestyle"
+      ],
+      "2003": [
+        "ZA Ambiente",
+        "ZA Freestyle",
+        "ZA XLT"
+      ],
+      "2004": [
+        "ZC Ambiente",
+        "ZC Freestyle",
+        "ZC XLT"
+      ],
+      "2008": [
+        "ZD Ambiente",
+        "ZD Freestyle",
+        "ZD XLT"
+      ],
+      "2012": [
+        "ZF Ambiente",
+        "ZF Titanium",
+        "ZF Trend"
+      ],
+      "2014": [
+        "ZF Ambiente",
+        "ZF Titanium",
+        "ZF Trend"
+      ],
+      "2018": [
+        "ZG Ambiente",
+        "ZG ST-Line",
+        "ZG Titanium",
+        "ZG Trend"
+      ],
+      "2020": [
+        "ZG Ambiente",
+        "ZG ST-Line",
+        "ZG Titanium",
+        "ZG Trend"
+      ],
+      "2021": [
+        "ZH Ambiente",
+        "ZH ST-Line",
+        "ZH Titanium",
+        "ZH Trend"
+      ],
+      "2023": [
+        "ZH Ambiente",
+        "ZH ST-Line",
+        "ZH Titanium",
+        "ZH Trend"
+      ],
+      "2024": [
+        "ZH Ambiente",
+        "ZH ST-Line",
+        "ZH Trend"
+      ]
+    },
+    "Escort": {
+      "1968": [
+        "Mk I"
+      ],
+      "1970": [
+        "Mk I XL"
+      ],
+      "1972": [
+        "Mk I RS 1600"
+      ],
+      "1975": [
+        "Mk I Ghia"
+      ],
+      "1985": [
+        "RS Turbo",
+        "SE"
+      ],
+      "1990": [
+        "Ghia"
+      ],
+      "1994": [
+        "RS Cosworth"
+      ],
+      "1995": [
+        "RS Cosworth"
+      ],
+      "1996": [
+        "Si"
+      ]
+    },
+    "Everest": {
+      "2015": [
+        "UA Ambiente",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2016": [
+        "UA Ambiente",
+        "UA Sport",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2017": [
+        "UA Ambiente",
+        "UA Sport",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2018": [
+        "UA Ambiente",
+        "UA Sport",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2019": [
+        "UA Ambiente",
+        "UA Sport",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2020": [
+        "UA Ambiente",
+        "UA Sport",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2021": [
+        "UA Ambiente",
+        "UA Sport",
+        "UA Titanium",
+        "UA Trend"
+      ],
+      "2022": [
+        "UB Ambiente",
+        "UB Sport",
+        "UB Titanium",
+        "UB Trend"
+      ],
+      "2023": [
+        "Platinum",
+        "Platinum+",
+        "UB Ambiente",
+        "UB Sport",
+        "UB Titanium",
+        "UB Trend"
+      ],
+      "2024": [
+        "Ambiente",
+        "Ambiente RWD",
+        "Platinum",
+        "Sport",
+        "Sport RWD",
+        "Tremor",
+        "Trend",
+        "Wildtrak"
+      ],
+      "2025": [
+        "Ambiente",
+        "Ambiente RWD",
+        "Black Edition",
+        "Platinum",
+        "Sport",
+        "Sport Bi-Turbo",
+        "Tremor",
+        "Trend",
+        "Wildtrak"
+      ],
+      "2026": [
+        "Active",
+        "Active V6",
+        "Ambiente",
+        "Black Edition",
+        "Platinum",
+        "Sport",
+        "Sport Bi-Turbo",
+        "Tremor",
+        "Trend",
+        "Wildtrak",
+        "Wolftrak"
+      ]
+    },
+    "Expedition": {
+      "1997": [
+        "Standard"
+      ],
+      "1999": [
+        "XLT"
+      ],
+      "2000": [
+        "Eddie Bauer"
+      ]
+    },
+    "Explorer": {
+      "1996": [
+        "UN XL",
+        "UN XLT",
+        "UN Limited"
+      ],
+      "1997": [
+        "UN XL",
+        "UN XLT",
+        "UN Limited",
+        "UP XL",
+        "UP XLT",
+        "UP Limited"
+      ],
+      "1998": [
+        "UP XL",
+        "UP XLT",
+        "UP Limited"
+      ],
+      "1999": [
+        "UQ XL",
+        "UQ XLT",
+        "UQ Limited"
+      ],
+      "2000": [
+        "US XL",
+        "US XLT",
+        "US Limited"
+      ],
+      "2001": [
+        "US XL",
+        "US XLT",
+        "US Limited",
+        "UT XLT 4.0",
+        "UT XLT 4.6",
+        "UT Limited"
+      ],
+      "2002": [
+        "UT XLT 4.0",
+        "UT XLT 4.6",
+        "UT Limited"
+      ],
+      "2003": [
+        "UX XLT 4.0",
+        "UX XLT 4.6",
+        "UX Limited",
+        "UZ XLT 4.0",
+        "UZ XLT 4.6",
+        "UZ Limited"
+      ],
+      "2004": [
+        "UZ XLT 4.0",
+        "UZ XLT 4.6",
+        "UZ Limited"
+      ],
+      "2005": [
+        "UZ XLT 4.0",
+        "UZ XLT 4.6",
+        "UZ Limited"
+      ]
+    },
+    "F-150": {
+      "2018": [
+        "Lariat",
+        "Raptor",
+        "XLT"
+      ],
+      "2019": [
+        "Lariat",
+        "Raptor",
+        "XLT"
+      ],
+      "2020": [
+        "Lariat",
+        "Raptor",
+        "XLT"
+      ],
+      "2021": [
+        "Lariat",
+        "Raptor",
+        "XLT"
+      ],
+      "2022": [
+        "Lariat",
+        "Lightning",
+        "Raptor",
+        "XLT"
+      ],
+      "2023": [
+        "Lariat",
+        "Lightning",
+        "Raptor",
+        "Raptor R",
+        "XLT"
+      ],
+      "2024": [
+        "Lariat",
+        "Lightning",
+        "Raptor",
+        "Raptor R",
+        "XLT"
+      ]
+    },
+    "F100": {
+      "1954": [
+        "Standard"
+      ],
+      "1955": [
+        "Standard"
+      ],
+      "1957": [
+        "Standard"
+      ],
+      "1958": [
+        "Standard"
+      ],
+      "1959": [
+        "2nd Gen"
+      ],
+      "1960": [
+        "2nd Gen"
+      ],
+      "1965": [
+        "Standard"
+      ],
+      "1966": [
+        "Custom Cab",
+        "Standard"
+      ],
+      "1968": [
+        "Ranger"
+      ],
+      "1975": [
+        "Ranger"
+      ],
+      "1976": [
+        "Standard"
+      ],
+      "1977": [
+        "Standard"
+      ],
+      "1978": [
+        "XLT"
+      ],
+      "1985": [
+        "Standard",
+        "XLT"
+      ],
+      "1986": [
+        "Standard 4x2",
+        "Standard 4x4",
+        "XLT"
+      ],
+      "1987": [
+        "Standard 4x2",
+        "Standard 4x4",
+        "XLT 4x2",
+        "XLT 4x4"
+      ]
+    },
+    "F250": {
+      "1957": [
+        "Styleside"
+      ],
+      "1965": [
+        "Standard"
+      ],
+      "1966": [
+        "Ranger Camper Special"
+      ],
+      "1968": [
+        "Standard"
+      ],
+      "1969": [
+        "Standard"
+      ],
+      "1971": [
+        "Camper Special"
+      ],
+      "1972": [
+        "Camper Special"
+      ],
+      "1976": [
+        "Ranger Camper Special"
+      ],
+      "1983": [
+        "XL",
+        "XLT"
+      ],
+      "1984": [
+        "Standard",
+        "XLT"
+      ],
+      "1986": [
+        "Lariat XLT"
+      ],
+      "1988": [
+        "Standard 4x2",
+        "Standard 4x4",
+        "XLT Lariat"
+      ],
+      "1992": [
+        "Standard"
+      ],
+      "1994": [
+        "XLT 4x2",
+        "XLT 4x4"
+      ],
+      "1995": [
+        "XLT 5.8 4x2",
+        "XLT 7.3 TD 4x4"
+      ],
+      "1996": [
+        "Standard",
+        "XLT 0.0 4x4",
+        "XLT 7.3 TD 4x2",
+        "XLT 7.3 TD 4x4"
+      ],
+      "1997": [
+        "HD",
+        "Standard 4x2",
+        "Standard 4x4",
+        "XLT 4x2",
+        "XLT 4x4"
+      ],
+      "1998": [
+        "Standard"
+      ],
+      "1999": [
+        "XLT 4x2",
+        "XLT 4x4"
+      ],
+      "2000": [
+        "XLT"
+      ],
+      "2001": [
+        "XLT"
+      ],
+      "2002": [
+        "XL 4x2",
+        "XL 4x4",
+        "XLT 5.4 4x2",
+        "XLT 7.3 TD 4x2",
+        "XLT 7.3 TD 4x4"
+      ],
+      "2003": [
+        "RN XLT 5.4 4x2",
+        "RN XLT 7.3 TD 4x4",
+        "XL 4x2",
+        "XL 4x4",
+        "XLT 5.4 4x2",
+        "XLT 7.3 TD 4x4"
+      ],
+      "2004": [
+        "Lariat Harley Davidson",
+        "RN XLT 5.4 4x2",
+        "RN XL",
+        "RN XLT 7.3 TD 4x4",
+        "XLT"
+      ],
+      "2005": [
+        "RN XLT 5.4 4x2",
+        "RN XL",
+        "RN XLT 7.3 TD 4x4"
+      ],
+      "2006": [
+        "Harley Davidson",
+        "King Ranch",
+        "RN XLT 5.4 4x2",
+        "RN XL",
+        "RN XLT 7.3 TD 4x4"
+      ],
+      "2007": [
+        "Lariat"
+      ],
+      "2008": [
+        "Lariat"
+      ],
+      "2009": [
+        "King Ranch",
+        "Lariat",
+        "Standard"
+      ],
+      "2010": [
+        "Harley Davidson",
+        "Lariat 5.4",
+        "Lariat 6.3 TD",
+        "Lariat 6.8",
+        "XL"
+      ],
+      "2011": [
+        "King Ranch 4x2",
+        "King Ranch 4x4",
+        "Lariat 4x2",
+        "Lariat 4x4",
+        "XL 4x2",
+        "XL 4x4",
+        "XLT 4x2",
+        "XLT 4x4"
+      ],
+      "2012": [
+        "Lariat"
+      ],
+      "2013": [
+        "King Ranch",
+        "Lariat",
+        "Platinum",
+        "XLT"
+      ],
+      "2014": [
+        "King Ranch",
+        "Lariat 0.0 TD",
+        "Lariat 6.7 TD",
+        "Platinum",
+        "XL",
+        "XLT"
+      ],
+      "2015": [
+        "King Ranch",
+        "Lariat",
+        "Platinum",
+        "XLT"
+      ],
+      "2016": [
+        "King Ranch",
+        "Lariat",
+        "Platinum",
+        "XL",
+        "XLT"
+      ],
+      "2017": [
+        "Lariat 0.0 TD",
+        "Lariat 6.7 TD",
+        "Platinum",
+        "XLT"
+      ],
+      "2018": [
+        "Lariat",
+        "Platinum",
+        "XLT"
+      ],
+      "2019": [
+        "Lariat",
+        "Platinum",
+        "XLT"
+      ],
+      "2020": [
+        "King Ranch",
+        "Lariat",
+        "Limited",
+        "Platinum",
+        "XLT"
+      ],
+      "2021": [
+        "King Ranch",
+        "Lariat",
+        "Limited",
+        "Platinum",
+        "XLT"
+      ],
+      "2022": [
+        "King Ranch",
+        "Lariat",
+        "Platinum",
+        "XLT 4x2",
+        "XLT 4x4"
+      ],
+      "2023": [
+        "Lariat",
+        "Platinum",
+        "XLT"
+      ],
+      "2024": [
+        "Lariat",
+        "Platinum",
+        "XLT"
+      ],
+      "2025": [
+        "Lariat",
+        "Platinum"
+      ],
+      "2026": [
+        "XLT"
+      ]
+    },
+    "Fairlane": {
+      "1955": [
+        "Crown Victoria",
+        "Sunliner",
+        "Victoria"
+      ],
+      "1956": [
+        "Crown Victoria",
+        "Sunliner 4.8",
+        "Sunliner 5.1",
+        "Victoria"
+      ],
+      "1957": [
+        "Standard",
+        "Town"
+      ],
+      "1958": [
+        "Club Victoria",
+        "Sunliner"
+      ],
+      "1959": [
+        "500",
+        "Custom Tudor"
+      ],
+      "1960": [
+        "Club Sedan"
+      ],
+      "1962": [
+        "500"
       ],
       "1963": [
-        "Deluxe",
-        "Futura",
-        "Standard"
-      ]
-    },
-    "Falcon (XM)": {
+        "500 0.0",
+        "500 4.3"
+      ],
       "1964": [
-        "Deluxe",
-        "Futura",
-        "Sprint",
-        "Standard"
-      ]
-    },
-    "Falcon (XP)": {
-      "1965": [
-        "Deluxe",
-        "Futura",
-        "Sprint",
-        "Standard"
+        "500 Compact"
       ],
       "1966": [
-        "Deluxe",
-        "Futura",
-        "Sprint",
-        "Standard"
-      ]
-    },
-    "Falcon (XR)": {
-      "1966": [
         "500",
+        "500/XL",
+        "GT",
         "Standard"
       ],
       "1967": [
         "500",
-        "GT",
-        "Standard"
+        "500 XL"
       ],
       "1968": [
         "500",
-        "GT",
-        "Standard"
-      ]
-    },
-    "Falcon (XT)": {
-      "1968": [
-        "500",
-        "GT",
-        "Standard"
+        "ZB Custom"
       ],
       "1969": [
-        "500",
-        "GT",
-        "Standard"
+        "500"
       ],
-      "1970": [
-        "500",
-        "GT",
-        "Standard"
+      "1984": [
+        "ZL",
+        "ZL FI"
+      ],
+      "1985": [
+        "ZL",
+        "ZL FI"
+      ],
+      "1986": [
+        "ZL"
+      ],
+      "1987": [
+        "ZL"
+      ],
+      "1988": [
+        "NA",
+        "ZL"
+      ],
+      "1989": [
+        "NA",
+        "NA II"
+      ],
+      "1990": [
+        "NA II"
+      ],
+      "1991": [
+        "NA II",
+        "NC",
+        "NC Ghia 3.9",
+        "NC Ghia 5.0"
+      ],
+      "1992": [
+        "NC",
+        "NC Ghia 3.9",
+        "NC II",
+        "NC II Ghia 4.0",
+        "NC Ghia 5.0",
+        "NC II Ghia 5.0"
+      ],
+      "1993": [
+        "NC II",
+        "NC II Ghia 4.0",
+        "NC II Sportsman Ghia",
+        "NC II Ghia 5.0"
+      ],
+      "1994": [
+        "NC II Ghia 4.0",
+        "NC II Ghia 5.0"
+      ],
+      "1995": [
+        "NF Ghia 4.0",
+        "NF II Ghia 4.0",
+        "NF Ghia 4.9",
+        "NF II Ghia 4.9"
+      ],
+      "1996": [
+        "NF II Ghia 4.0",
+        "NF II Sportsman",
+        "NF II Ghia 4.9",
+        "NL Ghia 4.0",
+        "NL Ghia 4.9"
+      ],
+      "1997": [
+        "NL Ghia 4.0",
+        "NL Concorde 4.0",
+        "NL Ghia 4.9",
+        "NL Concorde 4.9"
+      ],
+      "1998": [
+        "NL Concorde Ghia 4.0",
+        "NL Ghia 4.0",
+        "NL Special Edition Ghia",
+        "NL Concorde",
+        "NL Ghia 4.9",
+        "NL Concorde Ghia 4.9",
+        "NL by Tickford"
+      ],
+      "1999": [
+        "AU Ghia 4.0",
+        "AU Millennium Ghia",
+        "AU Ghia 4.9"
+      ],
+      "2000": [
+        "AU II Ghia 4.0",
+        "AU Ghia 4.0",
+        "AU II Ghia 75th Anniversary 4.0",
+        "AU II Ghia 4.9",
+        "AU II Ghia 75th Anniversary 4.9",
+        "AU Ghia 4.9"
+      ],
+      "2001": [
+        "AU II Ghia 4.0",
+        "AU II Sportsman Ghia 4.0",
+        "AU II Ghia 4.9",
+        "AU II Sportsman Ghia 4.9"
+      ],
+      "2002": [
+        "AU II Ghia 4.0",
+        "AU II Sportsman Ghia 4.0",
+        "AU II Ghia 4.9",
+        "AU II Sportsman Ghia 4.9"
+      ],
+      "2003": [
+        "AU II Ghia 4.0",
+        "AU II Ghia 4.9",
+        "BA Ghia 4.0",
+        "BA Ghia 5.4",
+        "BA G220"
+      ],
+      "2004": [
+        "BA Ghia 4.0",
+        "BA Ghia 5.4",
+        "BA G220"
+      ],
+      "2005": [
+        "BA Ghia 4.0",
+        "BA Mk II Ghia 4.0",
+        "BA Ghia 5.4",
+        "BA Mk II Ghia 5.4",
+        "BA G220",
+        "BA Mk II G220",
+        "BF Ghia 4.0",
+        "BF Ghia 5.4",
+        "BF G8"
+      ],
+      "2006": [
+        "BF Ghia 4.0",
+        "BF Ghia 5.4",
+        "BF G8"
+      ],
+      "2007": [
+        "BF Ghia 4.0",
+        "BF Ghia 5.4",
+        "BF G8"
       ]
     },
-    "Falcon (XW)": {
-      "1969": [
-        "500",
-        "GT",
-        "GTHO Phase I",
-        "Standard"
+    "Falcon (AU)": {
+      "1998": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Forte",
+        "Futura",
+        "XR6",
+        "XR8"
       ],
-      "1970": [
-        "500",
-        "GT",
-        "GTHO Phase II",
-        "Standard"
+      "1999": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Forte",
+        "Futura",
+        "XR6",
+        "XR8"
+      ],
+      "2000": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Forte",
+        "Futura",
+        "XR6",
+        "XR8"
+      ],
+      "2001": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Forte",
+        "Futura",
+        "XR6",
+        "XR8"
       ]
     },
-    "Falcon (XY)": {
-      "1970": [
-        "500",
-        "GT",
-        "Standard"
+    "Falcon (BA)": {
+      "2002": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
       ],
-      "1971": [
-        "500",
-        "GT",
-        "GTHO Phase III",
-        "Standard"
+      "2003": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
       ],
-      "1972": [
-        "500",
+      "2004": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ]
+    },
+    "Falcon (BF)": {
+      "2005": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ],
+      "2006": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ],
+      "2007": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ],
+      "2008": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "Futura",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ]
+    },
+    "Falcon (EA)": {
+      "1988": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "S"
+      ],
+      "1989": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "S"
+      ],
+      "1990": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "S"
+      ]
+    },
+    "Falcon (EB)": {
+      "1991": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR8"
+      ],
+      "1992": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR6",
+        "XR8"
+      ]
+    },
+    "Falcon (ED)": {
+      "1993": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR6",
+        "XR8"
+      ],
+      "1994": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR6",
+        "XR8"
+      ]
+    },
+    "Falcon (EF)": {
+      "1994": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR6",
+        "XR8"
+      ],
+      "1995": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR6",
+        "XR8"
+      ],
+      "1996": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "XR6",
+        "XR8"
+      ]
+    },
+    "Falcon (EL)": {
+      "1996": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
         "GT",
-        "GTHO Phase IV",
-        "Standard"
+        "XR6",
+        "XR8"
+      ],
+      "1997": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "GT",
+        "XR6",
+        "XR8"
+      ],
+      "1998": [
+        "Fairmont",
+        "Fairmont Ghia",
+        "GL",
+        "GT",
+        "XR6",
+        "XR8"
+      ]
+    },
+    "Falcon (FG X)": {
+      "2014": [
+        "G6E",
+        "Standard",
+        "XR6",
+        "XR6 Turbo",
+        "XR8"
+      ],
+      "2015": [
+        "G6E",
+        "Standard",
+        "XR6",
+        "XR6 Turbo",
+        "XR8"
+      ],
+      "2016": [
+        "G6E",
+        "Standard",
+        "XR6",
+        "XR6 Turbo",
+        "XR8"
+      ]
+    },
+    "Falcon (FG)": {
+      "2008": [
+        "G6",
+        "G6E",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ],
+      "2009": [
+        "G6",
+        "G6E",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ],
+      "2010": [
+        "G6",
+        "G6E",
+        "XR6",
+        "XR6 Turbo",
+        "XR8",
+        "XT"
+      ],
+      "2011": [
+        "G6",
+        "G6E",
+        "XR6",
+        "XR6 Turbo",
+        "XT"
+      ],
+      "2012": [
+        "G6",
+        "G6E",
+        "XR6",
+        "XR6 Turbo",
+        "XT"
+      ],
+      "2013": [
+        "G6",
+        "G6E",
+        "XR6",
+        "XR6 Turbo",
+        "XT"
       ]
     },
     "Falcon (XA)": {
@@ -26044,275 +27518,114 @@
         "Standard"
       ]
     },
-    "Falcon (EA)": {
-      "1988": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "S"
+    "Falcon (XK)": {
+      "1960": [
+        "Deluxe",
+        "Standard"
       ],
-      "1989": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "S"
-      ],
-      "1990": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "S"
+      "1961": [
+        "Deluxe",
+        "Standard"
       ]
     },
-    "Falcon (EB)": {
-      "1991": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR8"
+    "Falcon (XL)": {
+      "1962": [
+        "Deluxe",
+        "Futura",
+        "Standard"
       ],
-      "1992": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR6",
-        "XR8"
+      "1963": [
+        "Deluxe",
+        "Futura",
+        "Standard"
       ]
     },
-    "Falcon (ED)": {
-      "1993": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR6",
-        "XR8"
-      ],
-      "1994": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR6",
-        "XR8"
+    "Falcon (XM)": {
+      "1964": [
+        "Deluxe",
+        "Futura",
+        "Sprint",
+        "Standard"
       ]
     },
-    "Falcon (EF)": {
-      "1994": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR6",
-        "XR8"
+    "Falcon (XP)": {
+      "1965": [
+        "Deluxe",
+        "Futura",
+        "Sprint",
+        "Standard"
       ],
-      "1995": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR6",
-        "XR8"
-      ],
-      "1996": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
-        "XR6",
-        "XR8"
+      "1966": [
+        "Deluxe",
+        "Futura",
+        "Sprint",
+        "Standard"
       ]
     },
-    "Falcon (EL)": {
-      "1996": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
+    "Falcon (XR)": {
+      "1966": [
+        "500",
+        "Standard"
+      ],
+      "1967": [
+        "500",
         "GT",
-        "XR6",
-        "XR8"
+        "Standard"
       ],
-      "1997": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
+      "1968": [
+        "500",
         "GT",
-        "XR6",
-        "XR8"
-      ],
-      "1998": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "GL",
+        "Standard"
+      ]
+    },
+    "Falcon (XT)": {
+      "1968": [
+        "500",
         "GT",
-        "XR6",
-        "XR8"
+        "Standard"
+      ],
+      "1969": [
+        "500",
+        "GT",
+        "Standard"
+      ],
+      "1970": [
+        "500",
+        "GT",
+        "Standard"
       ]
     },
-    "Falcon (AU)": {
-      "1998": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Forte",
-        "Futura",
-        "XR6",
-        "XR8"
+    "Falcon (XW)": {
+      "1969": [
+        "500",
+        "GT",
+        "GTHO Phase I",
+        "Standard"
       ],
-      "1999": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Forte",
-        "Futura",
-        "XR6",
-        "XR8"
-      ],
-      "2000": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Forte",
-        "Futura",
-        "XR6",
-        "XR8"
-      ],
-      "2001": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Forte",
-        "Futura",
-        "XR6",
-        "XR8"
+      "1970": [
+        "500",
+        "GT",
+        "GTHO Phase II",
+        "Standard"
       ]
     },
-    "Falcon (BA)": {
-      "2002": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
+    "Falcon (XY)": {
+      "1970": [
+        "500",
+        "GT",
+        "Standard"
       ],
-      "2003": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
+      "1971": [
+        "500",
+        "GT",
+        "GTHO Phase III",
+        "Standard"
       ],
-      "2004": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ]
-    },
-    "Falcon (BF)": {
-      "2005": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ],
-      "2006": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ],
-      "2007": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ],
-      "2008": [
-        "Fairmont",
-        "Fairmont Ghia",
-        "Futura",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ]
-    },
-    "Falcon (FG)": {
-      "2008": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ],
-      "2009": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ],
-      "2010": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
-        "XT"
-      ],
-      "2011": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XT"
-      ],
-      "2012": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XT"
-      ],
-      "2013": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XT"
-      ]
-    },
-    "Falcon (FG X)": {
-      "2014": [
-        "G6E",
-        "Standard",
-        "XR6",
-        "XR6 Turbo",
-        "XR8"
-      ],
-      "2015": [
-        "G6E",
-        "Standard",
-        "XR6",
-        "XR6 Turbo",
-        "XR8"
-      ],
-      "2016": [
-        "G6E",
-        "Standard",
-        "XR6",
-        "XR6 Turbo",
-        "XR8"
+      "1972": [
+        "500",
+        "GT",
+        "GTHO Phase IV",
+        "Standard"
       ]
     },
     "Falcon Ute (AU-BF)": {
@@ -26391,6 +27704,829 @@
         "XR6 Ute"
       ]
     },
+    "Festiva": {
+      "1991": [
+        "WA"
+      ],
+      "1992": [
+        "WA"
+      ],
+      "1993": [
+        "Standard",
+        "WA Trio",
+        "WA"
+      ],
+      "1994": [
+        "WA Trio",
+        "WA",
+        "WB Trio",
+        "WB GLi"
+      ],
+      "1995": [
+        "WB Trio",
+        "WB GLi"
+      ],
+      "1996": [
+        "WB Trio",
+        "WB GLi"
+      ],
+      "1997": [
+        "WD Trio",
+        "WD Trio S",
+        "WD GLi",
+        "WD GLXi"
+      ],
+      "1998": [
+        "WF Trio",
+        "WF Trio S",
+        "WF GLi",
+        "WF GLXi"
+      ],
+      "1999": [
+        "WF Trio",
+        "WF Trio S",
+        "WF GLXi"
+      ],
+      "2000": [
+        "WF Trio",
+        "WF Trio S",
+        "WF GLXi"
+      ]
+    },
+    "Fiesta": {
+      "1980": [
+        "Mk1 Super Sport"
+      ],
+      "2003": [
+        "WP LX"
+      ],
+      "2004": [
+        "WP LX",
+        "WP Zetec",
+        "WP Ghia"
+      ],
+      "2005": [
+        "WP LX",
+        "WP Zetec",
+        "WP Ghia"
+      ],
+      "2006": [
+        "WQ LX",
+        "WQ Zetec",
+        "WQ Ghia"
+      ],
+      "2007": [
+        "WQ LX",
+        "WQ Zetec",
+        "WQ Ghia",
+        "WQ XR4"
+      ],
+      "2008": [
+        "WQ LX",
+        "WQ Zetec",
+        "WQ Ghia",
+        "WQ XR4",
+        "WS CL 1.6",
+        "WS CL 1.4",
+        "WS LX 1.6",
+        "WS LX 1.4",
+        "WS Zetec 1.6",
+        "WS Zetec 1.4"
+      ],
+      "2009": [
+        "WS CL 1.6",
+        "WS CL 1.4",
+        "WS LX 1.6",
+        "WS LX 1.4",
+        "WS Zetec 1.6",
+        "WS Zetec 1.4",
+        "WS ECOnetic"
+      ],
+      "2010": [
+        "WS CL",
+        "WS LX",
+        "WS Zetec",
+        "WS ECOnetic",
+        "WT CL 1.6 TD",
+        "WT Zetec",
+        "WT CL 1.6",
+        "WT LX 1.6",
+        "WT LX 1.6 TD"
+      ],
+      "2011": [
+        "WS Zetec 1.6",
+        "WS Zetec 1.4",
+        "WS ECOnetic",
+        "WT CL",
+        "WT LX 1.6",
+        "WT Zetec 1.6",
+        "WT LX 1.6 TD",
+        "WT Zetec 1.6 TD"
+      ],
+      "2012": [
+        "WS Metal",
+        "WT CL",
+        "WT LX 1.6",
+        "WT LX 1.6 TD",
+        "WT Zetec 1.6",
+        "WT Zetec 1.6 TD"
+      ],
+      "2013": [
+        "S",
+        "WT CL",
+        "WT LX 1.6",
+        "WT LX 1.6 TD",
+        "WT Zetec 1.6",
+        "WT Zetec 1.6 TD",
+        "WZ Ambiente",
+        "WZ Trend",
+        "WZ Sport",
+        "WZ ST"
+      ],
+      "2014": [
+        "WZ Ambiente",
+        "WZ Trend",
+        "WZ Sport",
+        "WZ ST"
+      ],
+      "2015": [
+        "WZ Ambiente",
+        "WZ Trend",
+        "WZ Sport",
+        "WZ ST"
+      ],
+      "2016": [
+        "WZ Ambiente",
+        "WZ Trend",
+        "WZ Sport",
+        "WZ ST"
+      ],
+      "2017": [
+        "WZ Ambiente",
+        "WZ Trend",
+        "WZ Sport",
+        "WZ ST"
+      ],
+      "2018": [
+        "WZ Ambiente",
+        "WZ Trend",
+        "WZ Sport"
+      ],
+      "2019": [
+        "WG ST"
+      ],
+      "2020": [
+        "WG ST"
+      ],
+      "2021": [
+        "WG ST"
+      ],
+      "2022": [
+        "WG ST"
+      ]
+    },
+    "Focus": {
+      "2002": [
+        "LR CL",
+        "LR Ghia",
+        "LR Zetec"
+      ],
+      "2003": [
+        "LR CL",
+        "LR Ghia",
+        "LR Zetec"
+      ],
+      "2005": [
+        "LS CL",
+        "LS Ghia",
+        "LS Zetec"
+      ],
+      "2007": [
+        "LT CL",
+        "LT TDCi",
+        "LT Zetec"
+      ],
+      "2009": [
+        "LV CL",
+        "LV XR5 Turbo",
+        "LV Zetec"
+      ],
+      "2011": [
+        "LW Ambiente",
+        "LW Titanium",
+        "LW Trend",
+        "LW XR5 Turbo"
+      ],
+      "2013": [
+        "LW Ambiente",
+        "LW ST",
+        "LW Titanium",
+        "LW Trend"
+      ],
+      "2015": [
+        "LZ Ambiente",
+        "LZ ST",
+        "LZ Titanium",
+        "LZ Trend"
+      ],
+      "2017": [
+        "LZ Ambiente",
+        "LZ ST",
+        "LZ Titanium",
+        "LZ Trend"
+      ],
+      "2018": [
+        "LZ Ambiente",
+        "LZ ST",
+        "LZ Titanium",
+        "LZ Trend"
+      ]
+    },
+    "Galaxy": {
+      "2000": [
+        "Standard"
+      ],
+      "2002": [
+        "Ghia"
+      ],
+      "2004": [
+        "Ghia"
+      ]
+    },
+    "Granada": {
+      "1977": [
+        "Standard"
+      ],
+      "1983": [
+        "L"
+      ]
+    },
+    "GT": {
+      "2005": [
+        "Standard"
+      ],
+      "2006": [
+        "Standard"
+      ]
+    },
+    "Ka": {
+      "1999": [
+        "TA"
+      ],
+      "2000": [
+        "TA",
+        "TB",
+        "TB 2"
+      ],
+      "2001": [
+        "TB",
+        "TB 2",
+        "TB 2 Collection"
+      ],
+      "2002": [
+        "TB",
+        "TB 2"
+      ],
+      "2006": [
+        "Sport"
+      ]
+    },
+    "Kuga": {
+      "2008": [
+        "Titanium"
+      ],
+      "2012": [
+        "TE Titanium 0.0 TD",
+        "TE Trend",
+        "TE Titanium 2.5T"
+      ],
+      "2013": [
+        "TE Trend",
+        "TE Titanium",
+        "TF Ambiente 2WD",
+        "TF Ambiente AWD",
+        "TF Trend 1.6T",
+        "TF Trend 2.0 TD",
+        "TF Titanium 1.6T",
+        "TF Titanium 2.0 TD"
+      ],
+      "2014": [
+        "TF MkII Ambiente 2WD",
+        "TF Ambiente 2WD",
+        "TF Ambiente AWD",
+        "TF MkII Ambiente AWD",
+        "TF Trend 1.6T",
+        "TF MkII Trend 2.0T",
+        "TF MkII Trend 2.0 TD",
+        "TF Trend 2.0 TD",
+        "TF Titanium 1.6T",
+        "TF MkII Titanium 2.0T",
+        "TF MkII Titanium 2.0 TD",
+        "TF Titanium 2.0 TD"
+      ],
+      "2015": [
+        "TF MkII Ambiente 2WD",
+        "TF MkII Ambiente AWD",
+        "TF MkII Trend 2.0T",
+        "TF MkII Trend 2.0 TD",
+        "TF MkII Titanium 2.0T",
+        "TF MkII Titanium 2.0 TD"
+      ],
+      "2016": [
+        "TF MkII Ambiente 2WD",
+        "TF MkII Ambiente AWD",
+        "TF MkII Trend 2.0T",
+        "TF MkII Trend 2.0 TD",
+        "TF MkII Titanium 2.0T",
+        "TF MkII Titanium 2.0 TD"
+      ]
+    },
+    "Laser": {
+      "1985": [
+        "KC L",
+        "KC GL 1.3",
+        "KC GL 1.6",
+        "KC Ghia",
+        "KC TX3"
+      ],
+      "1986": [
+        "KC L",
+        "KC GL 1.3",
+        "KC GL 1.6",
+        "KC Ghia",
+        "KC TX3"
+      ],
+      "1987": [
+        "BF",
+        "KC L",
+        "KC GL",
+        "KC Ghia",
+        "KC TX3",
+        "KE L",
+        "KE GL",
+        "KE TX3",
+        "KE Ghia",
+        "KE TX3 Turbo 4x2",
+        "KE TX3 Turbo 4x4"
+      ],
+      "1988": [
+        "KE L 1.3",
+        "KE L 1.6",
+        "KE GL",
+        "KE Ghia",
+        "KE TX3",
+        "KE TX3 Turbo 4x2",
+        "KE TX3 Turbo 4x4"
+      ],
+      "1989": [
+        "KE L 1.3",
+        "KE L 1.6",
+        "KE Town Car",
+        "KE GL",
+        "KE TX3",
+        "KE Ghia",
+        "KE TX3 Turbo 4x2",
+        "KE TX3 Turbo 4x4"
+      ],
+      "1990": [
+        "KE L",
+        "KE Town Car",
+        "KE GL",
+        "KE Ghia",
+        "KE TX3",
+        "KE TX3 Turbo 4x2",
+        "KE TX3 Turbo 4x4",
+        "KE2 GL",
+        "KF L",
+        "KF S",
+        "KF TX3",
+        "KF TX3 Turbo"
+      ],
+      "1991": [
+        "KE2 GL",
+        "KF L",
+        "KF GL",
+        "KF S",
+        "KF Ghia",
+        "KF TX3",
+        "KF TX3 Turbo",
+        "KH XL",
+        "KH S",
+        "KH Ghia",
+        "KH TX3 1.8 4x2",
+        "KH TX3 1.8T 4x4"
+      ],
+      "1992": [
+        "KE2 GL",
+        "KH XL",
+        "KH GL",
+        "KH GLi",
+        "KH S",
+        "KH Ghia",
+        "KH TX3",
+        "KH TX3 Turbo"
+      ],
+      "1993": [
+        "KE2 GL",
+        "KH XL",
+        "KH GL",
+        "KH GLi",
+        "KH S",
+        "KH Ghia",
+        "KH TX3",
+        "KH TX3 Turbo"
+      ],
+      "1994": [
+        "KE2 GL",
+        "KH XL",
+        "KH GL",
+        "KH GLi",
+        "KH S",
+        "KH Ghia",
+        "KH TX3",
+        "KJ LXi 1.6",
+        "KJ LXi 1.8",
+        "KJ Liata LXi 1.6",
+        "KJ Liata LXi 1.8",
+        "KJ Liata Ghia",
+        "KJ Ghia",
+        "KJ Lynx"
+      ],
+      "1995": [
+        "KE2",
+        "KJ LXi 1.6",
+        "KJ LXi 1.8",
+        "KJ Liata LXi 1.6",
+        "KJ Liata LXi 1.8",
+        "KJ Liata Ghia",
+        "KJ Ghia",
+        "KJ Lynx"
+      ],
+      "1996": [
+        "KJ Liata LXi 1.6",
+        "KJ LXi 1.6",
+        "KJ Liata LXi 1.8",
+        "KJ LXi 1.8",
+        "KJ Liata Ghia",
+        "KJ Lynx",
+        "KJ Ghia",
+        "KL LXi",
+        "KL Liata LXi",
+        "KL GLXi",
+        "KL Liata GLXi"
+      ],
+      "1997": [
+        "KL LXi",
+        "KL Liata LXi",
+        "KL GLXi",
+        "KL Liata GLXi",
+        "KM LXi",
+        "KM GLXi"
+      ],
+      "1998": [
+        "KM LXi",
+        "KM LXi Special Value Pack",
+        "KM GLXi"
+      ],
+      "1999": [
+        "KN LXi",
+        "KN GLXi"
+      ],
+      "2000": [
+        "KN LXi",
+        "KN R LXi",
+        "KN GLXi"
+      ],
+      "2001": [
+        "KN LXi",
+        "KN R LXi",
+        "KN GLXi",
+        "KQ LXi",
+        "KQ GLXi",
+        "KQ SR",
+        "KQ SR2"
+      ],
+      "2002": [
+        "KQ LXi",
+        "KQ GLXi",
+        "KQ SR",
+        "KQ SR2"
+      ]
+    },
+    "LTD": {
+      "1967": [
+        "Standard"
+      ],
+      "1968": [
+        "Standard"
+      ],
+      "1970": [
+        "Standard"
+      ],
+      "1971": [
+        "Standard"
+      ],
+      "1972": [
+        "Standard"
+      ],
+      "1975": [
+        "Country Squire"
+      ],
+      "1978": [
+        "Crown Victoria",
+        "Landau",
+        "Standard",
+        "Town Car"
+      ],
+      "1984": [
+        "FE"
+      ],
+      "1985": [
+        "FE"
+      ],
+      "1986": [
+        "FE"
+      ],
+      "1987": [
+        "FE"
+      ],
+      "1988": [
+        "DA",
+        "FE"
+      ],
+      "1989": [
+        "DA"
+      ],
+      "1990": [
+        "DA II"
+      ],
+      "1991": [
+        "DA II",
+        "DC 3.9",
+        "DC 5.0"
+      ],
+      "1992": [
+        "DC 3.9",
+        "DC 4.0",
+        "DC 5.0"
+      ],
+      "1993": [
+        "DC 4.0",
+        "DC 5.0"
+      ],
+      "1994": [
+        "DC 4.0",
+        "DC 5.0"
+      ],
+      "1995": [
+        "DF 4.0",
+        "DF II 4.0",
+        "DF 4.9",
+        "DF II 4.9"
+      ],
+      "1996": [
+        "DF II 4.0",
+        "DF II 4.9",
+        "DL 4.0",
+        "DL 4.9"
+      ],
+      "1997": [
+        "DL 4.0",
+        "DL 4.9"
+      ],
+      "1998": [
+        "DL 4.0",
+        "DL 4.9"
+      ],
+      "1999": [
+        "AU 4.0",
+        "AU 4.9"
+      ],
+      "2000": [
+        "AU 4.0",
+        "AU II 4.0",
+        "AU 4.9",
+        "AU II 4.9"
+      ],
+      "2001": [
+        "AU II 4.0",
+        "AU II 4.9"
+      ],
+      "2002": [
+        "AU II 4.0",
+        "AU II 4.9"
+      ],
+      "2003": [
+        "AU II 4.0",
+        "AU II 4.9",
+        "BA"
+      ],
+      "2004": [
+        "BA"
+      ],
+      "2005": [
+        "BA",
+        "BA Mk II",
+        "BF"
+      ],
+      "2006": [
+        "BF"
+      ],
+      "2007": [
+        "BF"
+      ]
+    },
+    "Maverick": {
+      "1974": [
+        "Standard"
+      ],
+      "1989": [
+        "XLT"
+      ],
+      "1990": [
+        "Standard 4.2D",
+        "Standard 4.2",
+        "XL 4.2",
+        "XL 4.2D",
+        "XLT"
+      ],
+      "1991": [
+        "Standard 4.2D",
+        "Standard 4.2",
+        "XL 4.2",
+        "XL 4.2D",
+        "XLT"
+      ],
+      "1992": [
+        "Standard 4.2D",
+        "Standard 4.2",
+        "XL 4.2",
+        "XL 4.2D",
+        "XLT"
+      ],
+      "1993": [
+        "Standard 4.2D",
+        "Standard 4.2",
+        "XL 4.2",
+        "XL 4.2D",
+        "XLT"
+      ],
+      "1994": [
+        "Standard",
+        "XL 4.2",
+        "XL 4.2D",
+        "XLT"
+      ],
+      "1995": [
+        "R20"
+      ],
+      "2002": [
+        "XLT"
+      ]
+    },
+    "Mondeo": {
+      "1995": [
+        "GLX",
+        "LX"
+      ],
+      "1996": [
+        "HB LX",
+        "HB GLX",
+        "HC LX",
+        "HC GLX"
+      ],
+      "1997": [
+        "HC LX",
+        "HC GLX"
+      ],
+      "1998": [
+        "HC LX",
+        "HC GLX",
+        "HD GLX"
+      ],
+      "1999": [
+        "HD LX",
+        "HD GLX"
+      ],
+      "2000": [
+        "HE Verona",
+        "HE Ghia",
+        "HE ST24"
+      ],
+      "2003": [
+        "ST"
+      ],
+      "2004": [
+        "Ghia X TDCi",
+        "ST220",
+        "Zetec S"
+      ],
+      "2007": [
+        "MA Zetec 1.6",
+        "MA LX",
+        "MA Zetec 2.3",
+        "MA TDCi",
+        "MA XR5 Turbo"
+      ],
+      "2008": [
+        "MA LX",
+        "MA Zetec",
+        "MA TDCi",
+        "MA XR5 Turbo"
+      ],
+      "2009": [
+        "MA LX",
+        "MA Zetec",
+        "MA TDCi",
+        "MA XR5 Turbo",
+        "MB LX",
+        "MB Zetec",
+        "MB Zetec TDCi",
+        "MB Titanium",
+        "MB XR5 Turbo",
+        "MB Titanium TDCi"
+      ],
+      "2010": [
+        "MB LX",
+        "MB LX TDCi",
+        "MB Zetec",
+        "MB Zetec TDCi",
+        "MB Titanium",
+        "MB XR5 Turbo",
+        "MB Titanium TDCi",
+        "MC LX",
+        "MC LX TDCi",
+        "MC Zetec",
+        "MC Zetec TDCi",
+        "MC Titanium",
+        "MC Titanium TDCi"
+      ],
+      "2011": [
+        "MC LX",
+        "MC LX TDCi",
+        "MC Zetec",
+        "MC Zetec EcoBoost",
+        "MC Zetec TDCi",
+        "MC Titanium",
+        "MC Titanium EcoBoost",
+        "MC Titanium TDCi"
+      ],
+      "2012": [
+        "MC LX",
+        "MC LX TDCi",
+        "MC Zetec EcoBoost",
+        "MC Zetec TDCi",
+        "MC Titanium EcoBoost",
+        "MC Titanium TDCi"
+      ],
+      "2013": [
+        "MC LX",
+        "MC LX TDCi",
+        "MC Zetec EcoBoost",
+        "MC Zetec TDCi",
+        "MC Titanium EcoBoost",
+        "MC Titanium TDCi"
+      ],
+      "2014": [
+        "MC LX",
+        "MC LX TDCi",
+        "MC Zetec EcoBoost",
+        "MC Zetec TDCi",
+        "MC Titanium EcoBoost",
+        "MC Titanium TDCi",
+        "MD Titanium"
+      ],
+      "2015": [
+        "MD Ambiente 2.0T",
+        "MD Ambiente 2.0 TD",
+        "MD Trend",
+        "MD Titanium"
+      ],
+      "2016": [
+        "MD Ambiente 2.0T",
+        "MD Ambiente 2.0 TD",
+        "MD Trend",
+        "MD Titanium"
+      ],
+      "2017": [
+        "MD Ambiente 2.0T",
+        "MD Ambiente 2.0 TD",
+        "MD Trend",
+        "MD Titanium"
+      ],
+      "2018": [
+        "MD Ambiente 2.0T",
+        "MD Ambiente 2.0 TD",
+        "MD Trend",
+        "MD Titanium"
+      ],
+      "2019": [
+        "MD Ambiente 2.0T",
+        "MD Ambiente 2.0 TD",
+        "MD Trend",
+        "MD Titanium"
+      ]
+    },
     "Mustang": {
       "2015": [
         "Fastback 5.0 GT",
@@ -26460,61 +28596,122 @@
         "GT Manual"
       ]
     },
-    "Focus": {
-      "2002": [
-        "LR CL",
-        "LR Ghia",
-        "LR Zetec"
+    "Mustang Mach-E": {
+      "2021": [
+        "GT",
+        "Premium",
+        "Premium ER",
+        "Select"
       ],
-      "2003": [
-        "LR CL",
-        "LR Ghia",
-        "LR Zetec"
+      "2022": [
+        "GT",
+        "Premium",
+        "Premium ER",
+        "Select"
       ],
-      "2005": [
-        "LS CL",
-        "LS Ghia",
-        "LS Zetec"
+      "2023": [
+        "GT",
+        "Premium",
+        "Premium ER",
+        "Select"
       ],
-      "2007": [
-        "LT CL",
-        "LT TDCi",
-        "LT Zetec"
+      "2024": [
+        "GT",
+        "Premium",
+        "Premium ER",
+        "Select"
       ],
-      "2009": [
-        "LV CL",
-        "LV XR5 Turbo",
-        "LV Zetec"
+      "2025": [
+        "GT",
+        "Premium",
+        "Premium ER",
+        "Select"
       ],
-      "2011": [
-        "LW Ambiente",
-        "LW Titanium",
-        "LW Trend",
-        "LW XR5 Turbo"
+      "2026": [
+        "GT",
+        "Premium",
+        "Select"
+      ]
+    },
+    "Prefect": {
+      "1951": [
+        "Standard"
+      ]
+    },
+    "Probe": {
+      "1994": [
+        "ST"
       ],
-      "2013": [
-        "LW Ambiente",
-        "LW ST",
-        "LW Titanium",
-        "LW Trend"
+      "1995": [
+        "ST"
       ],
-      "2015": [
-        "LZ Ambiente",
-        "LZ ST",
-        "LZ Titanium",
-        "LZ Trend"
+      "1996": [
+        "SU"
       ],
-      "2017": [
-        "LZ Ambiente",
-        "LZ ST",
-        "LZ Titanium",
-        "LZ Trend"
+      "1997": [
+        "SV"
       ],
-      "2018": [
-        "LZ Ambiente",
-        "LZ ST",
-        "LZ Titanium",
-        "LZ Trend"
+      "1998": [
+        "SV"
+      ]
+    },
+    "Puma": {
+      "2020": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ],
+      "2021": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ],
+      "2022": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ],
+      "2023": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ],
+      "2024": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ],
+      "2025": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ],
+      "2026": [
+        "ST",
+        "ST-Line",
+        "ST-Line X"
+      ]
+    },
+    "Raider": {
+      "1991": [
+        "Standard"
+      ],
+      "1992": [
+        "Standard"
+      ],
+      "1993": [
+        "Standard"
+      ],
+      "1994": [
+        "Standard"
+      ],
+      "1995": [
+        "Breakaway",
+        "Standard"
+      ],
+      "1996": [
+        "Breakaway",
+        "Standard"
       ]
     },
     "Ranger": {
@@ -26639,6 +28836,136 @@
         "P703 XLT V6"
       ]
     },
+    "S-MAX": {
+      "2010": [
+        "Zetec"
+      ]
+    },
+    "Sierra": {
+      "1983": [
+        "XR4Ti"
+      ],
+      "1984": [
+        "XR8"
+      ],
+      "1985": [
+        "XR4Ti"
+      ],
+      "1986": [
+        "RS Cosworth"
+      ],
+      "1987": [
+        "RS500 Cosworth",
+        "XR4x4"
+      ],
+      "1990": [
+        "Sapphire RS"
+      ]
+    },
+    "Spectron": {
+      "1983": [
+        "Standard"
+      ],
+      "1984": [
+        "Standard 1.6",
+        "Standard 1.8"
+      ],
+      "1985": [
+        "Standard 1.8",
+        "Standard 2.0"
+      ],
+      "1986": [
+        "Standard 1.8",
+        "Standard 2.0"
+      ],
+      "1987": [
+        "Spacer",
+        "Standard 1.8 4x2",
+        "Standard 2.0 4x2",
+        "Standard 2.0 4x4"
+      ],
+      "1988": [
+        "Spacer",
+        "Standard",
+        "XLT"
+      ],
+      "1989": [
+        "Standard",
+        "XLT"
+      ],
+      "1990": [
+        "Standard",
+        "XLT"
+      ]
+    },
+    "Taurus": {
+      "1996": [
+        "DN Ghia",
+        "DN Ghia +LT & CD",
+        "DP Ghia",
+        "DP Ghia +LT & CD"
+      ],
+      "1997": [
+        "DP Ghia",
+        "DP Ghia +LT & CD"
+      ],
+      "1998": [
+        "DP Ghia",
+        "DP Ghia +LT & CD"
+      ]
+    },
+    "Telstar": {
+      "1985": [
+        "AS GL",
+        "AS Ghia"
+      ],
+      "1986": [
+        "AS GL",
+        "AS Ghia"
+      ],
+      "1987": [
+        "AS GL",
+        "AS Ghia",
+        "GL",
+        "Ghia"
+      ],
+      "1988": [
+        "GL",
+        "Ghia"
+      ],
+      "1989": [
+        "GL",
+        "Ghia"
+      ],
+      "1992": [
+        "AX GLX",
+        "AX Ghia 2.0",
+        "AX Ghia 2.5"
+      ],
+      "1993": [
+        "AX GLX",
+        "AX Ghia 2.0",
+        "AX Ghia 2.5"
+      ],
+      "1994": [
+        "AX GLX",
+        "AX Ghia 2.0",
+        "AX Ghia 2.5",
+        "AY GLX",
+        "AY Ghia 2.0",
+        "AY Ghia 2.5"
+      ],
+      "1995": [
+        "AY GLX",
+        "AY Ghia 2.0",
+        "AY Ghia 2.5"
+      ],
+      "1996": [
+        "AY GLX",
+        "AY Ghia 2.0",
+        "AY Ghia 2.5"
+      ]
+    },
     "Territory": {
       "2004": [
         "Ghia",
@@ -26684,324 +29011,261 @@
         "SZ Mk2 Titanium"
       ]
     },
-    "Everest": {
-      "2015": [
-        "UA Ambiente",
-        "UA Titanium",
-        "UA Trend"
+    "Thunderbird": {
+      "1955": [
+        "Standard"
       ],
-      "2016": [
-        "UA Ambiente",
-        "UA Sport",
-        "UA Titanium",
-        "UA Trend"
+      "1956": [
+        "Standard 0.0",
+        "Standard 4.8",
+        "Standard 5.1"
       ],
-      "2017": [
-        "UA Ambiente",
-        "UA Sport",
-        "UA Titanium",
-        "UA Trend"
+      "1957": [
+        "Standard 4.8",
+        "Standard 5.1"
       ],
-      "2018": [
-        "UA Ambiente",
-        "UA Sport",
-        "UA Titanium",
-        "UA Trend"
+      "1959": [
+        "Standard 0.0",
+        "Standard 5.8"
       ],
-      "2019": [
-        "UA Ambiente",
-        "UA Sport",
-        "UA Titanium",
-        "UA Trend"
+      "1961": [
+        "Standard"
       ],
-      "2020": [
-        "UA Ambiente",
-        "UA Sport",
-        "UA Titanium",
-        "UA Trend"
+      "1963": [
+        "Standard"
       ],
-      "2021": [
-        "UA Ambiente",
-        "UA Sport",
-        "UA Titanium",
-        "UA Trend"
+      "1971": [
+        "Landau"
       ],
-      "2022": [
-        "UB Ambiente",
-        "UB Sport",
-        "UB Titanium",
-        "UB Trend"
+      "1972": [
+        "Standard"
       ],
-      "2023": [
-        "Platinum",
-        "Platinum+",
-        "UB Ambiente",
-        "UB Sport",
-        "UB Titanium",
-        "UB Trend"
+      "1974": [
+        "Standard"
       ],
-      "2024": [
-        "Ambiente",
-        "Ambiente RWD",
-        "Platinum",
-        "Sport",
-        "Sport RWD",
-        "Tremor",
-        "Trend",
-        "Wildtrak"
+      "1976": [
+        "Standard"
       ],
-      "2025": [
-        "Ambiente",
-        "Ambiente RWD",
-        "Black Edition",
-        "Platinum",
-        "Sport",
-        "Sport Bi-Turbo",
-        "Tremor",
-        "Trend",
-        "Wildtrak"
+      "1978": [
+        "Diamond Jubilee Edition",
+        "Town Landau"
       ],
-      "2026": [
-        "Active",
-        "Active V6",
-        "Ambiente",
-        "Black Edition",
-        "Platinum",
-        "Sport",
-        "Sport Bi-Turbo",
-        "Tremor",
-        "Trend",
-        "Wildtrak",
-        "Wolftrak"
-      ]
-    },
-    "Escape": {
-      "2001": [
-        "ZA Ambiente",
-        "ZA Freestyle"
+      "1982": [
+        "8th Gen 3.8",
+        "8th Gen 4.2"
+      ],
+      "1987": [
+        "9th Gen Turbo"
       ],
       "2003": [
-        "ZA Ambiente",
-        "ZA Freestyle",
-        "ZA XLT"
+        "Standard"
+      ]
+    },
+    "Tourneo Custom": {
+      "2018": [
+        "Standard"
+      ]
+    },
+    "Transit": {
+      "1975": [
+        "Standard"
+      ],
+      "1989": [
+        "Standard"
+      ],
+      "1994": [
+        "VE"
+      ],
+      "1995": [
+        "VE"
+      ],
+      "1996": [
+        "VE",
+        "VF 2.0",
+        "VF 2.5 TD"
+      ],
+      "1997": [
+        "VG 2.0",
+        "VG 2.5 TD"
+      ],
+      "1998": [
+        "VG 2.0",
+        "VG 2.5 TD"
+      ],
+      "1999": [
+        "VG 2.0",
+        "VG 2.5 TD"
+      ],
+      "2000": [
+        "VG 2.0",
+        "VG 2.5 TD",
+        "VH 2.3",
+        "VH 2.4 TD"
+      ],
+      "2001": [
+        "VH 2.3",
+        "VH 2.4 TD"
+      ],
+      "2002": [
+        "VH 2.3",
+        "VH 2.4 TD"
+      ],
+      "2003": [
+        "VH 2.3",
+        "VH 2.4 TD"
       ],
       "2004": [
-        "ZC Ambiente",
-        "ZC Freestyle",
-        "ZC XLT"
+        "VH 2.3",
+        "VH 2.4 TD",
+        "VJ 2.3",
+        "VJ 2.4 TD"
+      ],
+      "2005": [
+        "VJ 2.3",
+        "VJ 2.4 TD"
+      ],
+      "2006": [
+        "VJ 2.3",
+        "VJ 2.4 TD",
+        "VM 2.2 TD 2WD",
+        "VM 2.3 2WD",
+        "VM 2.4 TD 2WD"
+      ],
+      "2007": [
+        "VM 2.2 TD 2WD",
+        "VM 2.3 2WD",
+        "VM 2.4 TD 2WD"
       ],
       "2008": [
-        "ZD Ambiente",
-        "ZD Freestyle",
-        "ZD XLT"
+        "VM 2.2 TD 2WD",
+        "VM 2.3 2WD",
+        "VM 2.4 TD 2WD"
+      ],
+      "2009": [
+        "VM 2.2 TD 2WD",
+        "VM 2.4 TD 2WD"
+      ],
+      "2010": [
+        "VM 2.2 TD 2WD",
+        "VM ECOnetic",
+        "VM 2.4 TD 2WD"
+      ],
+      "2011": [
+        "VM 2.2 TD 2WD",
+        "VM 280",
+        "VM ECOnetic",
+        "VM 2.4 TD 2WD",
+        "VM 330",
+        "VM 350",
+        "VM 460"
       ],
       "2012": [
-        "ZF Ambiente",
-        "ZF Titanium",
-        "ZF Trend"
+        "VM T260",
+        "VM 280",
+        "VM",
+        "VM 330",
+        "VM 350",
+        "VM 460"
+      ],
+      "2013": [
+        "VM 280",
+        "VM 330",
+        "VM",
+        "VM 350",
+        "VM 460"
       ],
       "2014": [
-        "ZF Ambiente",
-        "ZF Titanium",
-        "ZF Trend"
+        "VO 350L",
+        "VO 470E",
+        "VO 350E"
+      ],
+      "2015": [
+        "VO 350L",
+        "VO 470E",
+        "VO 350E",
+        "VO 410L"
+      ],
+      "2016": [
+        "VO 350L",
+        "VO 470E",
+        "VO 350E",
+        "VO 410L"
+      ],
+      "2017": [
+        "VO 350L 2.2 TD 2WD",
+        "VO 470E",
+        "VO 350E",
+        "VO 350L 2.0 TD 2WD",
+        "VO 410L"
       ],
       "2018": [
-        "ZG Ambiente",
-        "ZG ST-Line",
-        "ZG Titanium",
-        "ZG Trend"
-      ],
-      "2020": [
-        "ZG Ambiente",
-        "ZG ST-Line",
-        "ZG Titanium",
-        "ZG Trend"
-      ],
-      "2021": [
-        "ZH Ambiente",
-        "ZH ST-Line",
-        "ZH Titanium",
-        "ZH Trend"
-      ],
-      "2023": [
-        "ZH Ambiente",
-        "ZH ST-Line",
-        "ZH Titanium",
-        "ZH Trend"
-      ],
-      "2024": [
-        "ZH Ambiente",
-        "ZH ST-Line",
-        "ZH Trend"
-      ]
-    },
-    "Puma": {
-      "2020": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ],
-      "2021": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ],
-      "2022": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ],
-      "2023": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ],
-      "2024": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ],
-      "2025": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ],
-      "2026": [
-        "ST",
-        "ST-Line",
-        "ST-Line X"
-      ]
-    },
-    "F-150": {
-      "2018": [
-        "Lariat",
-        "Raptor",
-        "XLT"
+        "VO 350L 2.2 TD 2WD",
+        "VO 470E 2.2 TD",
+        "VO 350L 2.0 TD 2WD Van",
+        "VO 350E 2.2 TD",
+        "VO 350L 2.0 TD 2WD",
+        "VO 350E 2.0 TD",
+        "VO 470E 2.0 TD",
+        "VO 410L"
       ],
       "2019": [
-        "Lariat",
-        "Raptor",
-        "XLT"
+        "VO 350L 2WD Van",
+        "VO 470E",
+        "VO 350L 2WD",
+        "VO 350E"
       ],
       "2020": [
-        "Lariat",
-        "Raptor",
-        "XLT"
+        "VO 350L 2WD",
+        "VO 470E",
+        "VO 350L 2WD Van",
+        "VO 350E",
+        "VO 430E",
+        "VO 410L"
       ],
       "2021": [
-        "Lariat",
-        "Raptor",
-        "XLT"
+        "VO 350L 2WD Van",
+        "VO 470E",
+        "VO 350L 2WD",
+        "VO 350E",
+        "VO 430E",
+        "VO 410L"
       ],
       "2022": [
-        "Lariat",
-        "Lightning",
-        "Raptor",
-        "XLT"
+        "VO 350L 2WD Van",
+        "VO 470E",
+        "VO 350L 2WD",
+        "VO 350E",
+        "VO 430E",
+        "VO 410L"
       ],
       "2023": [
-        "Lariat",
-        "Lightning",
-        "Raptor",
-        "Raptor R",
-        "XLT"
+        "VO 350L 2WD Van",
+        "VO 470E",
+        "VO 350L 2WD",
+        "VO 350E",
+        "VO 430E",
+        "VO 410L"
       ],
       "2024": [
-        "Lariat",
-        "Lightning",
-        "Raptor",
-        "Raptor R",
-        "XLT"
-      ]
-    },
-    "Mustang Mach-E": {
-      "2021": [
-        "GT",
-        "Premium",
-        "Premium ER",
-        "Select"
-      ],
-      "2022": [
-        "GT",
-        "Premium",
-        "Premium ER",
-        "Select"
-      ],
-      "2023": [
-        "GT",
-        "Premium",
-        "Premium ER",
-        "Select"
-      ],
-      "2024": [
-        "GT",
-        "Premium",
-        "Premium ER",
-        "Select"
+        "VO 350L 2WD Van",
+        "VO 470E",
+        "VO 350L 2WD",
+        "VO 350E",
+        "VO 430E",
+        "VO 410L"
       ],
       "2025": [
-        "GT",
-        "Premium",
-        "Premium ER",
-        "Select"
+        "VO 350L 2WD",
+        "VO 350L 2WD Van",
+        "VO 430E",
+        "VO 500E",
+        "VO 410L"
       ],
       "2026": [
-        "GT",
-        "Premium",
-        "Select"
-      ]
-    },
-    "Bronco": {
-      "2021": [
-        "Badlands",
-        "Base",
-        "Big Bend",
-        "Wildtrak"
-      ],
-      "2022": [
-        "Badlands",
-        "Base",
-        "Big Bend",
-        "Raptor",
-        "Wildtrak"
-      ],
-      "2023": [
-        "Badlands",
-        "Base",
-        "Big Bend",
-        "Raptor",
-        "Wildtrak"
-      ],
-      "2024": [
-        "Badlands",
-        "Base",
-        "Big Bend",
-        "Raptor",
-        "Wildtrak"
-      ],
-      "2025": [
-        "Badlands",
-        "Base",
-        "Big Bend",
-        "Raptor",
-        "Wildtrak"
-      ],
-      "2026": [
-        "Badlands",
-        "Base",
-        "Big Bend",
-        "Raptor",
-        "Wildtrak"
-      ]
-    },
-    "Capri": {
-      "2025": [
-        "AWD",
-        "Standard"
-      ],
-      "2026": [
-        "AWD",
-        "Standard"
+        "VO 350L 2WD Van",
+        "VO 350L 2WD",
+        "VO 500E",
+        "VO 410L"
       ]
     },
     "Transit Custom": {
@@ -27026,22 +29290,18 @@
         "Trend PHEV"
       ]
     },
-    "E-Transit": {
-      "2023": [
-        "350 L2 H2",
-        "350 L3 H3"
+    "Zephyr": {
+      "1953": [
+        "MK I"
       ],
-      "2024": [
-        "350 L2 H2",
-        "350 L3 H3"
+      "1954": [
+        "MK I"
       ],
-      "2025": [
-        "350 L2 H2",
-        "350 L3 H3"
+      "1958": [
+        "MK II"
       ],
-      "2026": [
-        "350 L2 H2",
-        "350 L3 H3"
+      "1968": [
+        "Mk IV Zodiac"
       ]
     }
   },
@@ -29223,475 +31483,975 @@
     }
   },
   "Holden": {
-    "HK": {
-      "1968": [
-        "Belmont",
-        "Brougham",
-        "GTS 186",
-        "GTS 307",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 327",
-        "Premier",
-        "Utility"
+    "Acadia": {
+      "2018": [
+        "AC LT 2WD",
+        "AC LT AWD",
+        "AC LTZ 2WD",
+        "AC LTZ AWD",
+        "AC LTZ-V 2WD",
+        "AC LTZ-V AWD"
       ],
-      "1969": [
-        "Belmont",
-        "Brougham",
-        "GTS 186",
-        "GTS 307",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 327",
-        "Premier",
-        "Utility"
+      "2019": [
+        "AC LT 2WD",
+        "AC LT AWD",
+        "AC LTZ 2WD",
+        "AC LTZ AWD",
+        "AC LTZ-V 2WD",
+        "AC LTZ-V AWD"
       ]
     },
-    "HT": {
-      "1969": [
-        "Belmont",
-        "Brougham",
-        "GTS 186",
-        "GTS 308",
-        "GTS 350",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 350",
-        "Premier",
-        "Utility"
-      ],
-      "1970": [
-        "Belmont",
-        "Brougham",
-        "GTS 186",
-        "GTS 308",
-        "GTS 350",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 350",
-        "Premier",
-        "Utility"
-      ]
-    },
-    "HG": {
-      "1970": [
-        "Belmont",
-        "Brougham",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 350",
-        "Premier",
-        "Utility"
-      ],
-      "1971": [
-        "Belmont",
-        "Brougham",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 350",
-        "Premier",
-        "Utility"
-      ]
-    },
-    "HQ": {
-      "1971": [
-        "Belmont",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 308",
-        "Monaro GTS 350",
-        "One Tonner",
-        "Premier",
-        "Utility"
-      ],
-      "1972": [
-        "Belmont",
-        "Kingswood",
-        "Monaro GTS",
-        "Monaro GTS 308",
-        "Monaro GTS 350",
-        "One Tonner",
-        "Premier",
-        "SS",
-        "Utility"
-      ],
-      "1973": [
-        "Belmont",
-        "Kingswood",
-        "Monaro GTS",
-        "One Tonner",
-        "Premier",
-        "SS",
-        "Utility"
-      ],
-      "1974": [
-        "Belmont",
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ]
-    },
-    "HJ": {
-      "1974": [
-        "Belmont",
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ],
-      "1975": [
-        "Belmont",
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ],
-      "1976": [
-        "Belmont",
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ]
-    },
-    "HX": {
-      "1976": [
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ],
-      "1977": [
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ]
-    },
-    "HZ": {
-      "1977": [
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ],
-      "1978": [
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Sandman",
-        "Utility"
-      ],
-      "1979": [
-        "Kingswood",
-        "One Tonner",
-        "Premier",
-        "Utility"
-      ],
-      "1980": [
-        "Kingswood Ute",
-        "One Tonner"
-      ]
-    },
-    "Torana": {
-      "1969": [
-        "LC GTR",
-        "LC S",
-        "LC SL"
-      ],
-      "1970": [
-        "LC GTR",
-        "LC GTR XU-1",
-        "LC S",
-        "LC SL"
-      ],
-      "1972": [
-        "LJ GTR",
-        "LJ GTR XU-1",
-        "LJ S",
-        "LJ SL"
-      ],
-      "1973": [
-        "LJ GTR XU-1",
-        "LJ S",
-        "LJ SL"
-      ],
-      "1974": [
-        "LH SL",
-        "LH SL/R",
-        "LH SL/R 5000",
-        "LJ SL"
-      ],
-      "1975": [
-        "LH SL",
-        "LH SL/R",
-        "LH SL/R 5000"
-      ],
-      "1976": [
-        "LH SL",
-        "LH SL/R",
-        "LX SL",
-        "LX SL/R",
-        "LX SL/R 5000",
-        "LX SS"
-      ],
-      "1977": [
-        "LX A9X",
-        "LX SL",
-        "LX SL/R 5000",
-        "LX SS"
-      ],
-      "1978": [
-        "LX A9X",
-        "LX SL",
-        "UC SL"
-      ],
-      "1979": [
-        "UC SL"
-      ]
-    },
-    "Monaro": {
-      "1968": [
-        "HK GTS 186",
-        "HK GTS 307",
-        "HK GTS 327"
-      ],
-      "1969": [
-        "HK GTS 186",
-        "HK GTS 307",
-        "HK GTS 327",
-        "HT GTS 186",
-        "HT GTS 308",
-        "HT GTS 350"
-      ],
-      "1970": [
-        "HG GTS 186",
-        "HG GTS 308",
-        "HG GTS 350",
-        "HT GTS 186",
-        "HT GTS 308",
-        "HT GTS 350"
-      ],
-      "1971": [
-        "HG GTS 350",
-        "HQ GTS 253",
-        "HQ GTS 308",
-        "HQ GTS 350"
-      ],
-      "1972": [
-        "HQ GTS 253",
-        "HQ GTS 308",
-        "HQ GTS 350"
-      ],
-      "1973": [
-        "HQ GTS 253",
-        "HQ GTS 308"
-      ],
-      "1974": [
-        "HJ GTS"
-      ],
-      "1975": [
-        "HJ GTS"
-      ],
-      "1976": [
-        "HX GTS"
-      ],
-      "1977": [
-        "HX GTS",
-        "HZ GTS"
-      ],
-      "2001": [
-        "V2 CV8 Coupe"
-      ],
-      "2002": [
-        "V2 CV8 Coupe"
-      ],
-      "2003": [
-        "V2 CV8 Coupe",
-        "V2 CV8-R Coupe"
-      ],
-      "2004": [
-        "VZ CV8 Coupe",
-        "VZ CV8-Z Coupe"
-      ],
-      "2005": [
-        "VZ CV8 Coupe",
-        "VZ CV8-Z Coupe"
-      ]
-    },
-    "Statesman": {
-      "1971": [
-        "HQ Statesman"
-      ],
-      "1972": [
-        "HQ Statesman",
-        "HQ Statesman De Ville"
-      ],
-      "1973": [
-        "HQ Statesman De Ville"
-      ],
-      "1974": [
-        "HJ Statesman Caprice",
-        "HJ Statesman De Ville"
-      ],
-      "1975": [
-        "HJ Statesman Caprice",
-        "HJ Statesman De Ville"
-      ],
-      "1976": [
-        "HX Statesman Caprice",
-        "HX Statesman De Ville"
-      ],
-      "1977": [
-        "HX Statesman De Ville",
-        "HZ Statesman Caprice"
-      ],
-      "1978": [
-        "HZ Statesman Caprice",
-        "HZ Statesman De Ville"
-      ],
-      "1979": [
-        "HZ Statesman Caprice",
-        "HZ Statesman De Ville"
-      ],
-      "1980": [
-        "WB Statesman Caprice",
-        "WB Statesman De Ville"
-      ],
-      "1981": [
-        "WB Statesman Caprice",
-        "WB Statesman De Ville"
-      ],
-      "1982": [
-        "WB Statesman Caprice",
-        "WB Statesman De Ville"
-      ],
-      "1983": [
-        "WB Statesman Caprice",
-        "WB Statesman De Ville"
+    "Apollo": {
+      "1989": [
+        "JK SL",
+        "JK SLX",
+        "JK Executive",
+        "JK SLE"
       ],
       "1990": [
-        "VQ Caprice",
-        "VQ Statesman"
+        "JK SL",
+        "JK SLX",
+        "JK Executive",
+        "JK SLE"
       ],
       "1991": [
-        "VQ Caprice",
-        "VQ Statesman"
+        "JK SL",
+        "JK SLX",
+        "JK Executive",
+        "JK SLE",
+        "JL SL",
+        "JL GS",
+        "JL SLX"
       ],
       "1992": [
-        "VQ II Caprice",
-        "VQ II Statesman"
+        "JL SL",
+        "JL SLX",
+        "JL GS",
+        "JL SLE"
       ],
       "1993": [
-        "VQ II Caprice",
-        "VQ II Statesman",
-        "VR Statesman"
+        "JM SLX",
+        "JM GS 2.2",
+        "JM GS 3.0"
       ],
       "1994": [
-        "VR Caprice",
-        "VR Statesman"
+        "JM SLX",
+        "JM GS 2.2",
+        "JM GS 3.0"
       ],
       "1995": [
-        "VR Caprice",
-        "VR Statesman",
-        "VS Statesman"
+        "JM SLX",
+        "JM GS 2.2",
+        "JM GS 3.0",
+        "JP SLX"
       ],
       "1996": [
-        "VS Caprice",
-        "VS Statesman"
+        "JP SLX",
+        "JP GS 2.2",
+        "JP GS 3.0"
       ],
       "1997": [
-        "VS Caprice",
-        "VS Statesman",
-        "WH Statesman"
+        "JP SLX",
+        "JP GS 2.2",
+        "JP GS 3.0"
+      ]
+    },
+    "Astra": {
+      "1984": [
+        "LB SL/X",
+        "LB SL/E"
+      ],
+      "1985": [
+        "LB SL/X",
+        "LB SL/E"
+      ],
+      "1986": [
+        "LC SL/X",
+        "LC SL",
+        "LC SL/E"
+      ],
+      "1987": [
+        "LC SL",
+        "LC SL/X",
+        "LC SL/E",
+        "LD SL",
+        "LD SL/X 1.6",
+        "LD SL/X 1.8",
+        "LD SL/E"
+      ],
+      "1988": [
+        "LD SL",
+        "LD SL/X 1.6",
+        "LD SL/X 1.8",
+        "LD SL/E"
+      ],
+      "1989": [
+        "LD SL",
+        "LD SL/X 1.6",
+        "LD SL/X 1.8",
+        "LD SL/E"
+      ],
+      "1996": [
+        "TR City",
+        "TR GL",
+        "TR GSi"
+      ],
+      "1997": [
+        "TR City",
+        "TR GL",
+        "TR GSi"
       ],
       "1998": [
-        "WH Caprice",
-        "WH Statesman"
+        "TR City",
+        "TR GL",
+        "TR GSi",
+        "TS CD"
       ],
       "1999": [
-        "WH Caprice",
-        "WH Statesman"
+        "TS City",
+        "TS Olympic City",
+        "TS CD",
+        "TS Olympic CD"
       ],
       "2000": [
-        "WH Caprice",
-        "WH Statesman"
+        "TS City",
+        "TS Olympic City",
+        "TS CD",
+        "TS Olympic CD"
       ],
       "2001": [
-        "WK Caprice",
-        "WK Statesman"
+        "TS City",
+        "TS Equipe City",
+        "TS CD",
+        "TS SRi",
+        "TS"
       ],
       "2002": [
-        "WK Caprice",
-        "WK Statesman"
+        "TS City",
+        "TS SXi",
+        "TS Equipe City",
+        "TS CD",
+        "TS SRi",
+        "TS CDX",
+        "TS"
       ],
       "2003": [
-        "WK Caprice",
-        "WK Statesman",
-        "WL Statesman"
+        "TS City",
+        "TS SXi",
+        "TS Equipe City",
+        "TS CD",
+        "TS SRi",
+        "TS CDX",
+        "TS SRi Turbo",
+        "TS",
+        "TS Turbo"
       ],
       "2004": [
-        "WL Caprice",
-        "WL Statesman"
+        "AH CD",
+        "AH CDX",
+        "AH CDXi",
+        "TS Classic",
+        "TS City",
+        "TS SXi",
+        "TS CD Classic",
+        "TS CD",
+        "TS SRi",
+        "TS CDX",
+        "TS SRi Turbo",
+        "TS",
+        "TS Limited Edition",
+        "TS Linea Rossa",
+        "TS Turbo"
       ],
       "2005": [
-        "WL Caprice",
-        "WL Statesman"
+        "AH CD",
+        "AH CDX",
+        "AH CDXi",
+        "TS Classic",
+        "TS Classic Equipe",
+        "TS"
       ],
       "2006": [
-        "WL Caprice",
-        "WL Statesman",
-        "WM Statesman"
+        "AH CD Equipe",
+        "AH CD",
+        "AH CDX",
+        "AH CDXi",
+        "AH CDTI",
+        "AH SRI",
+        "AH SRi Turbo",
+        "AH Twin Top",
+        "TS"
       ],
       "2007": [
-        "WM Caprice",
-        "WM Statesman"
+        "AH CD",
+        "AH CDX",
+        "AH CDTI",
+        "AH SRI",
+        "AH SRi Turbo",
+        "AH Twin Top"
       ],
       "2008": [
-        "WM Caprice",
-        "WM Statesman"
+        "AH 60th Anniversary",
+        "AH CD",
+        "AH CDX",
+        "AH SRI 1.8",
+        "AH CDTI",
+        "AH SRI 2.2",
+        "AH SRi Turbo",
+        "AH Twin Top"
       ],
       "2009": [
-        "WM Caprice",
-        "WM Statesman"
-      ],
-      "2010": [
-        "WM Caprice",
-        "WM Statesman"
-      ],
-      "2011": [
-        "WM II Caprice",
-        "WM II Caprice V"
-      ],
-      "2012": [
-        "WM II Caprice",
-        "WM II Caprice V"
-      ],
-      "2013": [
-        "WN Caprice",
-        "WN Caprice V"
+        "AH CD",
+        "AH CDX",
+        "AH SRI",
+        "AH CDTI",
+        "AH SRi Turbo",
+        "AH Twin Top"
       ],
       "2014": [
-        "WN Caprice",
-        "WN Caprice V"
+        "PJ GTC",
+        "PJ GTC Sport",
+        "PJ VXR"
       ],
       "2015": [
-        "WN Caprice",
-        "WN Caprice V"
+        "PJ GTC",
+        "PJ GTC Sport",
+        "PJ VXR"
       ],
       "2016": [
-        "WN Caprice V"
+        "BK R",
+        "BK R+",
+        "BK RS",
+        "BK RS-V",
+        "PJ GTC",
+        "PJ GTC Sport",
+        "PJ VXR"
       ],
       "2017": [
-        "WN Caprice V"
+        "BK R",
+        "BK R+",
+        "BK LS+",
+        "BK RS",
+        "BK LT",
+        "BK RS-V",
+        "BL LS",
+        "BL LS+",
+        "BL LT",
+        "BL LTZ",
+        "PJ GTC Sport",
+        "PJ VXR"
+      ],
+      "2018": [
+        "BK R",
+        "BK R+",
+        "BK LS+",
+        "BK RS",
+        "BK LT",
+        "BK RS-V",
+        "BL LS",
+        "BL LS+",
+        "BL LT",
+        "BL LTZ"
+      ],
+      "2019": [
+        "BK R",
+        "BK R+",
+        "BK RS",
+        "BK RS Black Edition",
+        "BK RS-V"
+      ],
+      "2020": [
+        "BK R",
+        "BK RS",
+        "BK RS-V"
+      ]
+    },
+    "Barina": {
+      "1985": [
+        "MB"
+      ],
+      "1986": [
+        "MB",
+        "ML"
+      ],
+      "1987": [
+        "ML"
+      ],
+      "1988": [
+        "ML"
+      ],
+      "1989": [
+        "MF",
+        "ML"
+      ],
+      "1990": [
+        "MF",
+        "MF GS"
+      ],
+      "1991": [
+        "MF",
+        "MF Sportsgirl",
+        "MF GS",
+        "MH",
+        "MH GS"
+      ],
+      "1992": [
+        "MH",
+        "MH Sportsgirl",
+        "MH GS"
+      ],
+      "1993": [
+        "MH",
+        "MH GS"
+      ],
+      "1994": [
+        "MH",
+        "MH GS",
+        "SB City",
+        "SB Swing",
+        "SB Joy",
+        "SB GSi"
+      ],
+      "1995": [
+        "SB City",
+        "SB Swing",
+        "SB Joy",
+        "SB GSi"
+      ],
+      "1996": [
+        "SB City 1.2",
+        "SB City 1.4",
+        "SB Grand Prix",
+        "SB Swing",
+        "SB GSi"
+      ],
+      "1997": [
+        "SB City 1.2",
+        "SB City 1.4",
+        "SB Lambada",
+        "SB Swing",
+        "SB Cabrio",
+        "SB GSi"
+      ],
+      "1998": [
+        "SB City",
+        "SB Swing",
+        "SB Cabrio",
+        "SB GSi"
+      ],
+      "1999": [
+        "SB City",
+        "SB Olympic City",
+        "SB Swing",
+        "SB Olympic Swing",
+        "SB Cabrio",
+        "SB GSi"
+      ],
+      "2000": [
+        "SB City",
+        "SB Olympic City",
+        "SB Swing",
+        "SB Olympic Swing",
+        "SB Cabrio"
+      ],
+      "2001": [
+        "XC",
+        "XC SRi"
+      ],
+      "2002": [
+        "XC",
+        "XC Equipe",
+        "XC SRi"
+      ],
+      "2003": [
+        "XC SXi",
+        "XC CD",
+        "XC SRi"
+      ],
+      "2004": [
+        "XC",
+        "XC SXi",
+        "XC CD",
+        "XC SRi"
+      ],
+      "2005": [
+        "TK",
+        "XC",
+        "XC SRi"
+      ],
+      "2006": [
+        "TK"
+      ],
+      "2007": [
+        "TK"
+      ],
+      "2008": [
+        "TK"
+      ],
+      "2009": [
+        "TK"
+      ],
+      "2010": [
+        "TK"
+      ],
+      "2011": [
+        "TK"
+      ],
+      "2012": [
+        "TK",
+        "TM",
+        "TM CD",
+        "TM CDX"
+      ],
+      "2013": [
+        "TM CD",
+        "TM CDX",
+        "TM RS"
+      ],
+      "2014": [
+        "TM CD",
+        "TM CD Trio",
+        "TM CDX",
+        "TM RS"
+      ],
+      "2015": [
+        "TM CD",
+        "TM X",
+        "TM CDX",
+        "TM RS"
+      ],
+      "2016": [
+        "TM LS",
+        "TM CD",
+        "TM R",
+        "TM X",
+        "TM CDX",
+        "TM LT",
+        "TM RS"
+      ],
+      "2017": [
+        "TM LS",
+        "TM LT"
+      ],
+      "2018": [
+        "TM LS",
+        "TM LT"
+      ]
+    },
+    "Barina Spark": {
+      "2010": [
+        "MJ CD",
+        "MJ CDX"
+      ],
+      "2011": [
+        "MJ CD",
+        "MJ CDX"
+      ],
+      "2012": [
+        "MJ CD",
+        "MJ CDX"
+      ],
+      "2013": [
+        "MJ CD"
+      ],
+      "2014": [
+        "MJ CD"
+      ],
+      "2015": [
+        "MJ CD"
+      ]
+    },
+    "Calibra": {
+      "1991": [
+        "YE"
+      ],
+      "1992": [
+        "YE"
+      ],
+      "1993": [
+        "YE"
+      ],
+      "1994": [
+        "YE",
+        "YE Turbo"
+      ],
+      "1995": [
+        "YE 2.0",
+        "YE 2.5",
+        "YE Turbo"
+      ],
+      "1996": [
+        "YE 2.0",
+        "YE 2.5",
+        "YE Turbo"
+      ],
+      "1997": [
+        "YE 2.0",
+        "YE 2.5",
+        "YE Turbo"
+      ]
+    },
+    "Camira": {
+      "1984": [
+        "JD SL 1.6",
+        "JD SL 1.8",
+        "JD Executive",
+        "JD SL/X",
+        "JD SL/E"
+      ],
+      "1985": [
+        "JD SL 1.6",
+        "JD SL 1.8",
+        "JD SL/X",
+        "JD Executive",
+        "JD -ULP SL",
+        "JD SL/E",
+        "JD -ULP SL/X",
+        "JD -ULP Executive",
+        "JD -ULP SL/E"
+      ],
+      "1986": [
+        "JD SL",
+        "JD SL/X",
+        "JD Executive",
+        "JD SL/E"
+      ],
+      "1987": [
+        "JD SL",
+        "JD SL/X",
+        "JD Executive",
+        "JD SL/E",
+        "JE SL",
+        "JE SLi",
+        "JE SLX",
+        "JE Executive",
+        "JE SLE"
+      ],
+      "1988": [
+        "JE SL",
+        "JE SLi",
+        "JE SLX",
+        "JE Executive",
+        "JE SLE"
+      ],
+      "1989": [
+        "JE SL",
+        "JE SLi",
+        "JE SLX",
+        "JE Executive",
+        "JE SLE"
+      ]
+    },
+    "Captiva": {
+      "2006": [
+        "CG SX",
+        "CG CX",
+        "CG LX",
+        "CG MaXX"
+      ],
+      "2007": [
+        "CG SX 2.0 TD",
+        "CG SX 3.2",
+        "CG CX 3.2",
+        "CG CX 2.0 TD",
+        "CG LX 3.2",
+        "CG LX 2.0 TD",
+        "CG MaXX"
+      ],
+      "2008": [
+        "CG SX 2.0 TD 2WD",
+        "CG SX 2.0 TD AWD",
+        "CG SX 3.2 AWD",
+        "CG CX 3.2",
+        "CG CX 2.0 TD",
+        "CG LX 3.2",
+        "CG LX 60th Anniversary 3.2",
+        "CG LX 2.0 TD",
+        "CG MaXX",
+        "CG LX 60th Anniversary 2.0 TD"
+      ],
+      "2009": [
+        "CG 5 2WD",
+        "CG 5 AWD",
+        "CG SX 2.0 TD 2WD",
+        "CG 7 SX 2.0 TD 2WD",
+        "CG SX 3.2 AWD",
+        "CG 7 SX 3.2 AWD",
+        "CG SX 2.0 TD AWD",
+        "CG 7 SX 2.0 TD AWD",
+        "CG 7 CX 3.2",
+        "CG CX 3.2",
+        "CG 7 CX 2.0 TD",
+        "CG CX 2.0 TD",
+        "CG LX 3.2",
+        "CG 7 LX 3.2",
+        "CG LX 2.0 TD",
+        "CG 7 LX 2.0 TD"
+      ],
+      "2010": [
+        "CG 5 2WD",
+        "CG 5 AWD",
+        "CG 7 SX 2.0 TD 2WD",
+        "CG 7 SX 3.2 AWD",
+        "CG 7 SX 2.0 TD AWD",
+        "CG 7 CX 3.2",
+        "CG 7 CX 2.0 TD",
+        "CG 7 LX 3.2",
+        "CG 7 LX 2.0 TD"
+      ],
+      "2011": [
+        "CG 5 2WD",
+        "CG Series II 5 2.4 2WD",
+        "CG 5 AWD",
+        "CG Series II 7 SX 2.4",
+        "CG Series II 5 2.2 TD AWD",
+        "CG 7 SX 2.0 TD 2WD",
+        "CG Series II 7 SX 2.2 TD",
+        "CG 7 SX 3.2 AWD",
+        "CG Series II 7 CX 3.0",
+        "CG 7 SX 2.0 TD AWD",
+        "CG Series II 7 CX 2.2 TD",
+        "CG 7 CX 3.2",
+        "CG 7 CX 2.0 TD",
+        "CG Series II 7 LX 3.0",
+        "CG Series II 7 LX 2.2 TD",
+        "CG 7 LX 3.2",
+        "CG 7 LX 2.0 TD"
+      ],
+      "2012": [
+        "CG Series II 5 2.4 2WD",
+        "CG Series II 7 SX 2.4",
+        "CG Series II 5 2.2 TD AWD",
+        "CG Series II 7 SX 2.2 TD",
+        "CG Series II 7 CX 3.0",
+        "CG Series II 7 CX 2.2 TD",
+        "CG Series II 7 LX 3.0",
+        "CG Series II 7 LX 2.2 TD"
+      ],
+      "2013": [
+        "CG 5 LT 2.4 2WD",
+        "CG Series II 5 2.4 2WD",
+        "CG 7 LS 2.4",
+        "CG 5 LTZ 2.4 2WD",
+        "CG 5 LT 2.2 TD AWD",
+        "CG 7 SX 2.4",
+        "CG Series II 7 SX 2.4",
+        "CG 7 LS 2.2 TD",
+        "CG Series II 5 2.2 TD AWD",
+        "CG 5 LTZ 2.2 TD AWD",
+        "CG 7 SX 2.2 TD",
+        "CG Series II 7 SX 2.2 TD",
+        "CG 7 LT 3.0",
+        "CG 7 LT 2.2 TD",
+        "CG 7 CX 3.0",
+        "CG Series II 7 CX 3.0",
+        "CG 7 CX 2.2 TD",
+        "CG Series II 7 CX 2.2 TD",
+        "CG 7 LTZ 3.0",
+        "CG 7 LTZ 2.2 TD",
+        "CG 7 LX 3.0",
+        "CG Series II 7 LX 3.0",
+        "CG 7 LX 2.2 TD",
+        "CG Series II 7 LX 2.2 TD"
+      ],
+      "2014": [
+        "CG 5 LT 2.4 2WD",
+        "CG 7 LS 2.4",
+        "CG 5 LTZ 2.4 2WD",
+        "CG 5 LT 2.2 TD AWD",
+        "CG 7 Active",
+        "CG 7 LS 2.2 TD",
+        "CG 5 LTZ 2.2 TD AWD",
+        "CG 7 LT 3.0",
+        "CG 7 LT 2.2 TD",
+        "CG 7 LTZ 3.0",
+        "CG 7 LTZ 2.2 TD"
+      ],
+      "2015": [
+        "CG 5 LT 2.4 2WD",
+        "CG LS 2.4",
+        "CG 7 LS 2.4",
+        "CG 5 LTZ 2.4 2WD",
+        "CG 5 LT 2.2 TD AWD",
+        "CG 7 Active",
+        "CG 7 LS 2.2 TD",
+        "CG LS 2.2 TD",
+        "CG 5 LTZ 2.2 TD AWD",
+        "CG 7 LT 3.0",
+        "CG LT 3.0",
+        "CG 7 LT 2.2 TD",
+        "CG LT 2.2 TD",
+        "CG 7 LTZ 3.0",
+        "CG LTZ 3.0",
+        "CG 7 LTZ 2.2 TD",
+        "CG LTZ 2.2 TD"
+      ],
+      "2016": [
+        "CG LS 2.4",
+        "CG Active",
+        "CG LS 2.2 TD",
+        "CG LT 3.0",
+        "CG LT 2.2 TD",
+        "CG LTZ 3.0",
+        "CG LTZ 2.2 TD"
+      ],
+      "2017": [
+        "CG LS 2.4",
+        "CG Active",
+        "CG LS 2.2 TD",
+        "CG LT 3.0",
+        "CG LT 2.2 TD",
+        "CG LTZ 3.0",
+        "CG LTZ 2.2 TD"
+      ],
+      "2018": [
+        "CG LS 2.4",
+        "CG Active",
+        "CG LS 2.2 TD",
+        "CG LT 3.0",
+        "CG LT 2.2 TD",
+        "CG LTZ 3.0",
+        "CG LTZ 2.2 TD"
+      ]
+    },
+    "Cascada": {
+      "2014": [
+        "CJ",
+        "CJ Launch Edition"
+      ],
+      "2015": [
+        "CJ"
+      ],
+      "2016": [
+        "CJ"
+      ],
+      "2017": [
+        "CJ"
+      ]
+    },
+    "Colorado": {
+      "2008": [
+        "RC DX 2.4 4x2",
+        "RC LX 3.6 4x2",
+        "RC DX 3.0 TD 4x4",
+        "RC LX 3.0 TD 4x2",
+        "RC LT-R 3.6 4x2",
+        "RC LX 3.6 4x4",
+        "RC LX 3.0 TD 4x4",
+        "RC LT-R 3.6 4x4",
+        "RC LT-R 3.0 TD 4x4"
+      ],
+      "2009": [
+        "RC DX 2.4 4x2",
+        "RC LX 3.6 4x2",
+        "RC DX 3.0 TD 4x4",
+        "RC LX 3.0 TD 4x2",
+        "RC LT-R 3.6 4x2",
+        "RC LX 3.0 TD 4x4",
+        "RC LX 3.6 4x4",
+        "RC LT-R 3.6 4x4",
+        "RC LT-R 3.0 TD 4x4"
+      ],
+      "2010": [
+        "RC DX 2.4 4x2",
+        "RC LX 3.6 4x2",
+        "RC DX 3.0 TD 4x4",
+        "RC LX-R",
+        "RC LT-R 3.6 4x2",
+        "RC LX 3.0 TD 4x2",
+        "RC LX 3.6 4x4",
+        "RC LX 3.0 TD 4x4",
+        "RC LT-R 3.6 4x4",
+        "RC LT-R 3.0 TD 4x4"
+      ],
+      "2011": [
+        "RC LX 3.6 4x2",
+        "RC DX",
+        "RC LX-R",
+        "RC LT-R 3.6 4x2",
+        "RC LX 3.0 TD 4x2",
+        "RC LX 3.0 TD 4x4",
+        "RC LT-R 3.0 TD 4x4"
+      ],
+      "2012": [
+        "RG DX 2.4 TD 4x2",
+        "RG LX 4x2",
+        "RG DX 2.8 TD 4x4",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LX 4x4",
+        "RG LT 4x4",
+        "RG LTZ 4x4"
+      ],
+      "2013": [
+        "RG DX 2.4 TD 4x2",
+        "RG LX 4x2",
+        "RG DX 2.8 TD 4x4",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LX 4x4",
+        "RG LT 4x4",
+        "RG LTZ 4x4"
+      ],
+      "2014": [
+        "RG LS 4x2",
+        "RG LX 4x2",
+        "RG DX",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LS 4x4",
+        "RG LX 4x4",
+        "RG LT 4x4",
+        "RG LTZ 4x4",
+        "RG Storm"
+      ],
+      "2015": [
+        "RG LS 4x2",
+        "RG DX",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LS 4x4",
+        "RG LT 4x4",
+        "RG LS-X",
+        "RG LTZ 4x4",
+        "RG Storm",
+        "RG Z71"
+      ],
+      "2016": [
+        "RG LS 4x2",
+        "RG DX",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LS 4x4",
+        "RG LS-X",
+        "RG LT 4x4",
+        "RG LTZ 4x4",
+        "RG Storm",
+        "RG Z71"
+      ],
+      "2017": [
+        "RG LS 4x2",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LS 4x4",
+        "RG LT 4x4",
+        "RG LTZ 4x4",
+        "RG Storm",
+        "RG Z71"
+      ],
+      "2018": [
+        "RG LS 4x2",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LS 4x4",
+        "RG LT 4x4",
+        "RG LTZ 4x4",
+        "RG Storm",
+        "RG Z71",
+        "RG Z71 Xtreme"
+      ],
+      "2019": [
+        "RG LS 4x2",
+        "RG LT 4x2",
+        "RG LTZ 4x2",
+        "RG LS 4x4",
+        "RG LS-X",
+        "RG LT 4x4",
+        "RG LTZ 4x4",
+        "RG LTZ+",
+        "RG Storm",
+        "RG Z71",
+        "RG Z71 Xtreme"
+      ],
+      "2020": [
+        "RG LS 4x2",
+        "RG LT 4x2",
+        "RG LS 4x4",
+        "RG LTZ 4x2",
+        "RG LS-X",
+        "RG LT 4x4",
+        "RG LTZ 4x4",
+        "RG LTZ+",
+        "RG Storm",
+        "RG Z71"
+      ]
+    },
+    "Colorado 7": {
+      "2012": [
+        "RG LT",
+        "RG LTZ"
+      ],
+      "2013": [
+        "RG LT",
+        "RG LTZ"
+      ],
+      "2014": [
+        "RG LT",
+        "RG LTZ"
+      ],
+      "2015": [
+        "RG LT",
+        "RG LTZ"
+      ],
+      "2016": [
+        "RG LT",
+        "RG LTZ",
+        "RG Trailblazer"
+      ]
+    },
+    "Combo": {
+      "1996": [
+        "SB"
+      ],
+      "1997": [
+        "SB"
+      ],
+      "1998": [
+        "SB"
+      ],
+      "1999": [
+        "SB"
+      ],
+      "2000": [
+        "SB"
+      ],
+      "2001": [
+        "SB"
+      ],
+      "2002": [
+        "SB",
+        "XC"
+      ],
+      "2003": [
+        "XC"
+      ],
+      "2004": [
+        "XC 1.4",
+        "XC 1.6"
+      ],
+      "2005": [
+        "XC"
+      ],
+      "2006": [
+        "XC"
+      ],
+      "2007": [
+        "XC"
+      ],
+      "2008": [
+        "XC"
+      ],
+      "2009": [
+        "XC"
+      ],
+      "2010": [
+        "XC"
+      ],
+      "2011": [
+        "XC"
+      ],
+      "2012": [
+        "XC"
       ]
     },
     "Commodore": {
@@ -30168,6 +32928,1715 @@
         "ZB RS Sportwagon",
         "ZB RS-V",
         "ZB VXR"
+      ]
+    },
+    "Crewman": {
+      "2003": [
+        "VY II",
+        "VY II S",
+        "VY II SS",
+        "VY II Cross 8"
+      ],
+      "2004": [
+        "VY II",
+        "VY II S",
+        "VY II SS",
+        "VY II Cross 8",
+        "VZ",
+        "VZ S",
+        "VZ SS",
+        "VZ (VY II) Cross 8"
+      ],
+      "2005": [
+        "VZ",
+        "VZ S",
+        "VZ Storm S",
+        "VZ Cross 6",
+        "VZ SS",
+        "VZ SS Z",
+        "VZ (VY II) Cross 8",
+        "VZ Cross 8"
+      ],
+      "2006": [
+        "VZ",
+        "VZ S",
+        "VZ Cross 6",
+        "VZ SS",
+        "VZ Thunder SS",
+        "VZ Cross 8"
+      ],
+      "2007": [
+        "VZ",
+        "VZ S",
+        "VZ SS"
+      ]
+    },
+    "Cruze": {
+      "2002": [
+        "YG"
+      ],
+      "2003": [
+        "YG"
+      ],
+      "2004": [
+        "YG 2"
+      ],
+      "2005": [
+        "YG 2"
+      ],
+      "2006": [
+        "YG 2"
+      ],
+      "2009": [
+        "JG CD 1.8",
+        "JG CD 2.0 TD",
+        "JG CDX 1.8",
+        "JG CDX 2.0 TD"
+      ],
+      "2010": [
+        "JG CD 1.8",
+        "JG CD 2.0 TD",
+        "JG CDX 1.8",
+        "JG CDX 2.0 TD",
+        "JH Series II SRi"
+      ],
+      "2011": [
+        "JG CD 1.8",
+        "JG CD 2.0 TD",
+        "JG CDX 1.8",
+        "JG CDX 2.0 TD",
+        "JH Series II CD 1.8",
+        "JH Series II CD 1.4T",
+        "JH Series II CDX 1.8",
+        "JH Series II SRi",
+        "JH Series II CD 2.0 TD",
+        "JH Series II SRi-V",
+        "JH Series II CDX 2.0 TD"
+      ],
+      "2012": [
+        "JH Series II CD 1.8",
+        "JH Series II Equipe 1.8",
+        "JH Series II CDX",
+        "JH Series II Equipe 1.4T",
+        "JH Series II SRi",
+        "JH Series II Equipe 2.0 TD",
+        "JH Series II SRi-V",
+        "JH Series II CD 2.0 TD"
+      ],
+      "2013": [
+        "JH Series II Equipe 1.8",
+        "JH Series II CD 1.8",
+        "JH Series II SRi 1.6T",
+        "JH Series II Equipe 1.4T",
+        "JH Series II Equipe 2.0 TD",
+        "JH Series II SRi 1.4T",
+        "JH Series II CDX 1.8",
+        "JH Series II SRi-V 1.6T",
+        "JH Series II CD 2.0 TD",
+        "JH Series II SRi-V 1.4T",
+        "JH Series II CDX 2.0 TD"
+      ],
+      "2014": [
+        "JH Series II Equipe 1.8",
+        "JH Series II Z-Series 1.8",
+        "JH Series II SRi",
+        "JH Series II Equipe 1.4T",
+        "JH Series II CD 1.8",
+        "JH Series II CDX 1.8",
+        "JH Series II Equipe 2.0 TD",
+        "JH Series II SRi Z-Series",
+        "JH Series II SRi-V",
+        "JH Series II CD 2.0 TD",
+        "JH Series II Z-Series 2.0 TD",
+        "JH Series II CDX 2.0 TD"
+      ],
+      "2015": [
+        "JH Series II Equipe",
+        "JH Series II Z-Series",
+        "JH Series II SRi",
+        "JH Series II CD",
+        "JH Series II CDX",
+        "JH Series II SRi Z-Series",
+        "JH Series II SRi-V"
+      ],
+      "2016": [
+        "JH Series II Equipe",
+        "JH Series II Z-Series",
+        "JH Series II CD",
+        "JH Series II CDX",
+        "JH Series II SRi Z-Series"
+      ]
+    },
+    "Drover": {
+      "1985": [
+        "DL",
+        "Standard"
+      ],
+      "1986": [
+        "Deluxe",
+        "Standard"
+      ],
+      "1987": [
+        "Deluxe",
+        "Standard"
+      ]
+    },
+    "EH": {
+      "1963": [
+        "Premier",
+        "Special 2.4",
+        "Special 4",
+        "Special 2.9",
+        "Standard 2.9",
+        "Standard 2.4"
+      ],
+      "1964": [
+        "Premier",
+        "Special 2.4",
+        "Special 2.9",
+        "Standard 2.9",
+        "Standard 2.4"
+      ],
+      "1965": [
+        "Special"
+      ]
+    },
+    "EJ": {
+      "1962": [
+        "Premier",
+        "Special",
+        "Standard"
+      ],
+      "1963": [
+        "Premier",
+        "Special",
+        "Standard"
+      ]
+    },
+    "EK": {
+      "1961": [
+        "Special",
+        "Standard"
+      ],
+      "1962": [
+        "Special",
+        "Standard"
+      ]
+    },
+    "Epica": {
+      "2007": [
+        "EP CDX 2.0",
+        "EP CDX 2.5",
+        "EP CDXi"
+      ],
+      "2008": [
+        "EP CDX 2.0",
+        "EP CDX 2.5",
+        "EP CDX 2.0 TD",
+        "EP CDXi 2.5",
+        "EP CDXi 2.0 TD"
+      ],
+      "2009": [
+        "EP CDX 2.5",
+        "EP CDX 2.0 TD",
+        "EP CDXi 2.5",
+        "EP CDXi 2.0 TD"
+      ],
+      "2010": [
+        "EP CDX 2.5",
+        "EP CDX 2.0 TD",
+        "EP CDXi 2.5",
+        "EP CDXi 2.0 TD"
+      ],
+      "2011": [
+        "EP CDX 2.5",
+        "EP CDX 2.0 TD",
+        "EP CDXi 2.5",
+        "EP CDXi 2.0 TD"
+      ]
+    },
+    "Equinox": {
+      "2017": [
+        "EQ LS",
+        "EQ LS+",
+        "EQ LT",
+        "EQ LTZ 2WD",
+        "EQ LTZ AWD",
+        "EQ LTZ-V"
+      ],
+      "2018": [
+        "EQ LS",
+        "EQ LS+ 1.5T",
+        "EQ LS+ 1.6 TD",
+        "EQ LT 2.0T",
+        "EQ LT 1.6 TD",
+        "EQ LTZ 2.0T 2WD",
+        "EQ LTZ 2.0T AWD",
+        "EQ LTZ-V 2.0T",
+        "EQ LTZ 1.6 TD AWD",
+        "EQ LTZ-V 1.6 TD"
+      ],
+      "2019": [
+        "EQ LS",
+        "EQ LT 1.5T",
+        "EQ LS+ 1.5T",
+        "EQ Black Edition",
+        "EQ LS+ 1.6 TD",
+        "EQ LT 2.0T",
+        "EQ LT 1.6 TD",
+        "EQ LTZ 2.0T 2WD",
+        "EQ LTZ 2.0T AWD",
+        "EQ LTZ-V 2.0T",
+        "EQ LTZ 1.6 TD AWD",
+        "EQ LTZ-V 1.6 TD"
+      ],
+      "2020": [
+        "EQ LT",
+        "EQ Black Edition",
+        "EQ LTZ",
+        "EQ LTZ-V"
+      ]
+    },
+    "FB": {
+      "1960": [
+        "Special",
+        "Standard"
+      ],
+      "1961": [
+        "Special",
+        "Standard"
+      ]
+    },
+    "FC": {
+      "1958": [
+        "Special",
+        "Special Station Sedan",
+        "Standard"
+      ],
+      "1959": [
+        "Special",
+        "Standard"
+      ]
+    },
+    "FE": {
+      "1956": [
+        "Special"
+      ],
+      "1957": [
+        "Special",
+        "Standard"
+      ],
+      "1958": [
+        "Special",
+        "Standard"
+      ]
+    },
+    "FJ": {
+      "1953": [
+        "Standard"
+      ],
+      "1954": [
+        "Standard"
+      ],
+      "1955": [
+        "Special",
+        "Standard"
+      ],
+      "1956": [
+        "Standard"
+      ]
+    },
+    "Frontera": {
+      "1995": [
+        "M7"
+      ],
+      "1996": [
+        "M7"
+      ],
+      "1997": [
+        "M7"
+      ],
+      "1998": [
+        "M7"
+      ],
+      "1999": [
+        "MX 2.2",
+        "MX 3.2",
+        "MX S",
+        "MX SE"
+      ],
+      "2000": [
+        "MX 2.2",
+        "MX Sport",
+        "MX 3.2",
+        "MX S",
+        "MX SE"
+      ],
+      "2001": [
+        "MX",
+        "MX S",
+        "MX SE"
+      ],
+      "2002": [
+        "MX",
+        "MX S",
+        "MX SE"
+      ],
+      "2003": [
+        "MX",
+        "MX S",
+        "MX SE"
+      ]
+    },
+    "FX": {
+      "1948": [
+        "Standard"
+      ],
+      "1949": [
+        "Standard"
+      ],
+      "1950": [
+        "Standard"
+      ],
+      "1951": [
+        "Standard"
+      ],
+      "1952": [
+        "Standard"
+      ],
+      "1953": [
+        "Standard"
+      ]
+    },
+    "Gemini": {
+      "1982": [
+        "TF"
+      ],
+      "1983": [
+        "TG SL",
+        "TG SL/X 1.6",
+        "TG ZZ/Z",
+        "TG SL/X 1.8D"
+      ],
+      "1984": [
+        "TG SL",
+        "TG",
+        "TG SL/X 1.6",
+        "TG ZZ/Z",
+        "TG SL/X 1.8D"
+      ],
+      "1985": [
+        "RB SL/X",
+        "RB SL/E",
+        "TG",
+        "TG SL",
+        "TG SL/X"
+      ],
+      "1986": [
+        "RB SL/X",
+        "RB SL/E"
+      ],
+      "1987": [
+        "RB SL/X",
+        "RB SL/E"
+      ],
+      "1988": [
+        "RB SL/X",
+        "RB SL/E"
+      ]
+    },
+    "HD": {
+      "1965": [
+        "Premier",
+        "Special 2.4",
+        "Special 2.9",
+        "Standard 2.4",
+        "Standard 2.9"
+      ],
+      "1966": [
+        "Premier",
+        "Special 2.4",
+        "Special 2.9",
+        "Standard 2.4",
+        "Standard 2.9"
+      ]
+    },
+    "HG": {
+      "1970": [
+        "Belmont",
+        "Brougham",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 350",
+        "Premier",
+        "Utility"
+      ],
+      "1971": [
+        "Belmont",
+        "Brougham",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 350",
+        "Premier",
+        "Utility"
+      ]
+    },
+    "HJ": {
+      "1974": [
+        "Belmont",
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ],
+      "1975": [
+        "Belmont",
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ],
+      "1976": [
+        "Belmont",
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ]
+    },
+    "HK": {
+      "1968": [
+        "Belmont",
+        "Brougham",
+        "GTS 186",
+        "GTS 307",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 327",
+        "Premier",
+        "Utility"
+      ],
+      "1969": [
+        "Belmont",
+        "Brougham",
+        "GTS 186",
+        "GTS 307",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 327",
+        "Premier",
+        "Utility"
+      ]
+    },
+    "HQ": {
+      "1971": [
+        "Belmont",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 308",
+        "Monaro GTS 350",
+        "One Tonner",
+        "Premier",
+        "Utility"
+      ],
+      "1972": [
+        "Belmont",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 308",
+        "Monaro GTS 350",
+        "One Tonner",
+        "Premier",
+        "SS",
+        "Utility"
+      ],
+      "1973": [
+        "Belmont",
+        "Kingswood",
+        "Monaro GTS",
+        "One Tonner",
+        "Premier",
+        "SS",
+        "Utility"
+      ],
+      "1974": [
+        "Belmont",
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ]
+    },
+    "HR": {
+      "1966": [
+        "Premier",
+        "Special 2.6",
+        "Special 3.0",
+        "Special 2.9",
+        "Standard 2.6",
+        "Standard 3.0"
+      ],
+      "1967": [
+        "Premier",
+        "Premier S",
+        "Special 2.6",
+        "Special 3.0",
+        "Special S",
+        "Standard 2.6",
+        "Standard S",
+        "Standard 3.0"
+      ]
+    },
+    "HT": {
+      "1969": [
+        "Belmont",
+        "Brougham",
+        "GTS 186",
+        "GTS 308",
+        "GTS 350",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 350",
+        "Premier",
+        "Utility"
+      ],
+      "1970": [
+        "Belmont",
+        "Brougham",
+        "GTS 186",
+        "GTS 308",
+        "GTS 350",
+        "Kingswood",
+        "Monaro GTS",
+        "Monaro GTS 350",
+        "Premier",
+        "Utility"
+      ]
+    },
+    "HX": {
+      "1976": [
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ],
+      "1977": [
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ]
+    },
+    "HZ": {
+      "1977": [
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ],
+      "1978": [
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Sandman",
+        "Utility"
+      ],
+      "1979": [
+        "Kingswood",
+        "One Tonner",
+        "Premier",
+        "Utility"
+      ],
+      "1980": [
+        "Kingswood Ute",
+        "One Tonner"
+      ]
+    },
+    "Insignia": {
+      "2015": [
+        "GA VXR"
+      ],
+      "2016": [
+        "GA VXR"
+      ]
+    },
+    "Jackaroo": {
+      "1990": [
+        "Deluxe 2.6",
+        "Deluxe 2.8 TD",
+        "LS 2.6",
+        "LS 2.8 TD",
+        "Standard"
+      ],
+      "1991": [
+        "UBS",
+        "UBS Deluxe 2.6",
+        "UBS Deluxe 2.8 TD",
+        "UBS LS 2.6",
+        "UBS LS 2.8 TD"
+      ],
+      "1992": [
+        "UBS",
+        "UBS Deluxe 2.6",
+        "UBS Deluxe 2.8 TD",
+        "UBS S 3.2",
+        "UBS LS 2.6",
+        "UBS LS 2.8 TD",
+        "UBS XS 3.2",
+        "UBS S 3.1 TD",
+        "UBS LS 3.2",
+        "UBS XS 3.1 TD",
+        "UBS LS 3.1 TD"
+      ],
+      "1993": [
+        "UBS S 3.2",
+        "UBS XS 3.2",
+        "UBS S 3.1 TD",
+        "UBS LS 3.2",
+        "UBS XS 3.1 TD",
+        "UBS LS 3.1 TD"
+      ],
+      "1994": [
+        "UBS S 3.2",
+        "UBS XS",
+        "UBS S 3.1 TD",
+        "UBS SE",
+        "UBS Monterey"
+      ],
+      "1995": [
+        "UBS S 3.2",
+        "UBS II 3.2",
+        "UBS XS",
+        "UBS II SR",
+        "UBS S 3.1 TD",
+        "UBS II 3.1 TD",
+        "UBS II SE",
+        "UBS SE",
+        "UBS Monterey",
+        "UBS II Monterey"
+      ],
+      "1996": [
+        "UBS II 3.2",
+        "UBS II SR",
+        "UBS II 3.1 TD",
+        "UBS II SE",
+        "UBS II Monterey"
+      ],
+      "1997": [
+        "L8 3.5",
+        "L8 3.1 TD",
+        "L8 SE 3.5",
+        "L8 SE 3.1 TD",
+        "L8 Monterey",
+        "UBS II 3.2",
+        "UBS II SR",
+        "UBS II 3.1 TD",
+        "UBS II SE",
+        "UBS II Monterey"
+      ],
+      "1998": [
+        "L8 3.5",
+        "L8 50th Anniversary",
+        "L8 3.1 TD",
+        "L8 SE 3.5",
+        "L8 SE 3.1 TD",
+        "L8 Monterey"
+      ],
+      "1999": [
+        "L8 3.5",
+        "L8 Olympic 3.5",
+        "L8 3.1 TD",
+        "L8 SE 3.5",
+        "L8 Olympic 3.1 TD",
+        "L8 SE 3.1 TD",
+        "L8 Monterey",
+        "U8 3.5",
+        "U8 3.1 TD",
+        "U8 SE 3.5",
+        "U8 SE 3.1 TD",
+        "U8 Monterey"
+      ],
+      "2000": [
+        "U8 3.5",
+        "U8 3.1 TD",
+        "U8 SE 3.5",
+        "U8 SE 3.1 TD",
+        "U8 Monterey"
+      ],
+      "2001": [
+        "U8 3.5",
+        "U8 3.0 TD",
+        "U8 3.1 TD",
+        "U8 SE 3.5",
+        "U8 SE 3.0 TD",
+        "U8 SE 3.1 TD"
+      ],
+      "2002": [
+        "U8 3.5",
+        "U8 3.0 TD",
+        "U8 Equipe SE 3.5",
+        "U8 Nullabor 3.5",
+        "U8 SE 3.5",
+        "U8 Equipe SE 3.0 TD",
+        "U8 Nullabor 3.0 TD",
+        "U8 SE 3.0 TD"
+      ],
+      "2003": [
+        "U8 3.5",
+        "U8 3.0 TD",
+        "U8 Nullabor 3.5",
+        "U8 SE 3.5",
+        "U8 Nullabor 3.0 TD",
+        "U8 SE 3.0 TD"
+      ]
+    },
+    "Malibu": {
+      "2013": [
+        "EM CD 2.4",
+        "EM CDX 2.4",
+        "EM CD 2.0 TD",
+        "EM CDX 2.0 TD"
+      ],
+      "2014": [
+        "EM CD 2.4",
+        "EM CDX 2.4",
+        "EM CD 2.0 TD",
+        "EM CDX 2.0 TD"
+      ],
+      "2015": [
+        "EM CD 2.4",
+        "EM CDX 2.4",
+        "EM CD 2.0 TD",
+        "EM CDX 2.0 TD"
+      ],
+      "2016": [
+        "EM CD 2.4",
+        "EM CDX 2.4",
+        "EM CD 2.0 TD",
+        "EM CDX 2.0 TD"
+      ]
+    },
+    "Monaro": {
+      "1968": [
+        "HK GTS 186",
+        "HK GTS 307",
+        "HK GTS 327"
+      ],
+      "1969": [
+        "HK GTS 186",
+        "HK GTS 307",
+        "HK GTS 327",
+        "HT GTS 186",
+        "HT GTS 308",
+        "HT GTS 350"
+      ],
+      "1970": [
+        "HG GTS 186",
+        "HG GTS 308",
+        "HG GTS 350",
+        "HT GTS 186",
+        "HT GTS 308",
+        "HT GTS 350"
+      ],
+      "1971": [
+        "HG GTS 350",
+        "HQ GTS 253",
+        "HQ GTS 308",
+        "HQ GTS 350"
+      ],
+      "1972": [
+        "HQ GTS 253",
+        "HQ GTS 308",
+        "HQ GTS 350"
+      ],
+      "1973": [
+        "HQ GTS 253",
+        "HQ GTS 308"
+      ],
+      "1974": [
+        "HJ GTS"
+      ],
+      "1975": [
+        "HJ GTS"
+      ],
+      "1976": [
+        "HX GTS"
+      ],
+      "1977": [
+        "HX GTS",
+        "HZ GTS"
+      ],
+      "2001": [
+        "V2 CV8 Coupe"
+      ],
+      "2002": [
+        "V2 CV8 Coupe"
+      ],
+      "2003": [
+        "V2 CV8 Coupe",
+        "V2 CV8-R Coupe"
+      ],
+      "2004": [
+        "VZ CV8 Coupe",
+        "VZ CV8-Z Coupe"
+      ],
+      "2005": [
+        "VZ CV8 Coupe",
+        "VZ CV8-Z Coupe"
+      ]
+    },
+    "Monterey": {
+      "2001": [
+        "U8 3.5",
+        "U8 3.1 TD"
+      ],
+      "2002": [
+        "U8 3.5",
+        "U8 3.1 TD"
+      ],
+      "2003": [
+        "U8 3.5",
+        "U8 3.1 TD"
+      ]
+    },
+    "Nova": {
+      "1989": [
+        "LE SL 1.4",
+        "LE SL 1.6",
+        "LE SLX",
+        "LE SLE"
+      ],
+      "1990": [
+        "LE SL 1.4",
+        "LE SL 1.6",
+        "LE SLX",
+        "LE SLE"
+      ],
+      "1991": [
+        "LE SL 1.4",
+        "LE SL 1.6",
+        "LE SLX",
+        "LE SLE",
+        "LF SL 1.4",
+        "LF SL 1.6",
+        "LF SLX",
+        "LF GS",
+        "LF SLE"
+      ],
+      "1992": [
+        "LF SL 1.4",
+        "LF SL 1.6",
+        "LF SLX",
+        "LF GS 1.6",
+        "LF GS 1.8",
+        "LF SLE"
+      ],
+      "1993": [
+        "LF SL",
+        "LF SLX",
+        "LF SLX Limited",
+        "LF GS"
+      ],
+      "1994": [
+        "LF SL",
+        "LF SLX Limited",
+        "LF GS",
+        "LG SLX",
+        "LG GS"
+      ],
+      "1995": [
+        "LG SLX",
+        "LG GS"
+      ],
+      "1996": [
+        "LG SLX",
+        "LG GS"
+      ]
+    },
+    "Piazza": {
+      "1986": [
+        "2+2"
+      ],
+      "1987": [
+        "2+2"
+      ],
+      "1988": [
+        "2+2"
+      ]
+    },
+    "Rodeo": {
+      "1985": [
+        "KB28",
+        "KB48"
+      ],
+      "1988": [
+        "Standard"
+      ],
+      "1990": [
+        "Deluxe 2.6 4x2",
+        "Deluxe 2.6 4x4",
+        "Deluxe 2.5D 4x4",
+        "Deluxe 2.8 TD 4x4",
+        "LS 4x2",
+        "LS 4x4",
+        "LT"
+      ],
+      "1991": [
+        "TF DLX 2.3 4x2",
+        "TF DLX 2.6 4x2",
+        "TF LS 4x2",
+        "TF DLX 2.5D 4x2",
+        "TF LT",
+        "TF DLX 2.8 TD 4x4",
+        "TF LS 4x4",
+        "TF DLX 2.6 4x4"
+      ],
+      "1992": [
+        "TF DLX 2.3 4x2",
+        "TF DLX 2.6 4x2",
+        "TF LS 4x2",
+        "TF DLX 2.5D 4x2",
+        "TF LT",
+        "TF DLX 2.6 4x4",
+        "TF DLX 2.8 TD 4x4",
+        "TF LS 4x4"
+      ],
+      "1993": [
+        "TF Standard",
+        "TF DLX 2.6 4x2",
+        "TF LS 4x2",
+        "TF DLX 2.8 TD 4x2",
+        "TF LT",
+        "TF DLX 2.8 TD 4x4",
+        "TF LS 4x4",
+        "TF DLX 2.6 4x4"
+      ],
+      "1994": [
+        "TF Standard",
+        "TF DLX 2.6 4x2",
+        "TF LS 4x2",
+        "TF LT",
+        "TF LS 4x4",
+        "TF DLX 2.6 4x4",
+        "TF DLX 2.8 TD 4x4"
+      ],
+      "1995": [
+        "TF G6 DX",
+        "TF Standard",
+        "TF DLX 2.6 4x2",
+        "TF G6 LX 2.6 4x2",
+        "TF LS 4x2",
+        "TF G6 LT",
+        "TF LT",
+        "TF G6 LS",
+        "TF LS 4x4",
+        "TF DLX 2.6 4x4",
+        "TF G6 LX 2.6 4x4",
+        "TF DLX 2.8 TD 4x4",
+        "TF G6 LX 2.8 TD 4x4"
+      ],
+      "1996": [
+        "TF G6 DX",
+        "TF G6 LX 2.6 4x2",
+        "TF G6 LT",
+        "TF G6 LX 2.6 4x4",
+        "TF G6 LS",
+        "TF G6 LX 2.8 TD 4x4"
+      ],
+      "1997": [
+        "R7 DX 2.6 4x2",
+        "R7 LX 2.6 4x2",
+        "R7 DX 2.6 4x4",
+        "R7 LT",
+        "R7 DX 2.8 TD 4x4",
+        "R7 LX 2.6 4x4",
+        "R7 LS",
+        "R7 LX 2.8 TD 4x4"
+      ],
+      "1998": [
+        "TF R7 DX",
+        "TF R9 DX",
+        "TF R9 50th Anniversary LX",
+        "TF R7 LX 2.6 4x2",
+        "TF R7 LX 3.2 4x2",
+        "TF R9 LX 3.2 4x2",
+        "TF R9 LX 50th Anniversary",
+        "TF R7 LT",
+        "TF R9 LT 4x2",
+        "TF R7 LX 3.2 4x4",
+        "TF R9 LX 3.2 4x4",
+        "TF R7 LS",
+        "TF R9 LS",
+        "TF R9 LT 4x4",
+        "TF R9 LX 2.8 TD 4x4",
+        "TF R7 LX 2.8 TD 4x4"
+      ],
+      "1999": [
+        "TF R9 DX",
+        "TF R9 LX 3.2 4x2",
+        "TF R9 LT 4x2",
+        "TF R9 LX 3.2 4x4",
+        "TF R9 LX 2.8 TD 4x4",
+        "TF R9 LS",
+        "TF R9 LT 4x4",
+        "TF R9 LT Sports 3.2",
+        "TF R9 LT Sports 2.8 TD"
+      ],
+      "2000": [
+        "TF R9 DX",
+        "TF R9 LX 3.2 4x2",
+        "TF R9 LX 2.8 TD 4x2",
+        "TF R9 LT 4x2",
+        "TF R9 LX 3.2 4x4",
+        "TF R9 LX 2.8 TD 4x4",
+        "TF R9 LS",
+        "TF R9 LT 4x4",
+        "TF R9 LT Sports 3.2",
+        "TF R9 LT Sports 2.8 TD"
+      ],
+      "2001": [
+        "TF DX",
+        "TF R9 DX",
+        "TF LX 3.2 4x2",
+        "TF R9 LX 3.2 4x2",
+        "TF LX 2.8 TD 4x2",
+        "TF R9 LX 2.8 TD 4x2",
+        "TF LT 4x2",
+        "TF R9 LT 4x2",
+        "TF R9 LX 3.2 4x4",
+        "TF LX 3.0 TD 4x2",
+        "TF R9 LX 2.8 TD 4x4",
+        "TF LX 3.2 4x4",
+        "TF LX 2.8 TD 4x4",
+        "TF R9 LS",
+        "TF LT 4x4",
+        "TF R9 LT 4x4",
+        "TF LX 3.0 TD 4x4",
+        "TF Sport LT 3.2",
+        "TF LT Sports 3.2",
+        "TF R9 LT Sports 3.2",
+        "TF Sport LT 2.8 TD",
+        "TF LT Sports 2.8 TD",
+        "TF R9 LT Sports 2.8 TD",
+        "TF Sport LT 3.0 TD",
+        "TF LT Sports 3.0 TD"
+      ],
+      "2002": [
+        "TF DX",
+        "TF LX 3.2 4x2",
+        "TF LT 4x2",
+        "TF LX 3.0 TD 4x2",
+        "TF LX 3.2 4x4",
+        "TF LX 2.8 TD 4x4",
+        "TF LT 4x4",
+        "TF LX 3.0 TD 4x4",
+        "TF Sport LT 3.2",
+        "TF LT Sports 3.2",
+        "TF Sport LT 3.0 TD",
+        "TF LT Sports 3.0 TD"
+      ],
+      "2003": [
+        "RA DX",
+        "RA LX 3.5 4x2",
+        "RA LX 3.0 TD 4x2",
+        "RA LT 3.5 4x2",
+        "RA LX 3.5 4x4",
+        "RA LX 3.0 TD 4x4",
+        "RA LT 3.5 4x4",
+        "RA LT 3.0 TD 4x4",
+        "TF LX 3.2 4x2",
+        "TF DX",
+        "TF LT 4x2",
+        "TF LX 3.0 TD 4x2",
+        "TF LX 3.2 4x4",
+        "TF LX 2.8 TD 4x4",
+        "TF LT 4x4",
+        "TF LX 3.0 TD 4x4",
+        "TF Sport LT 3.2",
+        "TF LT Sports 3.2",
+        "TF Sport LT 3.0 TD",
+        "TF LT Sports 3.0 TD"
+      ],
+      "2004": [
+        "RA DX",
+        "RA LX 3.5 4x2",
+        "RA LX 3.0 TD 4x2",
+        "RA LT 3.5 4x2",
+        "RA LX 3.5 4x4",
+        "RA LX 3.0 TD 4x4",
+        "RA LT 3.5 4x4",
+        "RA LT 3.0 TD 4x4"
+      ],
+      "2005": [
+        "RA DX",
+        "RA LX 3.5 4x2",
+        "RA LX 3.0 TD 4x2",
+        "RA LT 3.5 4x2",
+        "RA LX 3.5 4x4",
+        "RA LX 3.0 TD 4x4",
+        "RA LT 3.5 4x4",
+        "RA LT 3.0 TD 4x4"
+      ],
+      "2006": [
+        "RA DX 3.0 TD 4x4",
+        "RA DX 2.4 4x2",
+        "RA LX 3.6 4x2",
+        "RA LX 3.0 TD 4x2",
+        "RA LT 3.6 4x2",
+        "RA LX 3.6 4x4",
+        "RA LX 3.0 TD 4x4",
+        "RA LT 3.6 4x4",
+        "RA LT 3.0 TD 4x4"
+      ],
+      "2007": [
+        "RA DX",
+        "RA LX 3.6 4x2",
+        "RA LTZ 3.6 4x2",
+        "RA LX 3.0 TD 4x2",
+        "RA LT 3.6 4x2",
+        "RA LX 3.6 4x4",
+        "RA LX 3.0 TD 4x4",
+        "RA LTZ 3.6 4x4",
+        "RA LTZ 3.0 TD 4x4",
+        "RA LT 3.6 4x4",
+        "RA LT 3.0 TD 4x4"
+      ],
+      "2008": [
+        "RA DX",
+        "RA LX 3.6 4x2",
+        "RA LX 60th Anniversary 3.6",
+        "RA LX 60th Anniversary 3.0 TD",
+        "RA LX 3.0 TD 4x2",
+        "RA LT 3.6 4x2",
+        "RA LT 60th Anniversary 3.6",
+        "RA LX 3.6 4x4",
+        "RA LX 3.0 TD 4x4",
+        "RA LT 60th Anniversary 3.0 TD",
+        "RA LT 3.6 4x4",
+        "RA LT 3.0 TD 4x4"
+      ]
+    },
+    "Scurry": {
+      "1985": [
+        "Deluxe",
+        "Standard"
+      ],
+      "1986": [
+        "Deluxe",
+        "Standard"
+      ],
+      "1987": [
+        "Deluxe",
+        "Standard"
+      ]
+    },
+    "Shuttle": {
+      "1982": [
+        "WFR 1.8",
+        "WFR 2.0D"
+      ],
+      "1983": [
+        "WFR 1.8",
+        "WFR 2.0D",
+        "WFR LT"
+      ],
+      "1984": [
+        "WFR 1.8",
+        "WFR 2.0D",
+        "WFR LT"
+      ],
+      "1985": [
+        "WFR 1.8",
+        "WFR 2.0D",
+        "WFR LT"
+      ],
+      "1986": [
+        "WFR 2.0D",
+        "WFR 2.0",
+        "WFR LT"
+      ],
+      "1987": [
+        "WFR"
+      ],
+      "1988": [
+        "WFR"
+      ],
+      "1989": [
+        "WFR"
+      ],
+      "1990": [
+        "WFR"
+      ],
+      "1991": [
+        "WFR"
+      ]
+    },
+    "Spark": {
+      "2015": [
+        "MP LS",
+        "MP LT"
+      ],
+      "2016": [
+        "MP LS",
+        "MP LT"
+      ],
+      "2017": [
+        "MP LS",
+        "MP LT"
+      ],
+      "2018": [
+        "MP LS",
+        "MP LT"
+      ]
+    },
+    "Statesman": {
+      "1971": [
+        "HQ Statesman"
+      ],
+      "1972": [
+        "HQ Statesman",
+        "HQ Statesman De Ville"
+      ],
+      "1973": [
+        "HQ Statesman De Ville"
+      ],
+      "1974": [
+        "HJ Statesman Caprice",
+        "HJ Statesman De Ville"
+      ],
+      "1975": [
+        "HJ Statesman Caprice",
+        "HJ Statesman De Ville"
+      ],
+      "1976": [
+        "HX Statesman Caprice",
+        "HX Statesman De Ville"
+      ],
+      "1977": [
+        "HX Statesman De Ville",
+        "HZ Statesman Caprice"
+      ],
+      "1978": [
+        "HZ Statesman Caprice",
+        "HZ Statesman De Ville"
+      ],
+      "1979": [
+        "HZ Statesman Caprice",
+        "HZ Statesman De Ville"
+      ],
+      "1980": [
+        "WB Statesman Caprice",
+        "WB Statesman De Ville"
+      ],
+      "1981": [
+        "WB Statesman Caprice",
+        "WB Statesman De Ville"
+      ],
+      "1982": [
+        "WB Statesman Caprice",
+        "WB Statesman De Ville"
+      ],
+      "1983": [
+        "WB Statesman Caprice",
+        "WB Statesman De Ville"
+      ],
+      "1990": [
+        "VQ Caprice",
+        "VQ Statesman"
+      ],
+      "1991": [
+        "VQ Caprice",
+        "VQ Statesman"
+      ],
+      "1992": [
+        "VQ II Caprice",
+        "VQ II Statesman"
+      ],
+      "1993": [
+        "VQ II Caprice",
+        "VQ II Statesman",
+        "VR Statesman"
+      ],
+      "1994": [
+        "VR Caprice",
+        "VR Statesman"
+      ],
+      "1995": [
+        "VR Caprice",
+        "VR Statesman",
+        "VS Statesman"
+      ],
+      "1996": [
+        "VS Caprice",
+        "VS Statesman"
+      ],
+      "1997": [
+        "VS Caprice",
+        "VS Statesman",
+        "WH Statesman"
+      ],
+      "1998": [
+        "WH Caprice",
+        "WH Statesman"
+      ],
+      "1999": [
+        "WH Caprice",
+        "WH Statesman"
+      ],
+      "2000": [
+        "WH Caprice",
+        "WH Statesman"
+      ],
+      "2001": [
+        "WK Caprice",
+        "WK Statesman"
+      ],
+      "2002": [
+        "WK Caprice",
+        "WK Statesman"
+      ],
+      "2003": [
+        "WK Caprice",
+        "WK Statesman",
+        "WL Statesman"
+      ],
+      "2004": [
+        "WL Caprice",
+        "WL Statesman"
+      ],
+      "2005": [
+        "WL Caprice",
+        "WL Statesman"
+      ],
+      "2006": [
+        "WL Caprice",
+        "WL Statesman",
+        "WM Statesman"
+      ],
+      "2007": [
+        "WM Caprice",
+        "WM Statesman"
+      ],
+      "2008": [
+        "WM Caprice",
+        "WM Statesman"
+      ],
+      "2009": [
+        "WM Caprice",
+        "WM Statesman"
+      ],
+      "2010": [
+        "WM Caprice",
+        "WM Statesman"
+      ],
+      "2011": [
+        "WM II Caprice",
+        "WM II Caprice V"
+      ],
+      "2012": [
+        "WM II Caprice",
+        "WM II Caprice V"
+      ],
+      "2013": [
+        "WN Caprice",
+        "WN Caprice V"
+      ],
+      "2014": [
+        "WN Caprice",
+        "WN Caprice V"
+      ],
+      "2015": [
+        "WN Caprice",
+        "WN Caprice V"
+      ],
+      "2016": [
+        "WN Caprice V"
+      ],
+      "2017": [
+        "WN Caprice V"
+      ]
+    },
+    "Suburban": {
+      "1998": [
+        "K8 1500",
+        "K8 1500 LS",
+        "K8 2500",
+        "K8 1500 LT",
+        "K8 2500 LS",
+        "K8 2500 LT"
+      ],
+      "1999": [
+        "K8 1500",
+        "K8 1500 LS",
+        "K8 2500",
+        "K8 1500 LT",
+        "K8 2500 LS",
+        "K8 2500 LT"
+      ],
+      "2000": [
+        "K8 1500",
+        "K8 1500 LS",
+        "K8 2500",
+        "K8 1500 LT",
+        "K8 2500 LS",
+        "K8 2500 LT"
+      ]
+    },
+    "Tigra": {
+      "2005": [
+        "XC"
+      ],
+      "2006": [
+        "XC"
+      ]
+    },
+    "Torana": {
+      "1969": [
+        "LC GTR",
+        "LC S",
+        "LC SL"
+      ],
+      "1970": [
+        "LC GTR",
+        "LC GTR XU-1",
+        "LC S",
+        "LC SL"
+      ],
+      "1972": [
+        "LJ GTR",
+        "LJ GTR XU-1",
+        "LJ S",
+        "LJ SL"
+      ],
+      "1973": [
+        "LJ GTR XU-1",
+        "LJ S",
+        "LJ SL"
+      ],
+      "1974": [
+        "LH SL",
+        "LH SL/R",
+        "LH SL/R 5000",
+        "LJ SL"
+      ],
+      "1975": [
+        "LH SL",
+        "LH SL/R",
+        "LH SL/R 5000"
+      ],
+      "1976": [
+        "LH SL",
+        "LH SL/R",
+        "LX SL",
+        "LX SL/R",
+        "LX SL/R 5000",
+        "LX SS"
+      ],
+      "1977": [
+        "LX A9X",
+        "LX SL",
+        "LX SL/R 5000",
+        "LX SS"
+      ],
+      "1978": [
+        "LX A9X",
+        "LX SL",
+        "UC SL"
+      ],
+      "1979": [
+        "UC SL"
+      ]
+    },
+    "Trailblazer": {
+      "2016": [
+        "RG LT",
+        "RG LTZ"
+      ],
+      "2017": [
+        "RG LT",
+        "RG LTZ",
+        "RG Z71"
+      ],
+      "2018": [
+        "RG LT",
+        "RG LTZ",
+        "RG Z71"
+      ],
+      "2019": [
+        "RG LT",
+        "RG LTZ",
+        "RG Z71",
+        "RG Storm"
+      ],
+      "2020": [
+        "RG LT",
+        "RG LTZ",
+        "RG Z71",
+        "RG Storm"
+      ]
+    },
+    "Trax": {
+      "2013": [
+        "TJ LS",
+        "TJ LTZ"
+      ],
+      "2014": [
+        "TJ LTZ 1.4T",
+        "TJ LS",
+        "TJ LTZ 1.8"
+      ],
+      "2015": [
+        "TJ LS",
+        "TJ Active",
+        "TJ LTZ 1.8",
+        "TJ LTZ 1.4T"
+      ],
+      "2016": [
+        "TJ LS 1.8",
+        "TJ Black",
+        "TJ Active",
+        "TJ LS 1.4T",
+        "TJ LT",
+        "TJ LTZ"
+      ],
+      "2017": [
+        "TJ LS 1.8",
+        "TJ LS 1.4T",
+        "TJ LT",
+        "TJ LTZ"
+      ],
+      "2018": [
+        "TJ LS 1.8",
+        "TJ LS 1.4T",
+        "TJ LT",
+        "TJ LTZ"
+      ],
+      "2019": [
+        "TJ LS 1.8",
+        "TJ LS 1.4T",
+        "TJ LT",
+        "TJ LTZ"
+      ],
+      "2020": [
+        "TJ LS",
+        "TJ LT",
+        "TJ LTZ"
+      ]
+    },
+    "Vectra": {
+      "1997": [
+        "JR GL",
+        "JR CD 2.0",
+        "JR CD 2.5"
+      ],
+      "1998": [
+        "JR GL",
+        "JR CD 2.0",
+        "JR CD 2.5",
+        "JS GL",
+        "JS CD"
+      ],
+      "1999": [
+        "JS GL 2.2",
+        "JS II GL",
+        "JS II Olympic GL",
+        "JS GL 2.0",
+        "JS CD 2.2",
+        "JS II CD",
+        "JS CD 2.5"
+      ],
+      "2000": [
+        "JS II Olympic GL",
+        "JS II GL 2.2",
+        "JS II GL 2.0",
+        "JS II CD 2.2",
+        "JS II CD 2.5",
+        "JS2 CD 2.2",
+        "JS2 CD 2.6"
+      ],
+      "2001": [
+        "JS2 GL",
+        "JS2 Equipe GL",
+        "JS2 CD 2.2",
+        "JS2 CD 2.6",
+        "JS2 International CD"
+      ],
+      "2002": [
+        "JS2 GL",
+        "JS2 Equipe GL",
+        "JS2 CD 2.2",
+        "JS2 CD 2.6"
+      ],
+      "2003": [
+        "JS2 GL",
+        "JS2 CD 2.2",
+        "JS2 CD 2.6",
+        "ZC CD",
+        "ZC CDX",
+        "ZC CDXi"
+      ],
+      "2004": [
+        "ZC CD 2.2",
+        "ZC CD 3.2",
+        "ZC CDX",
+        "ZC CDXi"
+      ],
+      "2005": [
+        "ZC CD 2.2",
+        "ZC CD 3.2",
+        "ZC CDX",
+        "ZC CDXi"
+      ]
+    },
+    "Viva": {
+      "2005": [
+        "JF"
+      ],
+      "2006": [
+        "JF Equipe",
+        "JF"
+      ],
+      "2007": [
+        "JF"
+      ],
+      "2008": [
+        "JF"
+      ],
+      "2009": [
+        "JF"
+      ]
+    },
+    "Volt": {
+      "2012": [
+        "Standard"
+      ],
+      "2013": [
+        "Standard"
+      ]
+    },
+    "Zafira": {
+      "2001": [
+        "TT"
+      ],
+      "2002": [
+        "TT"
+      ],
+      "2003": [
+        "TT",
+        "TT Equipe"
+      ],
+      "2004": [
+        "TT"
+      ],
+      "2005": [
+        "TT"
       ]
     }
   },
