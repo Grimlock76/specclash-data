@@ -364,3 +364,26 @@ input  { font-family: inherit; }
 .tour-next:focus-visible, .tour-back:focus-visible, .tour-skip:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .how-link { background: none; border: none; padding: 0; margin-top: 4px; color: #A970FF; font: 600 12px 'Barlow Condensed', sans-serif; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) { .tour-spot, .tour-card { transition: none; } }
+
+/* ── Phone layout: nothing wider than the screen, so the page can't slide sideways ── */
+html, body { max-width: 100%; overflow-x: hidden; overflow-x: clip; }
+@media (max-width: 520px) {
+  .app-hdr { padding: 14px 14px 12px !important; flex-wrap: wrap; row-gap: 8px !important; }
+  .logo-txt { font-size: 24px !important; letter-spacing: 3px !important; }
+  .hdr-actions { gap: 6px !important; flex-wrap: wrap; justify-content: flex-end; margin-top: 2px !important; }
+  .hdr-btn { padding: 6px 10px; font-size: 12px; letter-spacing: 1px; gap: 4px; }
+  .page-pad { padding-left: 14px !important; padding-right: 14px !important; }
+  .slot-grid { gap: 10px; }
+  /* 2-car table fits the screen instead of scrolling sideways */
+  .spec-tbl.fit { min-width: 0 !important; table-layout: fixed; }
+  .spec-tbl th, .spec-tbl td { padding: 7px 6px !important; }
+  .spec-tbl th { min-width: 0 !important; }
+  .spec-tbl th > div { font-size: 12px !important; letter-spacing: 1px !important; overflow-wrap: anywhere; }
+  .spec-tbl th:first-child { width: 30% !important; font-size: 12px !important; letter-spacing: 2px !important; }
+  .spec-tbl td { font-size: 13px !important; overflow-wrap: anywhere; }
+  .spec-tbl td:first-child { white-space: normal !important; font-size: 12px !important; }
+}
+@media (max-width: 380px) {
+  .hdr-lbl { display: none; }   /* icon-only Random / Share on the smallest phones */
+  .hdr-btn { padding: 6px 9px; }
+}

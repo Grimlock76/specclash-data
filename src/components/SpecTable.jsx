@@ -80,7 +80,7 @@ export default function SpecTable({ loaded, onShare }) {
   }
 
   return (
-    <div style={{ padding: '20px 24px 60px' }}>
+    <div className="page-pad" style={{ padding: '20px 24px 60px' }}>
       {/* Toolbar */}
       <div className="no-print" style={{ display: 'flex', gap: 8, marginBottom: 14, justifyContent: 'flex-end' }} data-tour="toolbar">
         {loaded.length === 2 && (
@@ -102,7 +102,7 @@ export default function SpecTable({ loaded, onShare }) {
       {clash && loaded.length === 2 && <UltimateClash cars={loaded.slice(0, 2)} onClose={() => setClash(false)} />}
 
       <div style={{ overflowX: 'auto' }} data-tour="spectable">
-        <table className={bigReveal ? 'big-reveal' : undefined} style={{ width: '100%', borderCollapse: 'collapse', minWidth: 400 }}>
+        <table className={`spec-tbl${bigReveal ? ' big-reveal' : ''}${loaded.length <= 2 ? ' fit' : ''}`} style={{ width: '100%', borderCollapse: 'collapse', minWidth: 400 }}>
           <thead>
             <tr>
               <th style={{ width: 140, textAlign: 'left', padding: '10px 12px', color: '#999', fontSize: 14, letterSpacing: 3, fontFamily: "'Barlow Condensed', sans-serif", textTransform: 'uppercase', borderBottom: '1px solid #181818', fontWeight: 600 }}>SPEC</th>

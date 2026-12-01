@@ -144,11 +144,11 @@ export default function App() {
     <div style={{ minHeight: '100vh', background: '#0a0a0a', color: '#e0e0e0', fontFamily: "'Barlow Condensed', sans-serif" }}>
 
       {/* Header */}
-      <div className="no-print" style={{ padding: '20px 24px 16px', borderBottom: '1px solid #141414', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 }}>
+      <div className="no-print app-hdr" style={{ padding: '20px 24px 16px', borderBottom: '1px solid #141414', display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'baseline', gap: 0 }}>
-            <span style={{ fontSize: 30, fontWeight: 800, letterSpacing: 4, color: '#fff', textTransform: 'uppercase' }}>SPEC</span>
-            <span style={{ fontSize: 30, fontWeight: 800, letterSpacing: 4, color: '#A970FF', textTransform: 'uppercase' }}>CLASH</span>
+            <span className="logo-txt" style={{ fontSize: 30, fontWeight: 800, letterSpacing: 4, color: '#fff', textTransform: 'uppercase' }}>SPEC</span>
+            <span className="logo-txt" style={{ fontSize: 30, fontWeight: 800, letterSpacing: 4, color: '#A970FF', textTransform: 'uppercase' }}>CLASH</span>
           </div>
           <p style={{ color: '#444', fontSize: 12, marginTop: 3, letterSpacing: 1 }}>
             {isPro ? 'PRO · 4 cars' : 'FREE · 2 cars'}
@@ -158,13 +158,13 @@ export default function App() {
           </p>
           <button className="how-link" onClick={() => { window.scrollTo(0, 0); setTour(loaded.length >= 2 ? 'results' : 'intro') }}>How it works</button>
         </div>
-        <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexShrink: 0, marginTop: 6 }}>
+        <div className="hdr-actions" style={{ display: 'flex', gap: 8, alignItems: 'center', flexShrink: 0, marginTop: 6 }}>
           <button className="hdr-btn" onClick={randomMatchup} title="Random matchup" data-tour="random">
-            <span style={{ fontSize: 13 }}>🎲</span> Random
+            <span style={{ fontSize: 13 }}>🎲</span><span className="hdr-lbl">Random</span>
           </button>
           {anyLoaded && (
             <button className="hdr-btn" onClick={share} data-tour="share">
-              <span style={{ fontSize: 12 }}>↗</span> Share
+              <span style={{ fontSize: 12 }}>↗</span><span className="hdr-lbl">Share</span>
             </button>
           )}
           <button className={`hdr-btn${isPro ? ' active' : ''}`} onClick={() => setShowPro(p => !p)}>
@@ -188,7 +188,7 @@ export default function App() {
       )}
 
       {/* Slots */}
-      <div className="no-print" style={{ padding: '20px 24px 0' }}>
+      <div className="no-print page-pad" style={{ padding: '20px 24px 0' }}>
         <div className="slot-grid">
           {activeSlots.map(i => (
             <Slot key={`${i}-${epoch}`} index={i} initial={seeds[i]} onResult={onResult} onClear={onClear} />

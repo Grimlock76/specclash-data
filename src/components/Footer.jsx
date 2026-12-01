@@ -5,7 +5,7 @@ export default function Footer() {
   const [showPrivacy, setShowPrivacy] = useState(false)
 
   return (
-    <footer style={{ padding: '26px 24px 44px', maxWidth: 760 }}>
+    <footer className="page-pad" style={{ padding: '26px 24px 44px', maxWidth: 760 }}>
       <p style={{ color: '#333', fontSize: 12, lineHeight: 1.55, margin: 0 }}>
         Specifications are compiled from public sources and may contain errors or omissions —
         always verify details with the manufacturer or a licensed dealer before making a purchase
