@@ -38,3 +38,24 @@ All figures come from carsales research variant pages, using the published specs
 - Holden Sunbird
 
 **Totals after import:** 195 makes, 1,736 models, 45,780 trim-years.
+
+## v3.42: classic years filled from other sources
+Carsales lists these variants and their prices but has no power figures for them. Power and torque now come from other published sources, cross-checked where possible. Each entry's `src` names its source.
+
+| Model | Series | Figures | Source |
+|---|---|---|---|
+| Cortina | TC–TF | 2.0: 83–84 kW / 165 Nm<br>3.3: 97 kW / 257 Nm<br>4.1: 115–116 kW / 324–325 Nm | WhichCar, with CarsGuide matching for TC 4.1 |
+| Fairlane | ZD–ZK | per engine, see `src` | boostedfalcon.net, aussiefords.com, uniquecarsandparts, WhichCar |
+| LTD | FC | 4.1: 94 kW<br>5.8: 149 kW | boostedfalcon.net |
+| Gemini | TX/TC/TD | 53 kW / 111 Nm | GoAuto |
+| Gemini | TD SL/E | 61 kW / 127 Nm | WhichCar + CarsGuide |
+| Gemini | TE | 50 kW / 110 Nm | WhichCar + CarsGuide |
+| Gemini | TG | 49 kW / 106 Nm | WhichCar |
+| Sunbird | LX | 72 kW / 157 Nm | CarsGuide |
+| Sunbird | UC | 60 kW / 140 Nm | WhichCar + CarsGuide + uniquecars |
+
+Weights and 0-100 times for these are "~" estimates.
+
+**Left out on purpose:**
+- Cortina TD 2.0, Fairlane ZA–ZC and LTD P5/P6/FD, because the sources disagreed or didn't have figures.
+- Gemini 1.8 diesel.

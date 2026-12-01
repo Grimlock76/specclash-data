@@ -25856,7 +25856,106 @@
         "MkII Lotus"
       ],
       "1971": [
-        "Mk II 440L"
+        "Mk II 440L",
+        "TC L",
+        "TC XL"
+      ],
+      "1972": [
+        "TC L 2.0",
+        "TC XL 2.0",
+        "TC L 3.3",
+        "TC XLE",
+        "TC XL 4.1"
+      ],
+      "1973": [
+        "TC L 2.0",
+        "TC XL 2.0",
+        "TC L 3.3",
+        "TC XL 4.1",
+        "TC XLE 3.3",
+        "TC XLE 4.1"
+      ],
+      "1974": [
+        "TC L 2.0",
+        "TC XL 2.0",
+        "TC L 3.3",
+        "TC XL 4.1",
+        "TC XLE"
+      ],
+      "1975": [
+        "TD L",
+        "TD XL",
+        "TD XLE"
+      ],
+      "1976": [
+        "TD L",
+        "TD XL",
+        "TD XLE"
+      ],
+      "1977": [
+        "TD L",
+        "TD XL",
+        "TD XLE",
+        "TE GL 2.0",
+        "TE L 2.0",
+        "TE L 3.3",
+        "TE Ghia 2.0",
+        "TE GL 4.1",
+        "TE Ghia 4.1"
+      ],
+      "1978": [
+        "TE GL 2.0",
+        "TE L 2.0",
+        "TE L 3.3",
+        "TE Ghia 2.0",
+        "TE Ghia 4.1",
+        "TE GL 4.1"
+      ],
+      "1979": [
+        "TE GL 2.0",
+        "TE L 2.0",
+        "TE L 3.3",
+        "TE Ghia 2.0",
+        "TE Ghia 4.1",
+        "TE GL 4.1"
+      ],
+      "1980": [
+        "TE L 2.0",
+        "TE GL 2.0",
+        "TE L 3.3",
+        "TE L 4.1",
+        "TE Ghia 2.0",
+        "TE GL 3.3",
+        "TE GL 4.1",
+        "TE Ghia 4.1",
+        "TF L 2.0",
+        "TF GL 2.0",
+        "TF L 3.3",
+        "TF L 4.1",
+        "TF GL 3.3",
+        "TF Ghia 2.0",
+        "TF GL 4.1",
+        "TF Ghia 4.1"
+      ],
+      "1981": [
+        "TF L 2.0",
+        "TF GL 2.0",
+        "TF L 3.3",
+        "TF L 4.1",
+        "TF Ghia 2.0",
+        "TF GL 3.3",
+        "TF GL 4.1",
+        "TF Ghia 4.1"
+      ],
+      "1982": [
+        "TF L 2.0",
+        "TF GL 2.0",
+        "TF L 3.3",
+        "TF Ghia 2.0",
+        "TF GL 3.3",
+        "TF GL 4.1",
+        "TF Ghia 3.3",
+        "TF Ghia 4.1"
       ]
     },
     "Cougar": {
@@ -26952,9 +27051,99 @@
       "1969": [
         "500"
       ],
+      "1970": [
+        "ZD Custom 4.1",
+        "ZD Custom 4.9",
+        "ZD 500 4.9",
+        "ZD 500 5.8"
+      ],
+      "1971": [
+        "ZD Custom 4.1",
+        "ZD Custom 4.9",
+        "ZD 500 4.9",
+        "ZD 500 5.8"
+      ],
+      "1972": [
+        "ZF Custom 4.1",
+        "ZF Custom 4.9",
+        "ZF 500 4.9",
+        "ZF 500 5.8"
+      ],
+      "1973": [
+        "ZF Custom 4.1",
+        "ZF Custom 4.9",
+        "ZF 500 4.9",
+        "ZF 500 5.8"
+      ],
+      "1974": [
+        "ZG Custom 4.1",
+        "ZG Custom 4.9",
+        "ZG 500 4.9",
+        "ZG 500 5.8"
+      ],
+      "1975": [
+        "ZG Custom 4.1",
+        "ZG Custom 4.9",
+        "ZG 500 4.9",
+        "ZG 500 5.8",
+        "ZG Anniversary"
+      ],
+      "1976": [
+        "ZG 500 4.9",
+        "ZG 500 5.8",
+        "ZH 500 4.9",
+        "ZH 500 5.8",
+        "ZH Marquis 4.9",
+        "ZH Marquis 5.8"
+      ],
+      "1977": [
+        "ZH 500 4.9",
+        "ZH 500 5.8",
+        "ZH Marquis 4.9",
+        "ZH Marquis 5.8"
+      ],
+      "1978": [
+        "ZH 500 Sportsman",
+        "ZH 500 4.9",
+        "ZH 500 5.8",
+        "ZH Marquis 4.9",
+        "ZH Marquis 5.8"
+      ],
+      "1979": [
+        "ZH 500 4.9",
+        "ZH 500 5.8",
+        "ZH Marquis 4.9",
+        "ZH Marquis 5.8",
+        "ZJ 4.1",
+        "ZJ 4.9",
+        "ZJ 5.8"
+      ],
+      "1980": [
+        "ZJ 4.1",
+        "ZJ 5.0",
+        "ZJ 5.8"
+      ],
+      "1981": [
+        "ZJ 4.1",
+        "ZJ 5.0",
+        "ZJ 5.8"
+      ],
+      "1982": [
+        "ZJ 4.1",
+        "ZJ 5.0",
+        "ZJ 5.8",
+        "ZK 4.1",
+        "ZK 5.0"
+      ],
+      "1983": [
+        "ZK",
+        "ZK FI"
+      ],
       "1984": [
         "ZL",
-        "ZL FI"
+        "ZL FI",
+        "ZK",
+        "ZK FI"
       ],
       "1985": [
         "ZL",
@@ -28237,6 +28426,22 @@
         "Landau",
         "Standard",
         "Town Car"
+      ],
+      "1979": [
+        "FC 4.1",
+        "FC 5.8"
+      ],
+      "1980": [
+        "FC 4.1",
+        "FC 5.8",
+        "FC Cartier 4.1",
+        "FC Cartier 5.8"
+      ],
+      "1981": [
+        "FC 4.1",
+        "FC 5.8",
+        "FC Cartier 4.1",
+        "FC Cartier 5.8"
       ],
       "1984": [
         "FE"
@@ -33309,14 +33514,60 @@
       ]
     },
     "Gemini": {
+      "1975": [
+        "TX",
+        "TX SL"
+      ],
+      "1976": [
+        "TX",
+        "TX SL"
+      ],
+      "1977": [
+        "TC",
+        "TC SL",
+        "TC SL Sandpiper"
+      ],
+      "1978": [
+        "TC",
+        "TC SL",
+        "TD",
+        "TD SL",
+        "TD SL/E"
+      ],
+      "1979": [
+        "TD",
+        "TD SL",
+        "TD SL/X",
+        "TD SL/E",
+        "TE"
+      ],
+      "1980": [
+        "TE Gypsy",
+        "TE SL",
+        "TE",
+        "TE SL/X",
+        "TE SLX"
+      ],
+      "1981": [
+        "TE SL",
+        "TE",
+        "TE SL Sandpiper",
+        "TE SL/X"
+      ],
       "1982": [
-        "TF"
+        "TF",
+        "TE SL",
+        "TE",
+        "TE SL Sandpiper",
+        "TE SL/X",
+        "TE SLX"
       ],
       "1983": [
         "TG SL",
         "TG SL/X 1.6",
         "TG ZZ/Z",
-        "TG SL/X 1.8D"
+        "TG SL/X 1.8D",
+        "TG"
       ],
       "1984": [
         "TG SL",
@@ -34387,6 +34638,30 @@
         "K8 1500 LT",
         "K8 2500 LS",
         "K8 2500 LT"
+      ]
+    },
+    "Sunbird": {
+      "1976": [
+        "LX"
+      ],
+      "1977": [
+        "LX"
+      ],
+      "1978": [
+        "LX",
+        "UC",
+        "UC SL",
+        "UC SL/E"
+      ],
+      "1979": [
+        "UC",
+        "UC SL",
+        "UC SL/E"
+      ],
+      "1980": [
+        "UC",
+        "UC SL",
+        "UC SLE"
       ]
     },
     "Tigra": {
