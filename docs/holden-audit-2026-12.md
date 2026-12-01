@@ -126,3 +126,41 @@ weight and price when new. All of them were checked in the app's own lookup afte
 - The VY and VZ Coupe GTO convertibles.
 
 **Still unverified:** VP Manta (1991). Carsales only lists the VS and VT Manta.
+
+## Ford Falcon, Territory and FPV (v3.39)
+
+Every Falcon (XK to FG X), Falcon Ute, Territory and FPV trim was matched to its
+Carsales (Redbook) page. 320 entries now use the Carsales power, torque, gearbox, weight
+and price when new. All of them were checked in the app afterwards. Where the closest
+Carsales year differs from the listed year, only the drivetrain was taken, and the price
+and weight were left as they were.
+
+**Big fixes**
+- FG ute XR8: Boss 290 at 290 kW (it had been listed at 315 kW).
+- BF XR6 Turbo: 245 kW. BF XR8: 260 kW.
+- FG X XR8: 335 kW / 570 Nm. Every FG X has its own launch-year price.
+- Territory 2016: the 4.0 petrol at 195 kW. There was never an EcoBoost Territory.
+- FPV GT: 290 kW (BA/BF), then 302 kW, then 315 kW (FG Boss 315), then 335 kW (Boss 335).
+- F6: 270 kW / 550 Nm (BA/BF), 310 kW / 565 Nm (FG).
+- Classic GTs now carry Ford's period ratings: XR GT 225 bhp, XT GT 239 bhp, XW GT 290 bhp,
+  and 300 bhp for the GTHO Phase I/II and the XY/XA/XB GT. The Phase III also uses Ford's
+  official 300 bhp / 515 Nm. Enthusiast estimates run higher, around 350–380 bhp.
+
+**Moved or renamed**
+- FG X 2012–13 rows moved to the FG, because those cars were the FG MkII. The FG X
+  launched in late 2014.
+- FG X "XT" → Standard. The FG X base car was badged just Falcon.
+- FPV Typhoon Ute → F6 Tornado (2005–08).
+- FPV FG GT RSPEC → GT R-Spec (2012).
+
+**Removed because Ford/FPV never sold them**
+- XB Cobra, and XC Cobra outside 1978.
+- AU XR6 Turbo, and the 1991 EB XR6.
+- Ford-badged FG GT (it's an FPV).
+- FG MkII XR8 and XR8 ute (2011–14). The 2011–13 FG X XR8 and the FG X G6.
+- Territory SR outside the SY, and SZ Turbo.
+- The FPV "Boss" model (those are engine names, not cars), duplicate FG GT and Typhoon
+  Sedan entries, GT-E outside 2008–13, and 2015 FPVs.
+
+**Still unverified:** XK–XF everyday Falcons (Carsales lists no power for most), the XA/XB
+GS packs, XM/XP Sprint, XE/XF S-Pack, XF Longreach, XC Cobra output.

@@ -25822,7 +25822,6 @@
     "Falcon (XR)": {
       "1966": [
         "500",
-        "GT",
         "Standard"
       ],
       "1967": [
@@ -25871,7 +25870,6 @@
       "1970": [
         "500",
         "GT",
-        "GTHO Phase III",
         "Standard"
       ],
       "1971": [
@@ -25905,21 +25903,18 @@
     "Falcon (XB)": {
       "1973": [
         "500",
-        "Cobra",
         "GS",
         "GT",
         "Standard"
       ],
       "1974": [
         "500",
-        "Cobra",
         "GS",
         "GT",
         "Standard"
       ],
       "1975": [
         "500",
-        "Cobra",
         "GS",
         "GT",
         "Standard"
@@ -25934,13 +25929,11 @@
     "Falcon (XC)": {
       "1976": [
         "500",
-        "Cobra",
         "Fairmont",
         "Standard"
       ],
       "1977": [
         "500",
-        "Cobra",
         "Fairmont",
         "Standard"
       ],
@@ -25951,7 +25944,6 @@
         "Standard"
       ],
       "1979": [
-        "Cobra",
         "Fairmont",
         "Standard"
       ]
@@ -26077,7 +26069,6 @@
         "Fairmont",
         "Fairmont Ghia",
         "GL",
-        "XR6",
         "XR8"
       ],
       "1992": [
@@ -26184,7 +26175,6 @@
         "Forte",
         "Futura",
         "XR6",
-        "XR6 Turbo",
         "XR8"
       ]
     },
@@ -26259,7 +26249,6 @@
       "2008": [
         "G6",
         "G6E",
-        "GT",
         "XR6",
         "XR6 Turbo",
         "XR8",
@@ -26268,7 +26257,6 @@
       "2009": [
         "G6",
         "G6E",
-        "GT",
         "XR6",
         "XR6 Turbo",
         "XR8",
@@ -26277,7 +26265,6 @@
       "2010": [
         "G6",
         "G6E",
-        "GT",
         "XR6",
         "XR6 Turbo",
         "XR8",
@@ -26286,20 +26273,8 @@
       "2011": [
         "G6",
         "G6E",
-        "GT",
         "XR6",
         "XR6 Turbo",
-        "XR8",
-        "XT"
-      ]
-    },
-    "Falcon (FG X)": {
-      "2011": [
-        "G6",
-        "G6E",
-        "XR6",
-        "XR6 Turbo",
-        "XR8",
         "XT"
       ],
       "2012": [
@@ -26307,7 +26282,6 @@
         "G6E",
         "XR6",
         "XR6 Turbo",
-        "XR8",
         "XT"
       ],
       "2013": [
@@ -26315,32 +26289,30 @@
         "G6E",
         "XR6",
         "XR6 Turbo",
-        "XR8",
         "XT"
-      ],
+      ]
+    },
+    "Falcon (FG X)": {
       "2014": [
-        "G6",
         "G6E",
+        "Standard",
         "XR6",
         "XR6 Turbo",
-        "XR8",
-        "XT"
+        "XR8"
       ],
       "2015": [
-        "G6",
         "G6E",
+        "Standard",
         "XR6",
         "XR6 Turbo",
-        "XR8",
-        "XT"
+        "XR8"
       ],
       "2016": [
-        "G6",
         "G6E",
+        "Standard",
         "XR6",
         "XR6 Turbo",
-        "XR8",
-        "XT"
+        "XR8"
       ]
     },
     "Falcon Ute (AU-BF)": {
@@ -26404,23 +26376,19 @@
       ],
       "2011": [
         "XR6 Turbo Ute",
-        "XR6 Ute",
-        "XR8 Ute"
+        "XR6 Ute"
       ],
       "2012": [
         "XR6 Turbo Ute",
-        "XR6 Ute",
-        "XR8 Ute"
+        "XR6 Ute"
       ],
       "2013": [
         "XR6 Turbo Ute",
-        "XR6 Ute",
-        "XR8 Ute"
+        "XR6 Ute"
       ],
       "2014": [
         "XR6 Turbo Ute",
-        "XR6 Ute",
-        "XR8 Ute"
+        "XR6 Ute"
       ]
     },
     "Mustang": {
@@ -26470,26 +26438,26 @@
         "Fastback EcoBoost"
       ],
       "2024": [
+        "Dark Horse Auto",
+        "Dark Horse Manual",
         "EcoBoost",
-        "GT Manual",
         "GT Auto",
         "GT Convertible",
-        "Dark Horse Manual",
-        "Dark Horse Auto"
+        "GT Manual"
       ],
       "2025": [
         "EcoBoost",
-        "GT Manual",
-        "GT Auto",
-        "GT Convertible"
-      ],
-      "2026": [
-        "EcoBoost",
-        "GT Manual",
         "GT Auto",
         "GT Convertible",
+        "GT Manual"
+      ],
+      "2026": [
+        "Dark Horse Auto",
         "Dark Horse Manual",
-        "Dark Horse Auto"
+        "EcoBoost",
+        "GT Auto",
+        "GT Convertible",
+        "GT Manual"
       ]
     },
     "Focus": {
@@ -26620,67 +26588,65 @@
         "P703 XLT"
       ],
       "2024": [
-        "P703 XL",
-        "P703 XL Bi-Turbo",
-        "P703 XLS",
         "P703 Black Edition",
-        "P703 XLT",
-        "P703 XLT V6",
-        "P703 Sport",
-        "P703 Sport V6",
-        "P703 Wildtrak",
-        "P703 Wildtrak V6",
-        "P703 Tremor",
-        "P703 Wildtrak X",
-        "P703 Platinum",
-        "P703 Raptor"
-      ],
-      "2025": [
-        "P703 XL",
-        "P703 XL Bi-Turbo",
-        "P703 XLS",
-        "P703 Black Edition",
-        "P703 XLT",
-        "P703 XLT V6",
-        "P703 Sport",
-        "P703 Sport V6",
-        "P703 Wildtrak",
-        "P703 Wildtrak V6",
-        "P703 Wildtrak X",
         "P703 Platinum",
         "P703 Raptor",
-        "P703 PHEV XLT",
-        "P703 PHEV Sport",
-        "P703 PHEV Wildtrak",
-        "P703 PHEV Stormtrak"
-      ],
-      "2026": [
+        "P703 Sport",
+        "P703 Sport V6",
+        "P703 Tremor",
+        "P703 Wildtrak",
+        "P703 Wildtrak V6",
+        "P703 Wildtrak X",
         "P703 XL",
+        "P703 XL Bi-Turbo",
         "P703 XLS",
         "P703 XLT",
-        "P703 XLT V6",
+        "P703 XLT V6"
+      ],
+      "2025": [
+        "P703 Black Edition",
+        "P703 PHEV Sport",
+        "P703 PHEV Stormtrak",
+        "P703 PHEV Wildtrak",
+        "P703 PHEV XLT",
+        "P703 Platinum",
+        "P703 Raptor",
         "P703 Sport",
+        "P703 Sport V6",
+        "P703 Wildtrak",
+        "P703 Wildtrak V6",
+        "P703 Wildtrak X",
+        "P703 XL",
+        "P703 XL Bi-Turbo",
+        "P703 XLS",
+        "P703 XLT",
+        "P703 XLT V6"
+      ],
+      "2026": [
+        "P703 Black Edition V6",
+        "P703 PHEV Wildtrak",
+        "P703 PHEV XLT",
+        "P703 Platinum",
+        "P703 Raptor",
+        "P703 Sport",
+        "P703 Tremor",
         "P703 Wildtrak",
         "P703 Wildtrak V6",
         "P703 Wolftrak",
-        "P703 Black Edition V6",
-        "P703 Tremor",
-        "P703 Platinum",
-        "P703 Raptor",
-        "P703 PHEV XLT",
-        "P703 PHEV Wildtrak"
+        "P703 XL",
+        "P703 XLS",
+        "P703 XLT",
+        "P703 XLT V6"
       ]
     },
     "Territory": {
       "2004": [
         "Ghia",
-        "SR",
         "TS",
         "TX"
       ],
       "2005": [
         "Ghia",
-        "SR",
         "TS",
         "TX"
       ],
@@ -26693,33 +26659,26 @@
       ],
       "2009": [
         "SY Mk2 Ghia",
-        "SY Mk2 SR",
         "SY Mk2 TS",
         "SY Mk2 TX",
         "SY Mk2 Turbo"
       ],
       "2011": [
-        "SZ SR",
         "SZ TS",
         "SZ TX",
-        "SZ Titanium",
-        "SZ Turbo"
+        "SZ Titanium"
       ],
       "2013": [
-        "SZ SR",
         "SZ TS",
         "SZ TX",
-        "SZ Titanium",
-        "SZ Turbo"
+        "SZ Titanium"
       ],
       "2015": [
-        "SZ Mk2 SR",
         "SZ Mk2 TS",
         "SZ Mk2 TX",
         "SZ Mk2 Titanium"
       ],
       "2016": [
-        "SZ Mk2 SR",
         "SZ Mk2 TS",
         "SZ Mk2 TX",
         "SZ Mk2 Titanium"
@@ -26782,38 +26741,38 @@
         "UB Trend"
       ],
       "2024": [
-        "Ambiente RWD",
         "Ambiente",
-        "Trend",
-        "Sport RWD",
+        "Ambiente RWD",
+        "Platinum",
         "Sport",
-        "Wildtrak",
+        "Sport RWD",
         "Tremor",
-        "Platinum"
+        "Trend",
+        "Wildtrak"
       ],
       "2025": [
-        "Ambiente RWD",
         "Ambiente",
-        "Trend",
+        "Ambiente RWD",
         "Black Edition",
-        "Sport Bi-Turbo",
+        "Platinum",
         "Sport",
+        "Sport Bi-Turbo",
         "Tremor",
-        "Wildtrak",
-        "Platinum"
+        "Trend",
+        "Wildtrak"
       ],
       "2026": [
         "Active",
         "Active V6",
         "Ambiente",
-        "Trend",
         "Black Edition",
-        "Sport Bi-Turbo",
+        "Platinum",
         "Sport",
-        "Wolftrak",
-        "Wildtrak",
+        "Sport Bi-Turbo",
         "Tremor",
-        "Platinum"
+        "Trend",
+        "Wildtrak",
+        "Wolftrak"
       ]
     },
     "Escape": {
@@ -26987,9 +26946,9 @@
         "Select"
       ],
       "2026": [
-        "Select",
+        "GT",
         "Premium",
-        "GT"
+        "Select"
       ]
     },
     "Bronco": {
@@ -27101,7 +27060,6 @@
       ],
       "2006": [
         "GT",
-        "GT-E",
         "GT-P"
       ],
       "2007": [
@@ -27109,153 +27067,74 @@
         "GT-P"
       ],
       "2008": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
         "GT-E",
         "GT-P"
       ],
       "2009": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
         "GT-E",
         "GT-P"
       ],
       "2010": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
         "GT-E",
         "GT-P"
       ],
       "2011": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
         "GT-E",
         "GT-P"
       ],
       "2012": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
+        "GT R-Spec",
         "GT-E",
         "GT-P"
       ],
       "2013": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
         "GT-E",
         "GT-P"
       ],
       "2014": [
-        "FG GT",
-        "FG GT RSPEC",
         "GT",
         "GT F 351",
-        "GT-E",
-        "GT-P"
-      ],
-      "2015": [
-        "FG GT",
-        "FG GT RSPEC",
-        "GT",
-        "GT-E",
         "GT-P"
       ]
     },
     "F6": {
       "2004": [
-        "F6 Typhoon",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 Typhoon"
       ],
       "2005": [
-        "F6 Typhoon",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 Tornado",
+        "F6 Typhoon"
       ],
       "2006": [
-        "F6 Typhoon",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 Tornado",
+        "F6 Typhoon"
       ],
       "2007": [
-        "F6 Typhoon",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 Tornado",
+        "F6 Typhoon"
       ],
       "2008": [
         "F6 E",
-        "F6 Typhoon",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 Tornado",
+        "F6 Typhoon"
       ],
       "2009": [
-        "F6 E",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 E"
       ],
       "2010": [
-        "F6 E",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 E"
       ],
       "2011": [
-        "F6 E",
-        "Typhoon Sedan",
-        "Typhoon Ute"
+        "F6 E"
       ],
       "2012": [
-        "F6 E",
-        "Typhoon Sedan",
-        "Typhoon Ute"
-      ]
-    },
-    "Boss": {
-      "2008": [
-        "290",
-        "315",
-        "Boss 260"
-      ],
-      "2009": [
-        "290",
-        "315",
-        "Boss 260"
-      ],
-      "2010": [
-        "290",
-        "315",
-        "Boss 260"
-      ],
-      "2011": [
-        "290",
-        "315",
-        "Boss 260",
-        "Boss 290"
-      ],
-      "2012": [
-        "290",
-        "315",
-        "Boss 290"
-      ],
-      "2013": [
-        "290",
-        "315",
-        "Boss 290"
-      ],
-      "2014": [
-        "290",
-        "315",
-        "Boss 290",
-        "Boss 335"
-      ],
-      "2015": [
-        "290",
-        "315",
-        "Boss 335"
+        "F6 E"
       ]
     }
   },
