@@ -29402,7 +29402,6 @@
         "Monaro GTS",
         "Monaro GTS 350",
         "Premier",
-        "SS",
         "Utility"
       ],
       "1971": [
@@ -29412,26 +29411,22 @@
         "Monaro GTS",
         "Monaro GTS 350",
         "Premier",
-        "SS",
         "Utility"
       ]
     },
     "HQ": {
       "1971": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "Monaro GTS",
         "Monaro GTS 308",
         "Monaro GTS 350",
         "One Tonner",
         "Premier",
-        "SS",
         "Utility"
       ],
       "1972": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "Monaro GTS",
         "Monaro GTS 308",
@@ -29443,7 +29438,6 @@
       ],
       "1973": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "Monaro GTS",
         "One Tonner",
@@ -29453,11 +29447,9 @@
       ],
       "1974": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ]
@@ -29465,80 +29457,64 @@
     "HJ": {
       "1974": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ],
       "1975": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ],
       "1976": [
         "Belmont",
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ]
     },
     "HX": {
       "1976": [
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ],
       "1977": [
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ]
     },
     "HZ": {
       "1977": [
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ],
       "1978": [
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Sandman",
         "Utility"
       ],
       "1979": [
-        "Brougham",
         "Kingswood",
         "One Tonner",
         "Premier",
-        "SS",
         "Utility"
       ],
       "1980": [
@@ -29547,14 +29523,6 @@
       ]
     },
     "Torana": {
-      "1967": [
-        "LC S",
-        "LC SL"
-      ],
-      "1968": [
-        "LC S",
-        "LC SL"
-      ],
       "1969": [
         "LC GTR",
         "LC S",
@@ -29564,53 +29532,48 @@
         "LC GTR",
         "LC GTR XU-1",
         "LC S",
-        "LC SL",
-        "LJ S",
-        "LJ SL"
+        "LC SL"
       ],
-      "1971": [
+      "1972": [
         "LJ GTR",
         "LJ GTR XU-1",
         "LJ S",
         "LJ SL"
       ],
-      "1972": [
-        "LH SL",
-        "LH SL/R",
-        "LJ GTR XU-1",
-        "LJ SL"
-      ],
       "1973": [
-        "LH SL",
-        "LH SL/R",
-        "LH SL/R 5000"
+        "LJ GTR XU-1",
+        "LJ S",
+        "LJ SL"
       ],
       "1974": [
         "LH SL",
         "LH SL/R",
         "LH SL/R 5000",
-        "LX SL"
+        "LJ SL"
       ],
       "1975": [
-        "LX A9X",
-        "LX SL",
-        "LX SL/R",
-        "LX SL/R 5000"
+        "LH SL",
+        "LH SL/R",
+        "LH SL/R 5000"
       ],
       "1976": [
-        "LX A9X",
+        "LH SL",
+        "LH SL/R",
         "LX SL",
+        "LX SL/R",
         "LX SL/R 5000",
         "LX SS"
       ],
       "1977": [
         "LX A9X",
-        "LX SS",
-        "UC SL"
+        "LX SL",
+        "LX SL/R 5000",
+        "LX SS"
       ],
       "1978": [
-        "UC SL",
-        "UC SL/R"
+        "LX A9X",
+        "LX SL",
+        "UC SL"
       ],
       "1979": [
         "UC SL"
@@ -29670,12 +29633,11 @@
         "V2 CV8 Coupe"
       ],
       "2002": [
-        "V2 CV8 Coupe",
-        "V2 CV8-Z Coupe"
+        "V2 CV8 Coupe"
       ],
       "2003": [
         "V2 CV8 Coupe",
-        "V2 CV8-Z Coupe"
+        "V2 CV8-R Coupe"
       ],
       "2004": [
         "VZ CV8 Coupe",
@@ -29698,85 +29660,60 @@
         "HQ Statesman De Ville"
       ],
       "1974": [
-        "HJ Statesman",
+        "HJ Statesman Caprice",
         "HJ Statesman De Ville"
       ],
       "1975": [
-        "HJ Statesman",
+        "HJ Statesman Caprice",
         "HJ Statesman De Ville"
       ],
       "1976": [
-        "HX Statesman",
+        "HX Statesman Caprice",
         "HX Statesman De Ville"
       ],
       "1977": [
         "HX Statesman De Ville",
-        "HZ Statesman"
+        "HZ Statesman Caprice"
       ],
       "1978": [
-        "HZ Statesman",
+        "HZ Statesman Caprice",
         "HZ Statesman De Ville"
       ],
       "1979": [
-        "HZ Statesman",
+        "HZ Statesman Caprice",
         "HZ Statesman De Ville"
       ],
       "1980": [
-        "WB Statesman",
+        "WB Statesman Caprice",
         "WB Statesman De Ville"
       ],
       "1981": [
-        "WB Statesman",
+        "WB Statesman Caprice",
         "WB Statesman De Ville"
       ],
       "1982": [
-        "WB Statesman",
+        "WB Statesman Caprice",
         "WB Statesman De Ville"
       ],
       "1983": [
-        "WB Statesman",
+        "WB Statesman Caprice",
         "WB Statesman De Ville"
       ],
-      "1984": [
-        "VK Caprice",
-        "VK Statesman"
-      ],
-      "1985": [
-        "VK Caprice",
-        "VK Statesman"
-      ],
-      "1986": [
-        "VL Caprice",
-        "VL Statesman"
-      ],
-      "1987": [
-        "VL Caprice",
-        "VL Statesman"
-      ],
-      "1988": [
-        "VL Caprice",
-        "VL Statesman",
-        "VN Statesman"
-      ],
-      "1989": [
-        "VN Caprice",
-        "VN Statesman"
-      ],
       "1990": [
-        "VN Caprice",
-        "VN Statesman"
+        "VQ Caprice",
+        "VQ Statesman"
       ],
       "1991": [
-        "VP Caprice",
-        "VP Statesman"
+        "VQ Caprice",
+        "VQ Statesman"
       ],
       "1992": [
-        "VP Caprice",
-        "VP Statesman"
+        "VQ II Caprice",
+        "VQ II Statesman"
       ],
       "1993": [
-        "VP Caprice",
-        "VP Statesman",
+        "VQ II Caprice",
+        "VQ II Statesman",
         "VR Statesman"
       ],
       "1994": [
@@ -29852,12 +29789,12 @@
         "WM Statesman"
       ],
       "2011": [
-        "WN Caprice",
-        "WN Caprice V"
+        "WM II Caprice",
+        "WM II Caprice V"
       ],
       "2012": [
-        "WN Caprice",
-        "WN Caprice V"
+        "WM II Caprice",
+        "WM II Caprice V"
       ],
       "2013": [
         "WN Caprice",
@@ -29893,98 +29830,91 @@
         "VB Executive",
         "VB SL",
         "VB SL/E",
-        "VC Berlina",
         "VC Executive",
         "VC SL",
         "VC SL/E"
       ],
       "1981": [
-        "VC Berlina",
         "VC Executive",
         "VC SL",
         "VC SL/E",
-        "VH Berlina",
         "VH Executive",
         "VH SL",
         "VH SL/E",
+        "VH SL/X",
         "VH SS"
       ],
       "1982": [
-        "VH Berlina",
         "VH Executive",
         "VH SL",
         "VH SL/E",
+        "VH SL/X",
         "VH SS"
       ],
       "1983": [
-        "VH Berlina",
-        "VH Brock HDT",
         "VH Executive",
         "VH SL",
         "VH SL/E",
-        "VH SS"
+        "VH SL/X",
+        "VH SS",
+        "VH SS Group 3"
       ],
       "1984": [
         "VK Berlina",
-        "VK Brock HDT",
         "VK Calais",
         "VK SL",
-        "VK SL/E",
         "VK SS"
       ],
       "1985": [
         "VK Berlina",
-        "VK Brock HDT",
         "VK Calais",
         "VK SL",
-        "VK SL/E",
-        "VK SS"
+        "VK SS",
+        "VK SS Group A"
       ],
       "1986": [
         "VK Berlina",
         "VK Calais",
         "VK SL",
-        "VK SL/E",
         "VK SS",
         "VL Berlina",
         "VL Calais",
         "VL Calais Turbo",
         "VL Executive",
-        "VL SS"
+        "VL SS Group A"
       ],
       "1987": [
         "VL Berlina",
         "VL Calais",
         "VL Calais Turbo",
         "VL Executive",
-        "VL SS"
+        "VL SS Group A"
       ],
       "1988": [
         "VL Berlina",
         "VL Calais",
         "VL Calais Turbo",
         "VL Executive",
-        "VL Group A SS",
-        "VL SS",
+        "VL SS Group A SV",
         "VN Berlina",
         "VN Calais",
         "VN Executive",
-        "VN SS",
-        "VN SSE"
+        "VN S",
+        "VN SS"
       ],
       "1989": [
         "VN Berlina",
         "VN Calais",
         "VN Executive",
-        "VN SS",
-        "VN SSE"
+        "VN S",
+        "VN SS"
       ],
       "1990": [
         "VN Berlina",
         "VN Calais",
         "VN Executive",
+        "VN S",
         "VN SS",
-        "VN SSE",
         "VN Ute SL",
         "VN Ute SS"
       ],
@@ -30089,7 +30019,6 @@
         "VU Ute S",
         "VU Ute SS",
         "VU Ute SS Thunder",
-        "VU Ute SV6",
         "VX Acclaim",
         "VX Berlina",
         "VX Calais",
@@ -30101,7 +30030,6 @@
         "VU Ute S",
         "VU Ute SS",
         "VU Ute SS Thunder",
-        "VU Ute SV6",
         "VX II Berlina",
         "VX II Calais",
         "VX II Executive",
@@ -30114,24 +30042,21 @@
         "VY Executive",
         "VY S Pack",
         "VY SS",
-        "VY SV6",
         "VY SV8",
         "VY Ute S",
         "VY Ute SS",
-        "VY Ute SS Thunder",
-        "VY Ute SV6"
+        "VY Ute SS Thunder"
       ],
       "2003": [
         "VY II Berlina",
         "VY II Calais",
         "VY II Executive",
+        "VY II S",
         "VY II SS",
-        "VY II SV6",
         "VY II SV8",
         "VY Ute S",
         "VY Ute SS",
-        "VY Ute SS Thunder",
-        "VY Ute SV6"
+        "VY Ute SS Thunder"
       ],
       "2004": [
         "VZ Adventra",
@@ -30154,7 +30079,6 @@
         "VZ SS",
         "VZ SV6",
         "VZ SV8",
-        "VZ Storm",
         "VZ Ute S",
         "VZ Ute SS",
         "VZ Ute SS Thunder",
@@ -30215,7 +30139,6 @@
         "VE SV6",
         "VE Sportwagon SS",
         "VE Sportwagon SV6",
-        "VE Sportwagon Storm",
         "VE Ute Omega",
         "VE Ute SS",
         "VE Ute SS Thunder",
@@ -30267,7 +30190,6 @@
       "2013": [
         "VF Calais",
         "VF Calais V",
-        "VF Equipe",
         "VF Evoke",
         "VF SS",
         "VF SV6",
@@ -30282,14 +30204,11 @@
       "2014": [
         "VF Calais",
         "VF Calais V",
-        "VF Equipe",
         "VF Evoke",
         "VF SS",
         "VF SV6",
         "VF Sportwagon SS",
-        "VF Sportwagon SS Black",
         "VF Sportwagon SV6",
-        "VF Sportwagon SV6 Black",
         "VF Sportwagon Storm",
         "VF Ute SS",
         "VF Ute SS Thunder",
@@ -30298,7 +30217,6 @@
       "2015": [
         "VF II Calais",
         "VF II Calais V",
-        "VF II Equipe",
         "VF II Evoke",
         "VF II SS",
         "VF II SS V REDLINE",
@@ -30312,7 +30230,6 @@
       "2016": [
         "VF II Calais",
         "VF II Calais V",
-        "VF II Equipe",
         "VF II Evoke",
         "VF II SS",
         "VF II SS V REDLINE",
@@ -30328,7 +30245,6 @@
       "2017": [
         "VF II Calais",
         "VF II Calais V",
-        "VF II Equipe",
         "VF II Evoke",
         "VF II SS",
         "VF II SS V REDLINE",

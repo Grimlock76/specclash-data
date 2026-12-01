@@ -44,29 +44,48 @@ Notable corrections (old → new):
 | VL Calais Turbo | 157 kW / 340 Nm | 150 kW / 296 Nm |
 | WH / WK / WL Caprice | 225 kW LS1 | 220 / 245 / 250 kW, matching the year |
 
-## Not changed yet: needs a decision
+## Pass 2 (v3.35): renames, removals, production years, classics
 
-**Trims that Holden never sold.** These need renaming or removing:
+**Renamed to the real car**
+- VN/VP Statesman and Caprice became the VQ Statesman/Caprice for 1990–91 and VQ II
+  for 1992–93, using Carsales figures (5.0 V8, 165 kW / 385 Nm).
+- WN Caprice / Caprice V 2011–12 became WM II Caprice / Caprice V (Carsales).
+- VY II SV6 became VY II S. VN SSE became VN S. VH Berlina became VH SL/X.
+- V2 CV8-Z (2003) became V2 CV8-R.
+- VL SS became VL SS Group A (HDT, 1986–87). VL Group A SS became VL SS Group A SV
+  (HSV Walkinshaw, 1988).
+- VK Brock HDT became VK SS Group A (1985). VH Brock HDT became VH SS Group 3.
+- HJ, HX, HZ and WB "Statesman" became Statesman Caprice.
 
-- HQ, HJ, HX, HZ Brougham. The Brougham ran HK–HG only.
-- VK, VL, VN and VP "Statesman" and "Caprice". The Statesman name returned with the
-  VQ in 1990.
-- VY, VY II, VY Ute and VU Ute SV6. The SV6 badge arrived with the VZ.
-- V2 Monaro CV8-Z. The CV8-Z was VZ only.
-- VN SSE with a supercharged V6. Holden didn't offer a supercharged V6 until the VS
-  Series II.
-- VC and VH Berlina. The Berlina started with the VK.
-- VK SL/E. The VK range was SL, Executive, Berlina and Calais.
-- WN Caprice 2011–12. The WN launched in 2013, so those years were WM Series II.
+**Removed because Holden never sold them**
+- HQ–HZ Brougham; HG, HJ, HX and HZ SS (the sports model was the Monaro GTS).
+- VK and VL Statesman/Caprice; VN Statesman 1988–89 and VN Caprice 1989.
+- VY SV6, VY Ute SV6 and VU Ute SV6 (the S was already listed).
+- VK SL/E; VC Berlina; VZ Storm sedan; VE Sportwagon Storm; VF and VF II Equipe.
+- The 2014 VF Sportwagon SS Black and SV6 Black (VF II editions only); V2 CV8-Z 2002;
+  UC SL/R.
 
-**Not found on Carsales.** These may not exist, so check before posting:
+**Production years corrected:** HQ SS to 1972–73. Toranas moved to their real years:
+LC 1969–70, LJ 1972–74, LH 1974–76, LX 1976–78, A9X 1977–78, UC 1978–79.
 
-- HG SS, VZ Storm sedan, VE Sportwagon Storm, VF and VF II Equipe, and the 2014 VF
-  Sportwagon SS Black and SV6 Black (the Black editions were VF II).
+**Classics (HK–HZ, Torana, Monaro, Statesman HQ–WB, VB–VH)**
+- Engines now match the period manufacturer ratings, for example:
+  - 161 85 kW, 186 94–97 kW, 186S 108 kW, 307 157 kW, 327 186 kW,
+    350 224 kW manual / 205 kW (HQ)
+  - 253 138 kW, 308 179 kW
+  - HQ/HJ 173 88 kW, HQ/HJ 202 101 kW
+  - HX/HZ ADR27A figures: 3.3 88 kW, 4.2 120 kW, 5.0 161 kW
+  - XU-1 186 119 kW, XU-1 202 142 kW
+  - VB 3.3 71 kW, VB 4.2 87 kW; VC/VH 3.3 83 kW; VH 5.0 117 kW, VH SS 126 kW, WB 5.0 126 kW
+  - VH SS Group 3 184 kW, VK SS Group A 196 kW
+- Sources: Monaro Club of Victoria engine tables, the GMH 1967 brochure, Unique Cars and
+  Parts, Shannons, JustCars, WhichCar, GoAuto and Wikipedia's Holden engine and series
+  pages.
+- Prices and weights come from Carsales wherever there is an exact variant match (130
+  entries). Torque figures with no published source are marked `~`, as are every
+  classic's 0-100, quarter mile, top speed and fuel.
 
-**Pre-1984 cars (HK–HZ, Torana, VB–VH, early Statesman).** Carsales has little
-power data for these, so they haven't been verified yet. The figures are
-still the original estimates.
-
-**VL SS (1986–88).** Carsales only lists the HDT SS Group A for the VL, so it was
-left as is.
+## Still open
+- 0-100 times for most cars are estimates (`~`), because Carsales only publishes a few.
+- Some classic prices are still the original estimates (`~$`), where Carsales has no
+  price-when-new.
