@@ -89,3 +89,40 @@ LC 1969–70, LJ 1972–74, LH 1974–76, LX 1976–78, A9X 1977–78, UC 1978�
 - 0-100 times for most cars are estimates (`~`), because Carsales only publishes a few.
 - Some classic prices are still the original estimates (`~$`), where Carsales has no
   price-when-new.
+
+## HSV (v3.36)
+
+Every HSV trim (135 after cleanup) was matched to its Carsales (Redbook) page. Carsales
+names the HSV series E Series, E Series 2/3, GEN-F and GEN-F2, and those were mapped
+to VE, VE II, VF and VF II. 131 entries now carry the Carsales power, torque, gearbox,
+weight and price when new. All of them were checked in the app's own lookup afterwards.
+
+**Big fixes**
+- VT GTS: the 5.7 HSV V8 at 220 kW, not an LS1.
+- VX and VY GTS: 300 kW / 510 Nm.
+- VE GTS: 307 kW, then 317 kW (6.2), then 325 kW.
+- VF II Clubsport R8 and Maloo R8: LSA at 400 kW / 671 Nm. They had been on LS3
+  figures for 2016–17.
+- GTSR and GTSR Maloo: 435 kW / 740 Nm. The Maloo had been listed at 560 kW.
+- VE II Senator: 317 kW. It had been listed with a 430 kW LSA.
+- Grange WL: the 6.0 LS2 at 297 kW, not the 5.7.
+- VZ GTS: the Z Series LS2 at 297 kW / 530 Nm. Carsales has no Z GTS page, so this
+  uses the same engine as the Z Series Clubsport, Senator and Maloo.
+
+**Renamed**
+- VN Walkinshaw → VL SS Group A SV (1988).
+- VP SV90 → VQ Statesman SV90.
+- VT Maloo → VS Maloo. The VS Maloo ran until the VU.
+- VE Maloo → VE Maloo R8.
+- VF II GTS 25th Anniversary → 30th Anniversary (2017).
+- VN Group A SS moved to its real years, 1990–91.
+
+**Removed because HSV never sold them**
+- VN GTS, and the 1990–91 VP GTS. The GTS began in 1992.
+- The LS3 VF GTS and the LSA VF Clubsport R8 and Maloo R8. LSA Clubsports and Maloos
+  arrived with GEN-F2.
+- VE Clubsport (non-R8).
+- VE II GTS-R, and the 2015 GTSR.
+- The VY and VZ Coupe GTO convertibles.
+
+**Still unverified:** VP Manta (1991). Carsales only lists the VS and VT Manta.
