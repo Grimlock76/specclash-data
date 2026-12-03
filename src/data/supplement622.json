@@ -1,0 +1,36 @@
+{
+  "make": "Hillman",
+  "source": "carsales.com.au structure/prices; power/torque from the same engine's nearest-year carsales entry or the sources named in src (2026-12)",
+  "specs": {
+    "Hillman|Minx|1938|Deluxe": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "4-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 33.6,
+      "topSpeed": 100,
+      "engine": "1.2L I4 Petrol",
+      "displacement": 1185,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 22,
+      "torque": 40,
+      "fc": 14,
+      "fh": 7.8,
+      "fx": 11.2,
+      "weight": 875,
+      "body": "Sedan",
+      "src": "/research/hillman/minx/1938/deluxe/1c9ef912-c933-4921-8cdd-05387ed1cc70 (power/torque: carsales /research/hillman/minx/1935/no-badge/035ccb7f-1fa8-4d1a-a59b-635501584841 (same engine, nearest year))",
+      "est": [
+        "weight",
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~28.1 sec"
+    }
+  }
+}

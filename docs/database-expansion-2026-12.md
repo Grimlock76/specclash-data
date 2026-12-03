@@ -191,3 +191,22 @@ The other 278 models from the year-gap check.
 - **Not matched on purpose:** models we split by generation where carsales lumps them together (Falcon XA–FG X, Esprit S1–V8, Spitfire Mk1–4, Austin-Healey 100/3000/Sprite marks, Ferrari 308/328 GTB/GTS), and look-alike names that are a different car (Riley 1.5 vs carsales' RMA 1.5 Litre, Mini Cooper classic vs modern).
 - **Not on carsales at all:** about 480 models, mostly US-only or rare makes (Acura, AMC, Saturn, Scion, Shelby, Duesenberg, etc.).
 - **Checked:** 5 random new trims matched live carsales. All 54,533 trim-years resolve.
+
+## v3.49: years carsales lists with no power figure
+Carsales lists about 2,000 classic variants with structure and price but no power figure. 564 trims (256 model-years) are now filled:
+
+- **Same engine, nearest year (697 variants):** power and torque are copied from carsales' own entry for the same model and engine (same capacity, cylinders, fuel and induction) within 4 years. The donor page is named in `src`. Examples: Escort 1971–89, Beetle, Celica, Express, HiAce 1985–86, F-series trucks.
+- **Published figures (162 variants):**
+
+| Model | Years | Figures | Source |
+|---|---|---|---|
+| Range Rover 3.5 V8 carb | 1971–86 | 93 kW / 258 Nm | carsales 1987 Range Rover, Goodwood buyer's guide |
+| Range Rover 3.5 V8 EFI | 1986–89 | 110 kW / 255 Nm | GoAuto (AU unleaded EFI) |
+| LandCruiser FJ25/40/45 3.9 F | 1959–69 | 93 kW / 289 Nm | Toyota history (125 PS), Wikipedia |
+| Jackaroo 2.0 petrol / 2.2 diesel / 2.2 TD / 2.3 / 2.6 / 2.8 TD | 1981–89 | 65/140, 45/130, 55/170, 81/184, 88/195, 74/225 | carsales editorial, GoAuto, CarsGuide |
+| HB Torana 1159cc / Series 70 / Brabham | 1967–68 | 42 kW / 90 Nm, 51 kW, 59 kW | GoAuto, uniquecarsandparts |
+| HDT VK Retro (VE, L98) | 2007–11 | ~350 kW / ~610 Nm | australiancar.reviews estimate, Shannons; shown with "~" |
+
+- **App:** power now shows a "~" when it is an estimate (only the HDT VK Retro uses this so far).
+- **Engine labels:** flat engines (911, Boxster, Beetle, early Transporter, Subaru) now show "H" instead of "I". Carsales calls them "Horizontal", and the importer didn't know that word.
+- **Still unfilled:** about 1,200 classic variants with no same-engine carsales entry nearby and no published figure found yet (mostly US trucks, the early HiAce, Crown, Rodeo and pre-war cars).

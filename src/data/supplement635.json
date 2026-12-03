@@ -1,0 +1,37 @@
+{
+  "make": "Studebaker",
+  "source": "carsales.com.au structure/prices; power/torque from the same engine's nearest-year carsales entry or the sources named in src (2026-12)",
+  "specs": {
+    "Studebaker|Hawk|1965|Coupe": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 9.9,
+      "topSpeed": 190,
+      "engine": "4.7L V8 Petrol",
+      "displacement": 4736,
+      "cylinders": 8,
+      "aspiration": "NA",
+      "power": 157,
+      "torque": 300,
+      "fc": 17.9,
+      "fh": 9.9,
+      "fx": 14.3,
+      "weight": 1320,
+      "price": "$4,900",
+      "body": "Coupe",
+      "src": "/research/studebaker/hawk/1965/no-badge/a8cda334-1cc5-495d-a1f3-89a534978385 (power/torque: carsales /research/studebaker/hawk/1961/no-badge/202f90ea-d91c-4193-9cc7-de7b89b1420b (same engine, nearest year))",
+      "est": [
+        "weight",
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~17.5 sec"
+    }
+  }
+}

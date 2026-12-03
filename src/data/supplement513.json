@@ -1652,7 +1652,7 @@
       "transmission": "4-speed manual",
       "seats": 4,
       "cargo": null,
-      "acceleration": 25.5,
+      "acceleration": null,
       "topSpeed": 110,
       "fuelTank": 31,
       "engine": "0.8L I4 Petrol",
@@ -1667,7 +1667,6 @@
       "weight": 615,
       "body": "Sedan",
       "src": "/research/fiat/600/1969/d/54456e6d-0b9f-4041-b94c-0a0bef7eef05",
-      "quarterMile": "~24.8 sec",
       "est": [
         "topSpeed",
         "fx",

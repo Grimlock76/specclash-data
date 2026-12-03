@@ -142,7 +142,7 @@ function normalizeSpec(spec, make = '', model = '', trim = '') {
     di: isEV ? (spec.battery || '—') : disp,
     cy: isEV ? 'Electric' : (spec.cylinders ? String(spec.cylinders) : '—'),
     aspiration: isEV ? 'Electric' : (spec.aspiration || '—'),
-    hp: spec.power ? spec.power + ' kW / ' + Math.round(spec.power * 1.34102) + ' hp' : '—',
+    hp: spec.power ? est('power') + spec.power + ' kW / ' + est('power') + Math.round(spec.power * 1.34102) + ' hp' : '—',
     tq: spec.torque ? est('torque') + spec.torque + ' Nm' : '—',
     tx: spec.transmission || '—',
     dr,

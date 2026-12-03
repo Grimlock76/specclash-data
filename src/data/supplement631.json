@@ -1,0 +1,66 @@
+{
+  "make": "Morris",
+  "source": "carsales.com.au structure/prices; power/torque from the same engine's nearest-year carsales entry or the sources named in src (2026-12)",
+  "specs": {
+    "Morris|Oxford|1952|MO": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "4-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 22.2,
+      "topSpeed": 125,
+      "engine": "1.5L I4 Petrol",
+      "displacement": 1476,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 37,
+      "torque": 105,
+      "fc": 12.1,
+      "fh": 6.8,
+      "fx": 9.7,
+      "weight": 960,
+      "body": "Sedan",
+      "src": "/research/morris/oxford/1952/no-badge/088de849-2619-4563-88ca-f402e8bb4d04 (power/torque: carsales /research/morris/oxford/1956/no-badge/8e1b95e2-0569-4722-a161-a299fe11d90a (same engine, nearest year))",
+      "est": [
+        "weight",
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~23.4 sec"
+    },
+    "Morris|Oxford|1953|MO": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "4-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 22.2,
+      "topSpeed": 125,
+      "engine": "1.5L I4 Petrol",
+      "displacement": 1476,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 37,
+      "torque": 105,
+      "fc": 12.1,
+      "fh": 6.8,
+      "fx": 9.7,
+      "weight": 960,
+      "body": "Sedan",
+      "src": "/research/morris/oxford/1953/no-badge/05d3e36c-95c3-49f3-833b-ad466d8f388d (power/torque: carsales /research/morris/oxford/1956/no-badge/8e1b95e2-0569-4722-a161-a299fe11d90a (same engine, nearest year))",
+      "est": [
+        "weight",
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~23.4 sec"
+    }
+  }
+}

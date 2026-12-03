@@ -1,0 +1,36 @@
+{
+  "make": "Audi",
+  "source": "carsales.com.au structure/prices; power/torque from the same engine's nearest-year carsales entry or the sources named in src (2026-12)",
+  "specs": {
+    "Audi|S6|1999|C5": {
+      "fuelType": "premium unleaded",
+      "drivetrain": "4WD",
+      "transmission": "4-speed automatic",
+      "seats": 5,
+      "cargo": 530,
+      "acceleration": 9,
+      "topSpeed": 215,
+      "engine": "2.2L I5 Turbo Petrol",
+      "displacement": 2226,
+      "cylinders": 5,
+      "aspiration": "Turbo",
+      "power": 169,
+      "torque": 326,
+      "fc": 16.1,
+      "fh": 9,
+      "fx": 12.9,
+      "weight": 1785,
+      "body": "Sedan",
+      "src": "/research/audi/s6/1999/no-badge/a55ce8e9-bd65-48aa-be87-86c658ff30fc (power/torque: carsales /research/audi/s6/1995/no-badge/c7494814-aa2e-4e60-b581-20cee4ef39b3 (same engine, nearest year))",
+      "est": [
+        "weight",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh",
+        "cargo"
+      ],
+      "quarterMile": "~16.9 sec"
+    }
+  }
+}

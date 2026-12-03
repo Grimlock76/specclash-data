@@ -1,0 +1,88 @@
+{
+  "make": "Chevrolet",
+  "source": "carsales.com.au structure/prices; power/torque from the same engine's nearest-year carsales entry or the sources named in src (2026-12)",
+  "specs": {
+    "Chevrolet|Silverado|1989|1500": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "4-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": null,
+      "topSpeed": null,
+      "engine": "5.7L V8 Petrol (Vortec)",
+      "displacement": 5700,
+      "cylinders": 8,
+      "aspiration": "NA",
+      "power": 157,
+      "torque": 300,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": null,
+      "body": null,
+      "src": "/research/chevrolet/silverado/1989/1500/f105a21f-a1d7-4941-a194-3101d66fbf17 (power/torque: carsales /research/chevrolet/silverado/1988/no-badge/234e3484-94b7-4062-85f4-eca2db8d6d9a (same engine, nearest year))",
+      "est": [
+        "torque"
+      ]
+    },
+    "Chevrolet|Blazer|1992|SUV": {
+      "fuelType": "petrol",
+      "drivetrain": "4WD",
+      "transmission": "4-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 9.9,
+      "topSpeed": 180,
+      "engine": "5.7L V8 Petrol (L05)",
+      "displacement": 5735,
+      "cylinders": 8,
+      "aspiration": "NA",
+      "power": 156,
+      "torque": 407,
+      "fc": 17,
+      "fh": 9.4,
+      "fx": 13.6,
+      "weight": 2045,
+      "body": "SUV",
+      "src": "/research/chevrolet/blazer/1992/no-badge/05d59373-0a0c-4599-b501-e6e1189f62fc (power/torque: carsales /research/chevrolet/blazer/1989/no-badge/f930cc1e-094d-4a5a-acf3-bdcd7c786ffe (same engine, nearest year))",
+      "est": [
+        "weight",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~17.5 sec"
+    },
+    "Chevrolet|Suburban|1990|V2500": {
+      "fuelType": "petrol",
+      "drivetrain": "4WD",
+      "transmission": "4-speed automatic",
+      "seats": 8,
+      "cargo": null,
+      "acceleration": 11.1,
+      "topSpeed": 180,
+      "engine": "5.7L V8 Petrol",
+      "displacement": 5737,
+      "cylinders": 8,
+      "aspiration": "NA",
+      "power": 157,
+      "torque": 407,
+      "fc": 23.8,
+      "fh": 13.1,
+      "fx": 19,
+      "weight": 2430,
+      "body": "SUV",
+      "src": "/research/chevrolet/suburban/1990/v2500/a7ec7f38-fc8d-4042-b82d-1c277ca501c6 (power/torque: carsales /research/chevrolet/suburban/1992/1500/c7103b59-9155-498b-8762-3689ce725575 (same engine, nearest year))",
+      "est": [
+        "weight",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~18.2 sec"
+    }
+  }
+}
