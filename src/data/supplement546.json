@@ -1,0 +1,37 @@
+{
+  "make": "Chrysler",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Chrysler|Sebring|2011|JS Limited": {
+      "fuelType": "petrol",
+      "drivetrain": "FWD",
+      "transmission": "6-speed automatic",
+      "seats": 4,
+      "cargo": 360,
+      "acceleration": 10.3,
+      "topSpeed": 170,
+      "towing": 1000,
+      "fuelTank": 64,
+      "engine": "2.7L V6 Petrol",
+      "displacement": 2736,
+      "cylinders": 6,
+      "aspiration": "NA",
+      "power": 137,
+      "torque": 256,
+      "fc": 15.2,
+      "fh": 7.7,
+      "fx": 10.5,
+      "weight": 1865,
+      "price": "$36,000",
+      "body": "Convertible",
+      "src": "/research/chrysler/sebring/2011/limited/d3510819-4689-4ad5-8a66-9ebedf537d03",
+      "payload": 310,
+      "accelClaimed": true,
+      "quarterMile": "~17.7 sec",
+      "est": [
+        "topSpeed",
+        "cargo"
+      ]
+    }
+  }
+}

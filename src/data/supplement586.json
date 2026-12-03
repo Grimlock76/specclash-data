@@ -1,0 +1,54 @@
+{
+  "make": "Morris",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Morris|Oxford|1923|Convertible": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 4,
+      "cargo": null,
+      "acceleration": null,
+      "topSpeed": null,
+      "engine": "1.5L I4 Petrol",
+      "displacement": 1548,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 19,
+      "torque": 35,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": null,
+      "body": "Convertible",
+      "src": "/research/morris/oxford/1923/no-badge/04ba5622-7eff-4fcc-93a1-6c04ab47cf23",
+      "est": [
+        "torque"
+      ]
+    },
+    "Morris|Oxford|1925|Convertible": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 4,
+      "cargo": null,
+      "acceleration": null,
+      "topSpeed": null,
+      "engine": "1.5L I4 Petrol",
+      "displacement": 1548,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 19,
+      "torque": 35,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": null,
+      "body": "Convertible",
+      "src": "/research/morris/oxford/1925/no-badge/63dcc30b-8745-4bf3-b579-76f10e9116bc",
+      "est": [
+        "torque"
+      ]
+    }
+  }
+}

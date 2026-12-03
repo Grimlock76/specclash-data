@@ -1,0 +1,61 @@
+{
+  "make": "Hudson",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Hudson|Super Six|1927|Convertible": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": null,
+      "topSpeed": null,
+      "engine": "4.3L I6 Petrol",
+      "displacement": 4287,
+      "cylinders": 6,
+      "aspiration": "NA",
+      "power": 90,
+      "torque": 170,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": null,
+      "body": "Convertible",
+      "src": "/research/hudson/super-six/1927/no-badge/ac9eb959-9d0a-4957-9695-53e6f1ec0f4d",
+      "est": [
+        "torque"
+      ]
+    },
+    "Hudson|Super Six|1946|Sedan": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 19.3,
+      "topSpeed": 150,
+      "fuelTank": 62,
+      "engine": "3.5L I6 Petrol",
+      "displacement": 3475,
+      "cylinders": 6,
+      "aspiration": "NA",
+      "power": 76,
+      "torque": 145,
+      "fc": 17.5,
+      "fh": 9.7,
+      "fx": 14,
+      "weight": 1590,
+      "body": "Sedan",
+      "src": "/research/hudson/super-six/1946/no-badge/09dfa04a-d147-4425-872b-c62849dcb940",
+      "est": [
+        "weight",
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~22.2 sec"
+    }
+  }
+}

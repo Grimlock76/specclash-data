@@ -1,0 +1,36 @@
+{
+  "make": "Singer",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Singer|Gazelle|1966|Sedan": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 16.8,
+      "topSpeed": 145,
+      "engine": "1.7L I4 Petrol",
+      "displacement": 1725,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 63,
+      "torque": 120,
+      "fc": 13.1,
+      "fh": 7.3,
+      "fx": 10.5,
+      "weight": 990,
+      "body": "Sedan",
+      "src": "/research/singer/gazelle/1966/no-badge/afcd86ae-1ed9-403c-af60-48a9ff49a34e",
+      "est": [
+        "weight",
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~21.1 sec"
+    }
+  }
+}

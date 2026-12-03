@@ -172,4 +172,13 @@ Re-ran the gap check model by model: every catalogue model was compared with the
 - **Fixes:** a few entries where carsales has city and highway fuel swapped were corrected, and impossible 0-100 estimates were removed for 10–13 kW Fiat 500s that can't reach 100 km/h.
 - **Checked:** 10 random new trims re-read from the live carsales pages, and all 10 matched on power, torque and weight. All 52,871 trim-years resolve.
 
-**Still to do:** the remaining 278 smaller year gaps (about 725 model-years).
+
+## v3.47: the remaining year gaps
+The other 278 models from the year-gap check.
+
+- **Added:** 1,417 trims from carsales, for example Skoda Superb/Octavia, Panamera, Juke, XV, Concerto, plus pre-war Morris, Hillman and Wolseley years.
+- **Not added on purpose:** years already listed under their own model names: Rapide S, DB7 Vantage, Ghost (2nd Gen), Evora 400, Exige S1/S2, Saab 900 NG and California T.
+- **Fixes:** one carsales kerb weight of 9 kg (2014 Ranger PX Wildtrak 2.2 RWD) was replaced with a "~" estimate.
+- **Checked:** 8 random new trims re-read from the live carsales pages, and all 8 matched. All 54,288 trim-years resolve.
+
+**What's left:** model-years carsales lists but publishes no power figure for, and models whose carsales name doesn't match ours (about 740 of the 1,854 models aren't on carsales under the same name).

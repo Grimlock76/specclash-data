@@ -1,0 +1,36 @@
+{
+  "make": "Lancia",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Lancia|Delta|1994|HF Integrale Evoluzione II": {
+      "fuelType": "petrol",
+      "drivetrain": "4WD",
+      "transmission": "5-speed manual",
+      "seats": 5,
+      "cargo": 270,
+      "acceleration": 5.1,
+      "topSpeed": 230,
+      "fuelTank": 57,
+      "engine": "2.0L I4 Turbo Petrol (831E5.046)",
+      "displacement": 1995,
+      "cylinders": 4,
+      "aspiration": "Turbo",
+      "power": 155,
+      "torque": 308,
+      "fc": 14.9,
+      "fh": 8.2,
+      "fx": 11.9,
+      "weight": 1340,
+      "body": null,
+      "src": "/research/lancia/delta/1994/hf-integrale-evoluzione-ii/d8cdb310-7166-4eb6-9767-4b1200d09cdf",
+      "quarterMile": "~13.4 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh",
+        "cargo"
+      ]
+    }
+  }
+}

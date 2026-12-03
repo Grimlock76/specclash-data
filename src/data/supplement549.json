@@ -1,0 +1,36 @@
+{
+  "make": "De Tomaso",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "De Tomaso|Pantera|1970|Coupe": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "5-speed manual",
+      "seats": 2,
+      "cargo": null,
+      "acceleration": 5.5,
+      "topSpeed": 255,
+      "engine": "5.8L V8 Petrol",
+      "displacement": 5763,
+      "cylinders": 8,
+      "aspiration": "NA",
+      "power": 246,
+      "torque": 470,
+      "fc": 24.6,
+      "fh": 13.7,
+      "fx": 19.7,
+      "weight": 1417,
+      "body": "Coupe",
+      "src": "/research/de-tomaso/pantera/1970/no-badge/575114d5-571a-492d-84a7-2c98f363ff7c",
+      "accelClaimed": true,
+      "est": [
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~13.8 sec"
+    }
+  }
+}

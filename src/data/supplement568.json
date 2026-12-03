@@ -1,0 +1,35 @@
+{
+  "make": "Jensen",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Jensen|Interceptor|1952|Convertible": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "4-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 13.3,
+      "topSpeed": 160,
+      "fuelTank": 57,
+      "engine": "4.0L I6 Petrol",
+      "displacement": 3993,
+      "cylinders": 6,
+      "aspiration": "NA",
+      "power": 97,
+      "torque": 287,
+      "fc": 22,
+      "fh": 12.2,
+      "fx": 17.6,
+      "weight": 1499,
+      "body": "Convertible",
+      "src": "/research/jensen/interceptor/1952/no-badge/f26b6b53-e844-4f3d-92cb-3bbb29b345f9",
+      "quarterMile": "~19.5 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ]
+    }
+  }
+}

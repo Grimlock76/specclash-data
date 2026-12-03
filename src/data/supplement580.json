@@ -1,0 +1,63 @@
+{
+  "make": "McLaren",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "McLaren|Senna|2020|GTR": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "7-speed dual-clutch",
+      "seats": 2,
+      "cargo": null,
+      "acceleration": 2.8,
+      "topSpeed": 340,
+      "engine": "4.0L V8 Twin-Turbo Petrol (M840TR)",
+      "displacement": 3994,
+      "cylinders": 8,
+      "aspiration": "Twin-Turbo",
+      "power": 607,
+      "torque": 800,
+      "fc": 16.9,
+      "fh": 9.3,
+      "fx": 13.5,
+      "weight": 1200,
+      "body": "Coupe",
+      "src": "/research/mclaren/senna/2020/gtr/978f0247-cb0d-4158-afce-465b3360194f",
+      "est": [
+        "weight",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~10.8 sec"
+    },
+    "McLaren|GTS|2024|MA3": {
+      "fuelType": "premium unleaded",
+      "drivetrain": null,
+      "transmission": "7-speed dual-clutch",
+      "seats": 2,
+      "cargo": null,
+      "acceleration": 3.2,
+      "topSpeed": 320,
+      "towing": 0,
+      "fuelTank": 72,
+      "engine": "4.0L V8 Twin-Turbo Petrol (M840TE)",
+      "displacement": 3994,
+      "cylinders": 8,
+      "aspiration": "Twin-Turbo",
+      "power": 467,
+      "torque": 630,
+      "fc": 14.6,
+      "fh": 8.7,
+      "fx": 10.8,
+      "weight": 1525,
+      "body": "Coupe",
+      "src": "/research/mclaren/gts/2024/no-badge/60d6e10d-ced5-45d2-8dec-cf725b6a7b48",
+      "accelClaimed": true,
+      "quarterMile": "~11.3 sec",
+      "est": [
+        "topSpeed"
+      ]
+    }
+  }
+}

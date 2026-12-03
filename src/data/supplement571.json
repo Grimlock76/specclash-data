@@ -1,0 +1,36 @@
+{
+  "make": "Lada",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Lada|1300|1991|Base": {
+      "fuelType": "petrol",
+      "drivetrain": "FWD",
+      "transmission": "5-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 14.6,
+      "topSpeed": 145,
+      "engine": "1.3L I4 Petrol",
+      "displacement": 1288,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 47,
+      "torque": 90,
+      "fc": 9.4,
+      "fh": 5.2,
+      "fx": 7.5,
+      "weight": 926,
+      "price": "$8,990",
+      "body": null,
+      "src": "/research/lada/1300/1991/no-badge/1da0df8a-9856-45e9-8606-14d7e2487740",
+      "est": [
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~20.1 sec"
+    }
+  }
+}

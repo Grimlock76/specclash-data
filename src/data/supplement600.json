@@ -1,0 +1,35 @@
+{
+  "make": "Studebaker",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Studebaker|Commander|1938|State": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "4-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 23.6,
+      "topSpeed": 125,
+      "fuelTank": 68,
+      "engine": "I6 Petrol",
+      "cylinders": 6,
+      "aspiration": "NA",
+      "power": 67,
+      "torque": 130,
+      "fc": 18.4,
+      "fh": 10.2,
+      "fx": 14.7,
+      "weight": 1458,
+      "body": "Sedan",
+      "src": "/research/studebaker/commander/1938/state/a6064722-d82f-4966-a30c-90894d13b239",
+      "est": [
+        "torque",
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ],
+      "quarterMile": "~24.0 sec"
+    }
+  }
+}

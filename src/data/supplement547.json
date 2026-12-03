@@ -1,0 +1,38 @@
+{
+  "make": "Daewoo",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Daewoo|Tacuma|2000|U100": {
+      "fuelType": "petrol",
+      "drivetrain": "FWD",
+      "transmission": "5-speed manual / 4-speed automatic",
+      "seats": 5,
+      "cargo": 680,
+      "acceleration": 10.8,
+      "topSpeed": 185,
+      "towing": 1200,
+      "fuelTank": 60,
+      "engine": "2.0L I4 Petrol (T20SED)",
+      "displacement": 1998,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 94,
+      "torque": 183,
+      "fc": 9.5,
+      "fh": 6,
+      "fx": 7.9,
+      "weight": 1312,
+      "price": "$23,990",
+      "body": "Wagon",
+      "src": "/research/daewoo/tacuma/2000/no-badge/df34639a-5c43-439e-9185-2813aa1b9f67",
+      "payload": 500,
+      "accelClaimed": true,
+      "quarterMile": "~18.0 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "cargo"
+      ]
+    }
+  }
+}

@@ -1415,6 +1415,10 @@
       ]
     },
     "Tonale": {
+      "2022": [
+        "Ti",
+        "Veloce"
+      ],
       "2023": [
         "PHEV",
         "Sprint",
@@ -2825,6 +2829,11 @@
         "V12 AMR",
         "V8",
         "V8 Volante"
+      ],
+      "2023": [
+        "Convertible",
+        "Coupe 4.0 T",
+        "Coupe 5.2 T"
       ]
     },
     "DB12": {
@@ -2910,6 +2919,12 @@
       ]
     },
     "Vantage": {
+      "1984": [
+        "Coupe"
+      ],
+      "1994": [
+        "Coupe"
+      ],
       "2018": [
         "AMR",
         "Standard",
@@ -3028,6 +3043,18 @@
         "S",
         "Standard",
         "Volante"
+      ],
+      "2024": [
+        "Coupe"
+      ],
+      "2025": [
+        "60th Anniversary Edition",
+        "Convertible",
+        "Coupe"
+      ],
+      "2026": [
+        "Convertible",
+        "Coupe"
       ]
     },
     "DBS": {
@@ -3288,6 +3315,13 @@
       ],
       "1990": [
         "90 quattro"
+      ],
+      "1991": [
+        "Sedan",
+        "Sport"
+      ],
+      "1992": [
+        "Sport"
       ]
     },
     "100": {
@@ -3996,6 +4030,13 @@
       "2014": [
         "2.0 TFSI quattro"
       ],
+      "2015": [
+        "8U TDI",
+        "8U TDI Sport",
+        "8U TFSI 1.4 T FWD",
+        "8U TFSI 2.0 T 4x4",
+        "8U TFSI Sport"
+      ],
       "2016": [
         "2.0 TFSI quattro"
       ],
@@ -4005,6 +4046,11 @@
       "2018": [
         "35 TFSI",
         "40 TFSI quattro"
+      ],
+      "2019": [
+        "F3 35 TFSI",
+        "F3 35 TFSI Launch Edition",
+        "F3 35 TFSI S line"
       ],
       "2020": [
         "35 TFSI"
@@ -4063,6 +4109,17 @@
       ],
       "2017": [
         "3.0 TDI quattro"
+      ],
+      "2018": [
+        "FY 45 TFSI design",
+        "FY 45 TFSI sport",
+        "FY 45 TFSI sport Black Edition",
+        "FY 50 TDI sport",
+        "FY 50 TDI sport Black Edition",
+        "FY TDI design",
+        "FY TDI sport 2.0 TD",
+        "FY TDI sport 3.0 TD",
+        "FY TFSI sport"
       ],
       "2019": [
         "40 TFSI quattro",
@@ -4178,6 +4235,12 @@
       ],
       "2020": [
         "45 TFSI quattro"
+      ],
+      "2021": [
+        "4M 45 TDI",
+        "4M 50 TDI",
+        "4M 50 TDI S line",
+        "4M 55 TFSI S line"
       ],
       "2022": [
         "55 TFSI quattro"
@@ -4314,6 +4377,12 @@
       "2008": [
         "3.2 FSI quattro"
       ],
+      "2009": [
+        "8T 2.0 T 4x4",
+        "8T 2.0 T FWD",
+        "8T 2.0 TD FWD",
+        "8T 3.0 TD 4x4"
+      ],
       "2010": [
         "2.0 TFSI quattro"
       ],
@@ -4341,12 +4410,22 @@
         "2.0 TFSI",
         "45 TFSI quattro"
       ],
+      "2018": [
+        "F5 40 TFSI sport",
+        "F5 45 TFSI sport",
+        "F5 sport 2.0 T",
+        "F5 sport 2.0 TD"
+      ],
       "2019": [
         "2.0 TFSI",
         "45 TFSI quattro"
       ],
       "2020": [
         "45 TFSI quattro"
+      ],
+      "2021": [
+        "F5 40 TFSI S line",
+        "F5 45 TFSI S line"
       ],
       "2022": [
         "45 TFSI quattro"
@@ -4383,6 +4462,13 @@
       "2013": [
         "3.0 TFSI quattro"
       ],
+      "2014": [
+        "4G 3.0 S/C",
+        "4G 3.0 TD",
+        "4G Bi-Turbo",
+        "4G Bi-Turbo S line",
+        "4G S Line"
+      ],
       "2015": [
         "3.0 TFSI quattro"
       ],
@@ -4396,6 +4482,10 @@
       ],
       "2018": [
         "55 TFSI quattro"
+      ],
+      "2019": [
+        "4K 45 TFSI",
+        "4K 55 TFSI"
       ],
       "2020": [
         "55 TFSI quattro"
@@ -4628,6 +4718,9 @@
       ]
     },
     "Q8": {
+      "2018": [
+        "F1 55 TFSI"
+      ],
       "2019": [
         "50 TDI quattro",
         "55 TFSI quattro"
@@ -4969,11 +5062,29 @@
       ]
     },
     "Quattro": {
+      "1981": [
+        "Coupe"
+      ],
       "1982": [
         "Quattro"
       ],
+      "1983": [
+        "Coupe"
+      ],
+      "1984": [
+        "Coupe"
+      ],
       "1985": [
         "Quattro"
+      ],
+      "1986": [
+        "Coupe"
+      ],
+      "1987": [
+        "Coupe"
+      ],
+      "1988": [
+        "Coupe"
       ],
       "1989": [
         "Quattro 20V"
@@ -4983,22 +5094,48 @@
       "1993": [
         "Cabriolet 2.3"
       ],
+      "1994": [
+        "Convertible"
+      ],
       "1995": [
         "Cabriolet 2.6"
       ],
+      "1996": [
+        "Convertible"
+      ],
+      "1997": [
+        "Convertible 2.6",
+        "Convertible 2.8"
+      ],
       "1998": [
         "Cabriolet 2.8"
+      ],
+      "1999": [
+        "Convertible",
+        "SE"
       ],
       "2000": [
         "Cabriolet 2.8"
       ]
     },
     "S2": {
+      "1991": [
+        "Sedan"
+      ],
       "1992": [
         "S2 Coupe"
       ],
+      "1993": [
+        "Sedan"
+      ],
       "1994": [
         "S2 Avant"
+      ],
+      "1995": [
+        "Sedan"
+      ],
+      "1996": [
+        "Sedan"
       ]
     },
     "RS2 Avant": {
@@ -5016,6 +5153,9 @@
       "2002": [
         "1.4"
       ],
+      "2003": [
+        "Base"
+      ],
       "2004": [
         "1.4 TDI"
       ]
@@ -5024,11 +5164,20 @@
       "1989": [
         "V8 quattro 3.6"
       ],
+      "1990": [
+        "Sedan"
+      ],
       "1991": [
         "V8 quattro 4.2"
       ],
+      "1992": [
+        "Sedan"
+      ],
       "1993": [
         "V8 quattro 4.2"
+      ],
+      "1994": [
+        "Sedan"
       ]
     },
     "S3": {
@@ -5117,11 +5266,30 @@
       "2011": [
         "RS3"
       ],
+      "2015": [
+        "8V"
+      ],
+      "2016": [
+        "8V"
+      ],
       "2017": [
         "RS3"
       ],
+      "2018": [
+        "8V"
+      ],
+      "2020": [
+        "8V",
+        "8V Carbon Edition"
+      ],
+      "2021": [
+        "GY"
+      ],
       "2022": [
         "RS3"
+      ],
+      "2023": [
+        "GY"
       ],
       "2024": [
         "RS3"
@@ -5538,6 +5706,15 @@
       "2012": [
         "S7"
       ],
+      "2013": [
+        "4G"
+      ],
+      "2014": [
+        "4G"
+      ],
+      "2015": [
+        "4G"
+      ],
       "2016": [
         "S7"
       ],
@@ -5573,11 +5750,27 @@
       ]
     },
     "RS7": {
+      "2013": [
+        "4G"
+      ],
       "2014": [
         "RS7"
       ],
+      "2015": [
+        "4G",
+        "4G performance"
+      ],
+      "2016": [
+        "4G performance"
+      ],
+      "2017": [
+        "4G performance"
+      ],
       "2020": [
         "RS7"
+      ],
+      "2021": [
+        "4K"
       ],
       "2022": [
         "RS7"
@@ -5676,8 +5869,21 @@
       "2011": [
         "RS Q3"
       ],
+      "2014": [
+        "8U"
+      ],
       "2015": [
         "RS Q3"
+      ],
+      "2016": [
+        "8U",
+        "8U performance"
+      ],
+      "2017": [
+        "8U performance"
+      ],
+      "2018": [
+        "8U performance"
       ],
       "2019": [
         "RS Q3"
@@ -5713,6 +5919,11 @@
       ],
       "2015": [
         "SQ5"
+      ],
+      "2016": [
+        "8R TDI",
+        "8R TFSI",
+        "8R plus TDI"
       ],
       "2017": [
         "SQ5"
@@ -5756,8 +5967,17 @@
       "2018": [
         "SQ7"
       ],
+      "2019": [
+        "4M TDI",
+        "4M TDI Black Edition",
+        "4M TDI Special Edition"
+      ],
       "2020": [
         "SQ7"
+      ],
+      "2021": [
+        "4M TDI",
+        "4M TFSI"
       ],
       "2022": [
         "SQ7"
@@ -5776,6 +5996,9 @@
       ]
     },
     "SQ8": {
+      "2019": [
+        "F1 TDI"
+      ],
       "2020": [
         "SQ8"
       ],
@@ -6089,6 +6312,15 @@
       ]
     },
     "A40": {
+      "1947": [
+        "Ute"
+      ],
+      "1954": [
+        "Ute"
+      ],
+      "1956": [
+        "Hilite"
+      ],
       "1958": [
         "Farina"
       ],
@@ -6940,6 +7172,16 @@
       ],
       "2003": [
         "Standard"
+      ],
+      "2007": [
+        "Convertible"
+      ],
+      "2008": [
+        "Convertible"
+      ],
+      "2009": [
+        "Convertible",
+        "T"
       ]
     },
     "Arnage": {
@@ -7399,6 +7641,9 @@
       ]
     },
     "8 Litre": {
+      "1929": [
+        "Tourer Vanden Plas"
+      ],
       "1930": [
         "Limousine"
       ],
@@ -7580,6 +7825,9 @@
       ]
     },
     "2 Series": {
+      "2013": [
+        "F22 220d Sport Line"
+      ],
       "2014": [
         "218i Coupe",
         "220i Coupe",
@@ -8888,6 +9136,53 @@
         "3.0si Roadster",
         "M Roadster"
       ],
+      "2010": [
+        "E89 sDrive23i",
+        "E89 sDrive30i",
+        "E89 sDrive35i",
+        "E89 sDrive35is"
+      ],
+      "2011": [
+        "E89 sDrive20i",
+        "E89 sDrive23i",
+        "E89 sDrive28i",
+        "E89 sDrive30i",
+        "E89 sDrive35i",
+        "E89 sDrive35is"
+      ],
+      "2012": [
+        "E89 sDrive20i",
+        "E89 sDrive28i",
+        "E89 sDrive35i",
+        "E89 sDrive35is"
+      ],
+      "2013": [
+        "E89 LCI sDrive20i",
+        "E89 LCI sDrive28i",
+        "E89 LCI sDrive35is",
+        "E89 sDrive20i",
+        "E89 sDrive28i",
+        "E89 sDrive35is"
+      ],
+      "2014": [
+        "E89 LCI sDrive20i",
+        "E89 LCI sDrive28i",
+        "E89 LCI sDrive35is"
+      ],
+      "2015": [
+        "E89 LCI sDrive20i",
+        "E89 LCI sDrive20i Edition Design Pure Traction",
+        "E89 LCI sDrive20i Edition M Sport",
+        "E89 LCI sDrive28i",
+        "E89 LCI sDrive35is"
+      ],
+      "2016": [
+        "E89 LCI sDrive20i",
+        "E89 LCI sDrive20i Edition Design Pure Traction",
+        "E89 LCI sDrive20i Edition M Sport",
+        "E89 LCI sDrive28i",
+        "E89 LCI sDrive35is"
+      ],
       "2018": [
         "M40i",
         "sDrive20i",
@@ -9394,6 +9689,10 @@
       ]
     },
     "X2": {
+      "2017": [
+        "F39 sDrive20i M Sport",
+        "F39 sDrive20i M Sport X"
+      ],
       "2018": [
         "M35i",
         "sDrive18i",
@@ -9606,6 +9905,10 @@
       ]
     },
     "X7": {
+      "2018": [
+        "G07 M50d",
+        "G07 xDrive30d"
+      ],
       "2019": [
         "M50i",
         "xDrive30d",
@@ -10312,6 +10615,9 @@
       ]
     },
     "XM": {
+      "2022": [
+        "G09"
+      ],
       "2023": [
         "XM",
         "XM Label Gold",
@@ -12028,6 +12334,21 @@
       ]
     },
     "Century": {
+      "1954": [
+        "Coupe"
+      ],
+      "1955": [
+        "Coupe"
+      ],
+      "1956": [
+        "60 Series Model 63",
+        "60 Series Model 66C",
+        "60 Series Model 66R",
+        "60 Series Model 69"
+      ],
+      "1957": [
+        "60 Series Model 66R"
+      ],
       "1973": [
         "Standard",
         "Custom",
@@ -14535,6 +14856,9 @@
       ]
     },
     "Bel Air": {
+      "1951": [
+        "Deluxe"
+      ],
       "1953": [
         "Base"
       ],
@@ -14992,6 +15316,11 @@
         "RS",
         "SS",
         "Z28"
+      ],
+      "2009": [
+        "Coupe",
+        "SS",
+        "SS RS"
       ],
       "2010": [
         "LS",
@@ -18596,6 +18925,9 @@
         "base",
         "Touring",
         "Limited"
+      ],
+      "2011": [
+        "JS Limited"
       ]
     },
     "Pacifica": {
@@ -21565,6 +21897,9 @@
       ]
     },
     "Tacuma": {
+      "2000": [
+        "U100"
+      ],
       "2001": [
         "CDX",
         "SX"
@@ -21770,6 +22105,15 @@
         "CX",
         "CS",
         "GTti"
+      ],
+      "2003": [
+        "L251RS"
+      ],
+      "2004": [
+        "L251RS"
+      ],
+      "2005": [
+        "L251RS"
       ]
     },
     "Sirion": {
@@ -21979,6 +22323,9 @@
       "1999": [
         "base",
         "SX"
+      ],
+      "2022": [
+        "Premium G HEV"
       ]
     },
     "Feroza": {
@@ -22221,6 +22568,19 @@
         "base",
         "Custom",
         "SR"
+      ],
+      "2017": [
+        "SA 11 Canbus"
+      ],
+      "2019": [
+        "LA800S Canbus G Black Interior Limited",
+        "LA800S Canbus G Make Up Limited SAIII"
+      ],
+      "2020": [
+        "LA800S Canbus X Black Accent Limited"
+      ],
+      "2021": [
+        "LA800S Canbus G SAIII"
       ]
     },
     "YRV": {
@@ -22619,6 +22979,21 @@
       "2023": [
         "Cargo",
         "Truck"
+      ],
+      "2024": [
+        "S500P",
+        "S510P",
+        "S510P Extra",
+        "S510P Jumbo",
+        "S700V Cargo",
+        "S710V Cargo"
+      ],
+      "2025": [
+        "S500P",
+        "S510P",
+        "S510P Delivery Panel Van",
+        "S510P Extra",
+        "S510P Jumbo"
       ]
     },
     "Pyzar": {
@@ -24280,6 +24655,9 @@
       ]
     },
     "Pantera": {
+      "1970": [
+        "Coupe"
+      ],
       "1971": [
         "L"
       ],
@@ -24631,6 +25009,32 @@
   },
   "Dodge": {
     "Challenger": {
+      "1969": [
+        "R/T SE"
+      ],
+      "1970": [
+        "Convertible",
+        "Coupe",
+        "R/T Magnum 6.3",
+        "R/T Magnum 7.2",
+        "SE"
+      ],
+      "1971": [
+        "Coupe 5.2",
+        "Coupe 5.6",
+        "R/T Magnum"
+      ],
+      "1972": [
+        "Coupe"
+      ],
+      "1973": [
+        "Coupe 5.2",
+        "Coupe 5.6"
+      ],
+      "1974": [
+        "Coupe 5.2",
+        "Coupe 5.9"
+      ],
       "2008": [
         "R/T",
         "R/T Scat Pack 392",
@@ -24913,6 +25317,9 @@
       ],
       "1999": [
         "GTS"
+      ],
+      "2000": [
+        "2nd Gen GTS"
       ],
       "2001": [
         "SRT-10"
@@ -26483,6 +26890,9 @@
       ]
     },
     "296 GTB": {
+      "2021": [
+        "F171"
+      ],
       "2022": [
         "GTB"
       ],
@@ -26500,6 +26910,12 @@
       ]
     },
     "296 GTS": {
+      "2021": [
+        "F171"
+      ],
+      "2022": [
+        "F171"
+      ],
       "2023": [
         "GTS"
       ],
@@ -26542,11 +26958,20 @@
       ]
     },
     "812 GTS": {
+      "2020": [
+        "F152M"
+      ],
       "2021": [
         "GTS"
       ],
       "2022": [
         "GTS"
+      ],
+      "2023": [
+        "F152M"
+      ],
+      "2024": [
+        "F152M"
       ]
     },
     "296 Speciale": {
@@ -27045,6 +27470,21 @@
         "1.2",
         "1.4",
         "1.9 JTD"
+      ],
+      "2013": [
+        "Easy",
+        "Lounge",
+        "Pop"
+      ],
+      "2014": [
+        "Easy",
+        "Lounge",
+        "Pop"
+      ],
+      "2015": [
+        "Easy",
+        "Lounge",
+        "Pop"
       ]
     },
     "Grande Punto": {
@@ -32340,10 +32780,30 @@
         "PJ XL",
         "PJ XLT"
       ],
+      "2007": [
+        "PJ XL 2.5 TD RWD",
+        "PJ XL 3.0 TD 4x4",
+        "PJ XL Hi-Rider",
+        "PJ XLT"
+      ],
+      "2008": [
+        "PJ XL 2.5 TD RWD",
+        "PJ XL 3.0 TD 4x4",
+        "PJ XL Hi-Rider",
+        "PJ XLT"
+      ],
       "2009": [
         "PK Wildtrak",
         "PK XL",
         "PK XLT"
+      ],
+      "2010": [
+        "PK Wildtrak",
+        "PK XL 2.5 TD RWD",
+        "PK XL 3.0 TD 4x4",
+        "PK XL Hi-Rider",
+        "PK XLT",
+        "PK XLT Hi-Rider"
       ],
       "2011": [
         "PX Wildtrak",
@@ -32351,12 +32811,36 @@
         "PX XLS",
         "PX XLT"
       ],
+      "2012": [
+        "PX Wildtrak",
+        "PX XL 2.2 TD 4x4",
+        "PX XL 2.2 TD RWD",
+        "PX XL 2.5 RWD",
+        "PX XL 3.2 TD 4x4",
+        "PX XL Hi-Rider",
+        "PX XLT",
+        "PX XLT Hi-Rider"
+      ],
       "2013": [
         "PX FX4",
         "PX Wildtrak",
         "PX XL",
         "PX XLS",
         "PX XLT"
+      ],
+      "2014": [
+        "PX Wildtrak 2.2 TD RWD",
+        "PX Wildtrak 3.2 TD 4x4",
+        "PX XL 2.2 TD 4x4",
+        "PX XL 2.2 TD RWD",
+        "PX XL 2.5 RWD",
+        "PX XL 3.2 TD 4x4",
+        "PX XL Hi-Rider",
+        "PX XL Plus",
+        "PX XLS 2.2 TD",
+        "PX XLS 3.2 TD",
+        "PX XLT",
+        "PX XLT Hi-Rider"
       ],
       "2015": [
         "PX FX4",
@@ -32371,6 +32855,18 @@
         "PX Mk2 XL",
         "PX Mk2 XLS",
         "PX Mk2 XLT"
+      ],
+      "2017": [
+        "PX MkII FX4",
+        "PX MkII Wildtrak",
+        "PX MkII XL 2.2 TD 4x4",
+        "PX MkII XL 2.2 TD RWD",
+        "PX MkII XL 3.2 TD 4x4",
+        "PX MkII XL Hi-Rider",
+        "PX MkII XL Plus",
+        "PX MkII XLS",
+        "PX MkII XLT",
+        "PX MkII XLT Hi-Rider"
       ],
       "2018": [
         "PX Mk3 Raptor",
@@ -32389,6 +32885,25 @@
         "PX Mk3 Wildtrak",
         "PX Mk3 XL",
         "PX Mk3 XLT"
+      ],
+      "2021": [
+        "PX MkIII FX4 2.0 TD",
+        "PX MkIII FX4 3.2 TD",
+        "PX MkIII FX4 Max",
+        "PX MkIII Raptor",
+        "PX MkIII Raptor X",
+        "PX MkIII Sport",
+        "PX MkIII Wildtrak 2.0 TD",
+        "PX MkIII Wildtrak 3.2 TD",
+        "PX MkIII XL 2.0 TD",
+        "PX MkIII XL 2.2 TD",
+        "PX MkIII XL 3.2 TD",
+        "PX MkIII XL Hi-Rider",
+        "PX MkIII XLS",
+        "PX MkIII XLT 2.0 TD",
+        "PX MkIII XLT 3.2 TD",
+        "PX MkIII XLT Hi-Rider 2.0 TD",
+        "PX MkIII XLT Hi-Rider 3.2 TD"
       ],
       "2022": [
         "P703 FX4 Max",
@@ -32597,6 +33112,18 @@
         "TS",
         "TX"
       ],
+      "2006": [
+        "SY Ghia AWD",
+        "SY Ghia RWD",
+        "SY SR AWD",
+        "SY SR RWD",
+        "SY TS AWD",
+        "SY TS RWD",
+        "SY TX AWD",
+        "SY TX RWD",
+        "SY Turbo",
+        "SY Turbo Ghia"
+      ],
       "2007": [
         "SY Ghia",
         "SY SR",
@@ -32604,21 +33131,73 @@
         "SY TX",
         "SY Turbo"
       ],
+      "2008": [
+        "SY Ghia AWD",
+        "SY Ghia RWD",
+        "SY SR AWD",
+        "SY SR RWD",
+        "SY SR2 AWD",
+        "SY SR2 RWD",
+        "SY TS AWD",
+        "SY TS RWD",
+        "SY TX AWD",
+        "SY TX RWD",
+        "SY Turbo",
+        "SY Turbo Ghia"
+      ],
       "2009": [
         "SY Mk2 Ghia",
         "SY Mk2 TS",
         "SY Mk2 TX",
         "SY Mk2 Turbo"
       ],
+      "2010": [
+        "SY MKII Ghia AWD",
+        "SY MKII Ghia RWD",
+        "SY MKII TS AWD",
+        "SY MKII TS Limited Edition AWD",
+        "SY MKII TS Limited Edition RWD",
+        "SY MKII TS RWD",
+        "SY MKII TX AWD",
+        "SY MKII TX RWD",
+        "SY MKII Turbo Ghia"
+      ],
       "2011": [
         "SZ TS",
         "SZ TX",
         "SZ Titanium"
       ],
+      "2012": [
+        "SZ TS 2.7 TD",
+        "SZ TS 4.0",
+        "SZ TX 2.7 TD",
+        "SZ TX 4.0",
+        "SZ TX Limited Edition 2.7 TD",
+        "SZ TX Limited Edition 4.0",
+        "SZ Titanium 2.7 TD",
+        "SZ Titanium 4.0"
+      ],
       "2013": [
         "SZ TS",
         "SZ TX",
         "SZ Titanium"
+      ],
+      "2014": [
+        "SZ MkII TS 2.7 TD AWD",
+        "SZ MkII TS 2.7 TD RWD",
+        "SZ MkII TS 4.0 RWD",
+        "SZ MkII TX 2.7 TD AWD",
+        "SZ MkII TX 2.7 TD RWD",
+        "SZ MkII TX 4.0 RWD",
+        "SZ MkII Titanium 2.7 TD AWD",
+        "SZ MkII Titanium 2.7 TD RWD",
+        "SZ MkII Titanium 4.0 RWD",
+        "SZ TS 2.7 TD",
+        "SZ TS 4.0",
+        "SZ TX 2.7 TD",
+        "SZ TX 4.0",
+        "SZ Titanium 2.7 TD",
+        "SZ Titanium 4.0"
       ],
       "2015": [
         "SZ Mk2 TS",
@@ -33075,6 +33654,12 @@
       ],
       "2012": [
         "F6 E"
+      ],
+      "2013": [
+        "FG MK II"
+      ],
+      "2014": [
+        "FG MK II"
       ]
     }
   },
@@ -33204,6 +33789,14 @@
   },
   "Genesis": {
     "G70": {
+      "2018": [
+        "IK",
+        "IK Sport 2.0 T",
+        "IK Sport 3.3 T",
+        "IK Ultimate 2.0 T",
+        "IK Ultimate 3.3 T",
+        "IK Ultimate Sport"
+      ],
       "2019": [
         "2.0T",
         "2.0T Sport",
@@ -33393,6 +33986,12 @@
       ]
     },
     "GV80": {
+      "2020": [
+        "JX.V1 2.5T",
+        "JX.V1 2.5T AWD",
+        "JX.V1 3.0D AWD",
+        "JX.V1 3.5T AWD"
+      ],
       "2021": [
         "2.5T",
         "2.5T Sport",
@@ -34094,6 +34693,9 @@
       ]
     },
     "Yukon": {
+      "1998": [
+        "SLT"
+      ],
       "2000": [
         "Denali",
         "SLE",
@@ -34238,6 +34840,10 @@
         "SLE",
         "SLT",
         "SLT Diesel"
+      ],
+      "2026": [
+        "T1 Denali",
+        "T1 Denali Signature Black"
       ]
     },
     "Yukon XL": {
@@ -34646,6 +35252,11 @@
       ]
     },
     "Ute": {
+      "2020": [
+        "NPW Cannon",
+        "NPW Cannon-L",
+        "NPW Cannon-X"
+      ],
       "2021": [
         "Cannon-L",
         "Premium",
@@ -34846,6 +35457,23 @@
       "2022": [
         "B03 Lux",
         "B03 Ultra"
+      ],
+      "2023": [
+        "B03 Lux",
+        "B03 Ultra"
+      ],
+      "2024": [
+        "B03 Lux",
+        "B03 Ultra",
+        "B03 Ultra PHEV"
+      ],
+      "2025": [
+        "B03 Ultra",
+        "B03 Ultra PHEV"
+      ],
+      "2026": [
+        "B03 Ultra",
+        "B03 Ultra Hi4 PHEV"
       ]
     },
     "Haval H8": {
@@ -34923,6 +35551,15 @@
   },
   "Hillman": {
     "Minx": {
+      "1932": [
+        "Convertible"
+      ],
+      "1935": [
+        "Sedan"
+      ],
+      "1946": [
+        "Sedan"
+      ],
       "1950": [
         "Series I-IIIA"
       ],
@@ -37533,6 +38170,13 @@
         "HX GTS",
         "HZ GTS"
       ],
+      "1978": [
+        "HZ GTS 4.1",
+        "HZ GTS 5.0"
+      ],
+      "1979": [
+        "HZ GTS"
+      ],
       "2001": [
         "V2 CV8 Coupe"
       ],
@@ -38191,6 +38835,12 @@
         "LC GTR",
         "LC GTR XU-1",
         "LC S",
+        "LC SL"
+      ],
+      "1971": [
+        "LC GTR",
+        "LC S 2.3",
+        "LC S 2.6",
         "LC SL"
       ],
       "1972": [
@@ -38957,6 +39607,10 @@
       "1999": [
         "3-door"
       ],
+      "2000": [
+        "SUV",
+        "Sport"
+      ],
       "2001": [
         "5-door"
       ],
@@ -39217,14 +39871,29 @@
       "1999": [
         "S2000"
       ],
+      "2000": [
+        "Convertible"
+      ],
       "2001": [
         "S2000"
+      ],
+      "2002": [
+        "AP"
+      ],
+      "2003": [
+        "Convertible"
       ],
       "2004": [
         "S2000 AP2"
       ],
+      "2005": [
+        "AP"
+      ],
       "2006": [
         "S2000 AP2"
+      ],
+      "2007": [
+        "AP"
       ],
       "2008": [
         "S2000 AP2",
@@ -39690,6 +40359,18 @@
       ]
     },
     "Insight": {
+      "2001": [
+        "Base"
+      ],
+      "2002": [
+        "Base"
+      ],
+      "2003": [
+        "Base"
+      ],
+      "2004": [
+        "Base"
+      ],
       "2010": [
         "Hybrid"
       ],
@@ -39741,6 +40422,15 @@
       ]
     },
     "Concerto": {
+      "1988": [
+        "Base"
+      ],
+      "1989": [
+        "Base"
+      ],
+      "1990": [
+        "Base"
+      ],
       "1991": [
         "JX"
       ],
@@ -40047,9 +40737,36 @@
       ],
       "2011": [
         "VE II Senator"
+      ],
+      "2012": [
+        "E Series 3 Signature"
+      ],
+      "2013": [
+        "E Series 3 Signature",
+        "GEN-F Signature"
+      ],
+      "2014": [
+        "GEN-F Signature"
+      ],
+      "2015": [
+        "GEN-F SV",
+        "GEN-F Signature",
+        "GEN-F2 Signature"
+      ],
+      "2016": [
+        "GEN-F2 Signature"
+      ],
+      "2017": [
+        "GEN-F2 Signature 30th Anniversary"
       ]
     },
     "Maloo": {
+      "1990": [
+        "VG"
+      ],
+      "1991": [
+        "VG"
+      ],
       "1992": [
         "VP Maloo"
       ],
@@ -40064,6 +40781,9 @@
       ],
       "1996": [
         "VS Maloo"
+      ],
+      "1997": [
+        "VS II"
       ],
       "1998": [
         "VS Maloo"
@@ -40139,6 +40859,9 @@
     "W427": {
       "2008": [
         "VE W427"
+      ],
+      "2009": [
+        "E Series"
       ]
     },
     "W1": {
@@ -40181,6 +40904,23 @@
     "Manta": {
       "1991": [
         "VP Manta"
+      ],
+      "1995": [
+        "VS 185i"
+      ],
+      "1996": [
+        "VS 185i",
+        "VS II 185i"
+      ],
+      "1997": [
+        "VS II 185i",
+        "VT 195i"
+      ],
+      "1998": [
+        "VT 195i"
+      ],
+      "1999": [
+        "VT 195i"
       ]
     },
     "Grange": {
@@ -40254,6 +40994,12 @@
   },
   "Hudson": {
     "Super Six": {
+      "1927": [
+        "Convertible"
+      ],
+      "1946": [
+        "Sedan"
+      ],
       "1948": [
         "Standard",
         "Brougham"
@@ -40748,6 +41494,12 @@
         "Active",
         "Elite",
         "SR"
+      ],
+      "2018": [
+        "RB6 Sport"
+      ],
+      "2019": [
+        "RB6 Sport"
       ]
     },
     "i20": {
@@ -40984,6 +41736,35 @@
       ]
     },
     "Elantra": {
+      "2000": [
+        "XD GL",
+        "XD GLS"
+      ],
+      "2001": [
+        "XD GL",
+        "XD GLS"
+      ],
+      "2002": [
+        "XD GL",
+        "XD GLS"
+      ],
+      "2003": [
+        "XD",
+        "XD Elite",
+        "XD FX",
+        "XD GL",
+        "XD GLS",
+        "XD GLS Elite"
+      ],
+      "2004": [
+        "XD",
+        "XD Elite"
+      ],
+      "2005": [
+        "XD",
+        "XD Elite",
+        "XD FX"
+      ],
       "2006": [
         "SLX",
         "SX"
@@ -41291,9 +42072,31 @@
       "2015": [
         "Active",
         "Active Tourer"
+      ],
+      "2016": [
+        "VF4 Series II Active 1.7 TD",
+        "VF4 Series II Active 2.0",
+        "VF4 Series II Premium 1.7 TD",
+        "VF4 Series II Premium 2.0"
+      ],
+      "2017": [
+        "VF4 Series II Active 1.7 TD",
+        "VF4 Series II Active 2.0",
+        "VF4 Series II Premium 1.7 TD",
+        "VF4 Series II Premium 2.0"
+      ],
+      "2018": [
+        "VF4 Series II Active 1.7 TD",
+        "VF4 Series II Active 2.0",
+        "VF4 Series II Premium 1.7 TD",
+        "VF4 Series II Premium 2.0"
       ]
     },
     "Veloster": {
+      "2011": [
+        "FS",
+        "FS +"
+      ],
       "2012": [
         "SR",
         "SR Turbo"
@@ -41336,6 +42139,34 @@
       ]
     },
     "Coupe": {
+      "1996": [
+        "RD FX",
+        "RD SFX",
+        "RD SX"
+      ],
+      "1997": [
+        "RD FX",
+        "RD SFX",
+        "RD SX"
+      ],
+      "1998": [
+        "RD FX",
+        "RD SFX",
+        "RD SX"
+      ],
+      "1999": [
+        "RD FX",
+        "RD SFX",
+        "RD SX"
+      ],
+      "2000": [
+        "RD FX",
+        "RD SX"
+      ],
+      "2001": [
+        "RD FX",
+        "RD SX"
+      ],
       "2002": [
         "FX",
         "SE V6"
@@ -41415,6 +42246,14 @@
       "2006": [
         "GLX",
         "Standard"
+      ],
+      "2007": [
+        "HP SLX 2.9 TD",
+        "HP SLX 3.5"
+      ],
+      "2008": [
+        "HP SLX 2.9 TD",
+        "HP SLX 3.5"
       ]
     },
     "ix35": {
@@ -41450,6 +42289,43 @@
       ]
     },
     "Tucson": {
+      "2004": [
+        "JM",
+        "JM Elite"
+      ],
+      "2005": [
+        "JM",
+        "JM City",
+        "JM Elite"
+      ],
+      "2006": [
+        "JM",
+        "JM City",
+        "JM Elite"
+      ],
+      "2007": [
+        "JM",
+        "JM City",
+        "JM City Elite",
+        "JM City SX",
+        "JM Elite",
+        "JM SX"
+      ],
+      "2008": [
+        "JM City Elite",
+        "JM City SX",
+        "JM SX"
+      ],
+      "2009": [
+        "JM City Elite",
+        "JM City SX",
+        "JM SX"
+      ],
+      "2010": [
+        "JM City Elite",
+        "JM City SX",
+        "JM SX"
+      ],
       "2015": [
         "Active X",
         "Elite",
@@ -41536,6 +42412,37 @@
       ]
     },
     "Santa Fe": {
+      "2000": [
+        "SM GL",
+        "SM GLS"
+      ],
+      "2001": [
+        "SM GL 2.4",
+        "SM GL 2.7",
+        "SM GLS"
+      ],
+      "2002": [
+        "SM GL 2.4",
+        "SM GL 2.7",
+        "SM GL World Cup 2.4",
+        "SM GL World Cup 2.7",
+        "SM GLS",
+        "SM GLS World Cup"
+      ],
+      "2003": [
+        "SM GL 2.4",
+        "SM GL 2.7",
+        "SM GLS"
+      ],
+      "2004": [
+        "SM",
+        "SM Elite GL",
+        "SM GL",
+        "SM GLS"
+      ],
+      "2005": [
+        "SM"
+      ],
       "2006": [
         "Elite",
         "SX"
@@ -42047,6 +42954,12 @@
       ]
     },
     "Venue": {
+      "2019": [
+        "QX Active",
+        "QX Elite",
+        "QX Go",
+        "QX Launch Edition"
+      ],
       "2020": [
         "Active",
         "Elite",
@@ -42277,6 +43190,20 @@
   },
   "INEOS": {
     "Grenadier": {
+      "2022": [
+        "Station Wagon 3.0 T",
+        "Station Wagon 3.0 TD",
+        "Station Wagon Fieldmaster Edition 3.0 T",
+        "Station Wagon Fieldmaster Edition 3.0 TD",
+        "Station Wagon Trialmaster Edition 3.0 T",
+        "Station Wagon Trialmaster Edition 3.0 TD",
+        "Utility Wagon 3.0 T",
+        "Utility Wagon 3.0 TD",
+        "Utility Wagon Fieldmaster Edition 3.0 T",
+        "Utility Wagon Fieldmaster Edition 3.0 TD",
+        "Utility Wagon Trialmaster Edition 3.0 T",
+        "Utility Wagon Trialmaster Edition 3.0 TD"
+      ],
       "2023": [
         "Fieldmaster Diesel",
         "Fieldmaster Petrol",
@@ -42331,6 +43258,12 @@
   },
   "Infiniti": {
     "G35": {
+      "2003": [
+        "Coupe"
+      ],
+      "2004": [
+        "Coupe"
+      ],
       "2007": [
         "Coupe",
         "Sedan"
@@ -42469,6 +43402,18 @@
       ]
     },
     "Q60": {
+      "2013": [
+        "V36 GT Premium",
+        "V36 S Premium"
+      ],
+      "2014": [
+        "V36 GT Premium",
+        "V36 S Premium"
+      ],
+      "2015": [
+        "V36 GT Premium",
+        "V36 S Premium"
+      ],
       "2016": [
         "2.0t",
         "3.0t",
@@ -42632,6 +43577,9 @@
       ]
     },
     "QX70": {
+      "2011": [
+        "S51 S Premium"
+      ],
       "2013": [
         "S Premium",
         "Standard"
@@ -43512,6 +44460,27 @@
         "P300 R-Sport",
         "S",
         "SV Project 8"
+      ],
+      "2020": [
+        "X760 P300 R-Dynamic Black",
+        "X760 P300 R-Dynamic HSE",
+        "X760 P300 R-Dynamic SE"
+      ],
+      "2021": [
+        "X760 P300 R-Dynamic Black",
+        "X760 P300 R-Dynamic HSE",
+        "X760 P300 R-Dynamic SE"
+      ],
+      "2022": [
+        "X760 300 Sport",
+        "X760 P300 R-Dynamic Black",
+        "X760 P300 R-Dynamic HSE"
+      ],
+      "2023": [
+        "X760 300 Sport"
+      ],
+      "2024": [
+        "X760 300 Sport"
       ]
     },
     "XF": {
@@ -44507,14 +45476,34 @@
       "2007": [
         "Limited"
       ],
+      "2008": [
+        "MK Limited 2.0 TD",
+        "MK Limited 2.4",
+        "MK Sport 2.0 TD",
+        "MK Sport 2.4"
+      ],
       "2009": [
         "Limited"
+      ],
+      "2010": [
+        "MK Limited",
+        "MK Sport"
       ],
       "2011": [
         "Limited"
       ],
+      "2012": [
+        "MK Limited",
+        "MK Sport 2.0 FWD",
+        "MK Sport 2.4 4x4"
+      ],
       "2013": [
         "Limited"
+      ],
+      "2014": [
+        "MK Blackhawk",
+        "MK Limited",
+        "MK Sport"
       ],
       "2015": [
         "Limited"
@@ -44526,6 +45515,9 @@
   },
   "Jensen": {
     "Interceptor": {
+      "1952": [
+        "Convertible"
+      ],
       "1966": [
         "Mk III"
       ],
@@ -44857,6 +45849,40 @@
       ]
     },
     "Sorento": {
+      "2003": [
+        "BL EX"
+      ],
+      "2004": [
+        "BL EX",
+        "BL EX Australian Open"
+      ],
+      "2005": [
+        "BL EX",
+        "BL EX Australian Open"
+      ],
+      "2006": [
+        "BL EX 3.5",
+        "BL EX 3.8",
+        "BL Global Circuit"
+      ],
+      "2007": [
+        "BL EX 2.5 TD",
+        "BL EX 3.3",
+        "BL EX 3.8",
+        "BL EX-L 2.5 TD",
+        "BL EX-L 3.3",
+        "BL Global Circuit",
+        "BL LX 2.5 TD",
+        "BL LX 3.3"
+      ],
+      "2008": [
+        "BL EX 2.5 TD",
+        "BL EX 3.3",
+        "BL EX-L 2.5 TD",
+        "BL EX-L 3.3",
+        "BL LX 2.5 TD",
+        "BL LX 3.3"
+      ],
       "2009": [
         "Platinum",
         "SI",
@@ -45102,6 +46128,17 @@
       ]
     },
     "Cerato": {
+      "2004": [
+        "LD"
+      ],
+      "2005": [
+        "LD",
+        "LD EX",
+        "LD Sport Edition"
+      ],
+      "2006": [
+        "LD EX"
+      ],
       "2007": [
         "SLi",
         "Si"
@@ -45201,6 +46238,33 @@
       ]
     },
     "Carnival": {
+      "1999": [
+        "KV II"
+      ],
+      "2000": [
+        "KV II Classic",
+        "KV II LS"
+      ],
+      "2001": [
+        "KV II LE",
+        "KV II LS",
+        "LE",
+        "LS"
+      ],
+      "2002": [
+        "LE",
+        "LS"
+      ],
+      "2003": [
+        "LS"
+      ],
+      "2004": [
+        "LS",
+        "LS Australian Open"
+      ],
+      "2005": [
+        "LS"
+      ],
       "2006": [
         "SLi",
         "Si"
@@ -45716,6 +46780,24 @@
       ]
     },
     "Optima": {
+      "2001": [
+        "GD"
+      ],
+      "2002": [
+        "GD"
+      ],
+      "2003": [
+        "GD"
+      ],
+      "2004": [
+        "GD"
+      ],
+      "2005": [
+        "GD"
+      ],
+      "2006": [
+        "GD"
+      ],
       "2010": [
         "SLi",
         "Si"
@@ -45932,6 +47014,12 @@
       ]
     },
     "K4": {
+      "2024": [
+        "CL4m GT-Line",
+        "CL4m S",
+        "CL4m Sport",
+        "CL4m Sport+"
+      ],
       "2025": [
         "S Sedan",
         "Sport Sedan",
@@ -46134,6 +47222,9 @@
       "1983": [
         "1.3 Sedan",
         "1.5 Sedan"
+      ],
+      "1991": [
+        "Base"
       ]
     },
     "Niva": {
@@ -46586,6 +47677,9 @@
         "Anniversary",
         "LP500 S",
         "LP5000 QV"
+      ],
+      "1991": [
+        "25th Anniversary"
       ]
     },
     "Jalpa": {
@@ -46902,6 +47996,12 @@
         "Evo Spyder",
         "STO",
         "Tecnica"
+      ],
+      "2025": [
+        "724 EVO",
+        "724 STO",
+        "724 Sterrato",
+        "724 Tecnica"
       ]
     },
     "Urus": {
@@ -47058,6 +48158,9 @@
       ],
       "1993": [
         "HF Integrale Evo II"
+      ],
+      "1994": [
+        "HF Integrale Evoluzione II"
       ]
     },
     "Stratos": {
@@ -49699,6 +50802,10 @@
   },
   "LDV": {
     "T60": {
+      "2017": [
+        "SK8C LUXE",
+        "SK8C PRO"
+      ],
       "2018": [
         "Luxe",
         "Pro"
@@ -49784,6 +50891,12 @@
       ]
     },
     "Deliver 9": {
+      "2020": [
+        "LWB",
+        "LWB High Roof",
+        "LWB Mid Roof",
+        "MWB Mid Roof"
+      ],
       "2021": [
         "LWB",
         "LWB Plus"
@@ -50056,9 +51169,39 @@
   },
   "Lexus": {
     "IS": {
+      "1999": [
+        "GXE10R IS200",
+        "GXE10R IS200 Sports LE",
+        "GXE10R IS200 Sports Luxury"
+      ],
+      "2000": [
+        "GXE10R IS200",
+        "GXE10R IS200 Sports Luxury",
+        "GXE10R IS200 Yellow"
+      ],
       "2001": [
         "IS 200",
         "IS 300"
+      ],
+      "2002": [
+        "GXE10R IS200",
+        "GXE10R IS200 Caliente",
+        "GXE10R IS200 Sports Luxury",
+        "JCE10R IS300 Sports"
+      ],
+      "2003": [
+        "GXE10R IS200 Platinum Edition",
+        "GXE10R IS200 Sports",
+        "GXE10R IS200 Sports Luxury",
+        "IS300 SportCross",
+        "JCE10R IS300 Platinum Edition",
+        "JCE10R IS300 Sports"
+      ],
+      "2004": [
+        "GXE10R IS200 Sports",
+        "GXE10R IS200 Sports Luxury",
+        "JCE10R IS300 Sports",
+        "JCE10R IS300 Sports Luxury"
       ],
       "2005": [
         "IS 250"
@@ -50544,6 +51687,16 @@
       ]
     },
     "UX": {
+      "2018": [
+        "MZAA10R UX200 F Sport",
+        "MZAA10R UX200 Luxury",
+        "MZAA10R UX200 Sport Luxury",
+        "MZAH10R UX250h F Sport",
+        "MZAH10R UX250h Luxury",
+        "MZAH10R UX250h Sport Luxury",
+        "MZAH15R UX250h F Sport",
+        "MZAH15R UX250h Sport Luxury"
+      ],
       "2019": [
         "UX 200",
         "UX 250h",
@@ -50615,8 +51768,49 @@
         "NX 300",
         "NX 300h"
       ],
+      "2019": [
+        "AGZ10R NX300 Crafted Edition",
+        "AGZ10R NX300 F Sport",
+        "AGZ10R NX300 Luxury",
+        "AGZ15R NX300 Crafted Edition",
+        "AGZ15R NX300 F Sport",
+        "AGZ15R NX300 Luxury",
+        "AGZ15R NX300 Sports Luxury",
+        "AYZ10R NX300h Crafted Edition",
+        "AYZ10R NX300h F Sport",
+        "AYZ10R NX300h Luxury",
+        "AYZ15R NX300h Crafted Edition",
+        "AYZ15R NX300h F Sport",
+        "AYZ15R NX300h Luxury",
+        "AYZ15R NX300h Sports Luxury"
+      ],
       "2020": [
         "NX 300"
+      ],
+      "2021": [
+        "AAZA20R NX250",
+        "AAZH20R NX350h F Sport",
+        "AAZH20R NX350h Luxury",
+        "AAZH20R NX350h Sports Luxury",
+        "AAZH25R NX350h F Sport",
+        "AAZH25R NX350h Luxury",
+        "AAZH25R NX350h Sports Luxury",
+        "AAZH26R NX450h+ F Sport",
+        "AGZ10R NX300 Crafted Edition",
+        "AGZ10R NX300 F Sport",
+        "AGZ10R NX300 Luxury",
+        "AGZ15R NX300 Crafted Edition",
+        "AGZ15R NX300 F Sport",
+        "AGZ15R NX300 Luxury",
+        "AGZ15R NX300 Sports Luxury",
+        "AYZ10R NX300h Crafted Edition",
+        "AYZ10R NX300h F Sport",
+        "AYZ10R NX300h Luxury",
+        "AYZ15R NX300h Crafted Edition",
+        "AYZ15R NX300h F Sport",
+        "AYZ15R NX300h Luxury",
+        "AYZ15R NX300h Sports Luxury",
+        "TAZA25R NX350 F Sport"
       ],
       "2022": [
         "NX 250",
@@ -51109,6 +52303,21 @@
       ],
       "2018": [
         "CT 200h"
+      ],
+      "2019": [
+        "ZWA10R CT200h F Sport",
+        "ZWA10R CT200h Luxury",
+        "ZWA10R CT200h Sports Luxury"
+      ],
+      "2020": [
+        "ZWA10R CT200h F Sport",
+        "ZWA10R CT200h Luxury",
+        "ZWA10R CT200h Sports Luxury"
+      ],
+      "2021": [
+        "ZWA10R CT200h F Sport",
+        "ZWA10R CT200h Luxury",
+        "ZWA10R CT200h Sports Luxury"
       ]
     },
     "RZ": {
@@ -51131,6 +52340,11 @@
       ]
     },
     "LBX": {
+      "2023": [
+        "MAYH10R Luxury",
+        "MAYH10R Sports Luxury",
+        "MAYH15R Sports Luxury"
+      ],
       "2024": [
         "Luxury 2WD",
         "Sports Luxury 2WD",
@@ -51204,6 +52418,15 @@
       ],
       "1948": [
         "Standard"
+      ],
+      "1956": [
+        "MARK II"
+      ],
+      "1959": [
+        "MARK IV"
+      ],
+      "1960": [
+        "MARK IV"
       ],
       "1961": [
         "Convertible",
@@ -52678,6 +53901,10 @@
         "AX7 L Diesel",
         "AX7 L Petrol",
         "AX7 Petrol"
+      ],
+      "2026": [
+        "AX7",
+        "AX7L"
       ]
     },
     "Scorpio-N": {
@@ -52724,6 +53951,43 @@
       ],
       "2016": [
         "S Dual Cab"
+      ],
+      "2017": [
+        "S10",
+        "S6"
+      ],
+      "2018": [
+        "S10",
+        "S10 Black mHawk",
+        "S6"
+      ],
+      "2019": [
+        "S10",
+        "S10 Black mHawk",
+        "S6 4x4",
+        "S6 RWD"
+      ],
+      "2020": [
+        "S10+",
+        "S10+ Black mHawk",
+        "S6+ 4x4",
+        "S6+ RWD"
+      ],
+      "2021": [
+        "S10+",
+        "S10+ Black mHawk",
+        "S6+ 4x4",
+        "S6+ RWD"
+      ],
+      "2022": [
+        "S10+",
+        "S10+ Black mHawk",
+        "S11",
+        "S6+ 4x4",
+        "S6+ RWD"
+      ],
+      "2023": [
+        "S11"
       ]
     },
     "XUV 3XO": {
@@ -53241,9 +54505,25 @@
       "2007": [
         "GranSport",
         "base"
+      ],
+      "2008": [
+        "M138",
+        "M138 GT"
       ]
     },
     "Spyder": {
+      "1992": [
+        "Convertible"
+      ],
+      "1993": [
+        "Convertible"
+      ],
+      "1994": [
+        "Convertible"
+      ],
+      "1995": [
+        "Convertible"
+      ],
       "2001": [
         "GT",
         "base"
@@ -53417,6 +54697,10 @@
         "S",
         "Sport"
       ],
+      "2020": [
+        "M145 MC",
+        "M145 Sport"
+      ],
       "2022": [
         "Folgore",
         "Modena",
@@ -53503,6 +54787,10 @@
         "S",
         "Sport",
         "base"
+      ],
+      "2020": [
+        "M145 MC",
+        "M145 Sport"
       ],
       "2024": [
         "Folgore",
@@ -53924,6 +55212,34 @@
   },
   "Mazda": {
     "2": {
+      "2002": [
+        "DY Series 1 Genki",
+        "DY Series 1 Maxx",
+        "DY Series 1 Neo"
+      ],
+      "2003": [
+        "DY Series 1 Genki",
+        "DY Series 1 Maxx",
+        "DY Series 1 Neo"
+      ],
+      "2004": [
+        "DY Series 1 Genki",
+        "DY Series 1 Maxx",
+        "DY Series 1 Neo"
+      ],
+      "2005": [
+        "DY Series 1 Genki",
+        "DY Series 1 Maxx",
+        "DY Series 1 Neo",
+        "DY Series 2 Genki",
+        "DY Series 2 Maxx",
+        "DY Series 2 Neo"
+      ],
+      "2006": [
+        "DY Series 2 Genki",
+        "DY Series 2 Maxx",
+        "DY Series 2 Neo"
+      ],
       "2007": [
         "Maxx",
         "Neo"
@@ -54293,6 +55609,13 @@
         "GT",
         "Sport",
         "Touring"
+      ],
+      "2024": [
+        "GL Series 20th Anniversary",
+        "GL Series G25 Sport",
+        "GL Series G25 Touring",
+        "GL Series G35 Atenza",
+        "GL Series G35 GT SP"
       ]
     },
     "323": {
@@ -54498,6 +55821,9 @@
       ]
     },
     "RX-7": {
+      "1978": [
+        "Series 1"
+      ],
       "1979": [
         "GS"
       ],
@@ -54891,6 +56217,12 @@
         "G20 Evolve",
         "G20 GT SP",
         "G20 Akari"
+      ],
+      "2026": [
+        "DK G20 Akari",
+        "DK G20 Evolve",
+        "DK G20 GT SP",
+        "DK G20 Pure"
       ]
     },
     "CX-5": {
@@ -55342,6 +56674,14 @@
       ]
     },
     "CX-90": {
+      "2023": [
+        "KK D50e Azami",
+        "KK D50e GT",
+        "KK D50e Touring",
+        "KK G50e Azami",
+        "KK G50e GT",
+        "KK G50e Touring"
+      ],
       "2024": [
         "G50e Touring",
         "G50e GT",
@@ -55368,6 +56708,14 @@
       ]
     },
     "CX-30": {
+      "2019": [
+        "DM Series G20 Astina",
+        "DM Series G20 Evolve",
+        "DM Series G20 Pure",
+        "DM Series G20 Touring",
+        "DM Series G25 Astina",
+        "DM Series G25 Touring"
+      ],
       "2020": [
         "Astute",
         "Evolve",
@@ -55696,6 +57044,9 @@
       "2019": [
         "GTR",
         "Standard"
+      ],
+      "2020": [
+        "GTR"
       ]
     },
     "GT": {
@@ -55783,6 +57134,9 @@
       ]
     },
     "GTS": {
+      "2024": [
+        "MA3"
+      ],
       "2025": [
         "GTS"
       ],
@@ -57549,11 +58903,36 @@
       "2005": [
         "B 170"
       ],
+      "2006": [
+        "W245 B180 CDI",
+        "W245 B200",
+        "W245 B200 Turbo"
+      ],
       "2007": [
         "B 200"
       ],
+      "2008": [
+        "W245 B180 CDI",
+        "W245 B200",
+        "W245 B200 Turbo"
+      ],
       "2009": [
         "B 180"
+      ],
+      "2010": [
+        "W245 B180",
+        "W245 B180 CDI",
+        "W245 B200",
+        "W245 B200 Turbo"
+      ],
+      "2011": [
+        "W245 B180",
+        "W245 B180 Anniversary",
+        "W245 B180 CDI",
+        "W245 B180 CDI Anniversary",
+        "W245 B200",
+        "W245 B200 Anniversary",
+        "W245 B200 Turbo"
       ],
       "2012": [
         "B 200"
@@ -57561,11 +58940,25 @@
       "2013": [
         "B 180"
       ],
+      "2014": [
+        "W246 B180",
+        "W246 B200",
+        "W246 B200 CDI 1.8 TD",
+        "W246 B200 CDI 2.1 TD",
+        "W246 B250 4x4",
+        "W246 B250 FWD"
+      ],
       "2015": [
         "B 200"
       ],
       "2016": [
         "B 180"
+      ],
+      "2017": [
+        "W246 B180",
+        "W246 B200",
+        "W246 B200 d",
+        "W246 B250"
       ],
       "2018": [
         "B 180",
@@ -57878,6 +59271,15 @@
       "2016": [
         "AMG GT",
         "AMG GT R"
+      ],
+      "2017": [
+        "C190",
+        "C190 C",
+        "C190 C Edition 50",
+        "C190 R",
+        "C190 S",
+        "R190",
+        "R190 C"
       ],
       "2018": [
         "AMG GT 63 S",
@@ -59532,6 +60934,15 @@
       ]
     },
     "Montego": {
+      "1968": [
+        "MX"
+      ],
+      "1969": [
+        "MX"
+      ],
+      "1973": [
+        "MX"
+      ],
       "2005": [
         "Luxury",
         "Premier"
@@ -59672,6 +61083,16 @@
       ]
     },
     "ZS": {
+      "2004": [
+        "180"
+      ],
+      "2005": [
+        "180"
+      ],
+      "2017": [
+        "AZS1 Essence",
+        "AZS1 Excite"
+      ],
       "2018": [
         "Essence",
         "Excite"
@@ -59944,6 +61365,25 @@
       ]
     },
     "Midget": {
+      "1929": [
+        "M-Type"
+      ],
+      "1930": [
+        "M-Type"
+      ],
+      "1936": [
+        "T"
+      ],
+      "1937": [
+        "T"
+      ],
+      "1938": [
+        "T"
+      ],
+      "1939": [
+        "T",
+        "TB"
+      ],
       "1961": [
         "Mk I"
       ],
@@ -60134,6 +61574,10 @@
       ]
     },
     "HS": {
+      "2019": [
+        "SAS23 Excite",
+        "SAS23 Vibe"
+      ],
       "2020": [
         "Essence",
         "Excite",
@@ -61006,6 +62450,75 @@
       ]
     },
     "Countryman": {
+      "2011": [
+        "R60 Cooper",
+        "R60 Cooper Chilli",
+        "R60 Cooper D 1.6 TD AWD",
+        "R60 Cooper D 1.6 TD FWD",
+        "R60 Cooper D 2.0 TD AWD",
+        "R60 Cooper D 2.0 TD FWD",
+        "R60 Cooper D Chilli 1.6 TD AWD",
+        "R60 Cooper D Chilli 1.6 TD FWD",
+        "R60 Cooper D Chilli 2.0 TD AWD",
+        "R60 Cooper D Chilli 2.0 TD FWD",
+        "R60 Cooper S",
+        "R60 Cooper S Chilli",
+        "R60 Cooper SD",
+        "R60 Cooper SD Chilli"
+      ],
+      "2012": [
+        "R60 Cooper",
+        "R60 Cooper Chilli",
+        "R60 Cooper D 1.6 TD AWD",
+        "R60 Cooper D 1.6 TD FWD",
+        "R60 Cooper D 2.0 TD AWD",
+        "R60 Cooper D 2.0 TD FWD",
+        "R60 Cooper D Chilli 1.6 TD AWD",
+        "R60 Cooper D Chilli 1.6 TD FWD",
+        "R60 Cooper D Chilli 2.0 TD AWD",
+        "R60 Cooper D Chilli 2.0 TD FWD",
+        "R60 Cooper S",
+        "R60 Cooper S Chilli",
+        "R60 Cooper SD",
+        "R60 Cooper SD Chilli",
+        "R60 John Cooper Works"
+      ],
+      "2013": [
+        "R60 Cooper",
+        "R60 Cooper D 1.6 TD",
+        "R60 Cooper D 2.0 TD",
+        "R60 Cooper S",
+        "R60 Cooper SD",
+        "R60 John Cooper Works"
+      ],
+      "2014": [
+        "R60 Cooper",
+        "R60 Cooper D 1.6 TD",
+        "R60 Cooper D 2.0 TD",
+        "R60 Cooper S",
+        "R60 Cooper SD",
+        "R60 John Cooper Works"
+      ],
+      "2015": [
+        "R60 Cooper",
+        "R60 Cooper D 1.6 TD",
+        "R60 Cooper D 2.0 TD",
+        "R60 Cooper S",
+        "R60 Cooper SD",
+        "R60 John Cooper Works"
+      ],
+      "2016": [
+        "F60 Cooper",
+        "F60 Cooper D",
+        "F60 Cooper S",
+        "F60 Cooper SD",
+        "R60 Cooper",
+        "R60 Cooper D 1.6 TD",
+        "R60 Cooper D 2.0 TD",
+        "R60 Cooper S",
+        "R60 Cooper SD",
+        "R60 John Cooper Works"
+      ],
       "2017": [
         "Cooper",
         "Cooper S",
@@ -61154,6 +62667,31 @@
       "1983": [
         "GXL",
         "SE"
+      ],
+      "1984": [
+        "GK GL 2.0",
+        "GK GL 2.6",
+        "GK GSR",
+        "GK SE",
+        "GK SE Super",
+        "GK XL"
+      ],
+      "1985": [
+        "GK GL 2.0",
+        "GK GL 2.6",
+        "GK GSR",
+        "GK SE 2.0",
+        "GK SE 2.6",
+        "GK SE Super",
+        "GK XL",
+        "GN GL 2.0",
+        "GN GL 2.6"
+      ],
+      "1986": [
+        "GN GL"
+      ],
+      "1987": [
+        "GN GL"
       ]
     },
     "Galant": {
@@ -61221,6 +62759,24 @@
       "1993": [
         "GL",
         "GLX"
+      ],
+      "1994": [
+        "HJ SE",
+        "HJ V6-24"
+      ],
+      "1995": [
+        "HJ V6-24"
+      ],
+      "1996": [
+        "HJ V6-24",
+        "VR-4"
+      ],
+      "1997": [
+        "VR-4"
+      ],
+      "1998": [
+        "VR-4 Type S",
+        "VR-4 Type V"
       ],
       "1999": [
         "DE",
@@ -61860,6 +63416,12 @@
         "Exceed",
         "GLS",
         "GLX"
+      ],
+      "2026": [
+        "NU Exceed",
+        "NU GLS 5",
+        "NU GLS 7",
+        "NU GSR"
       ]
     },
     "Magna": {
@@ -63067,6 +64629,11 @@
         "GPvR",
         "GR",
         "GS"
+      ],
+      "2001": [
+        "DE3A GP Version R",
+        "DE3A GPX",
+        "DE3A GX Aero"
       ]
     },
     "Diamante": {
@@ -63321,6 +64888,27 @@
       "2019": [
         "D Power",
         "G Power"
+      ],
+      "2020": [
+        "D:5",
+        "D:5 Urban Gear"
+      ],
+      "2021": [
+        "D:5"
+      ],
+      "2022": [
+        "D:5"
+      ],
+      "2023": [
+        "B38A Mini T Premium",
+        "CV1W D:5",
+        "CV1W D:5 Chamonix"
+      ],
+      "2024": [
+        "CV1W D:5"
+      ],
+      "2025": [
+        "CV1W D:5"
       ]
     },
     "Space Star": {
@@ -63546,6 +65134,11 @@
       ]
     },
     "Pajero Sport": {
+      "2015": [
+        "QE Exceed",
+        "QE GLS",
+        "QE GLX"
+      ],
       "2016": [
         "Exceed",
         "GLS",
@@ -63810,6 +65403,15 @@
   },
   "Morgan": {
     "4/4": {
+      "1948": [
+        "Series 1"
+      ],
+      "1949": [
+        "Series 1"
+      ],
+      "1950": [
+        "Series 1"
+      ],
       "1955": [
         "Standard"
       ],
@@ -64596,6 +66198,15 @@
       ]
     },
     "3 Wheeler": {
+      "1935": [
+        "F-2"
+      ],
+      "1937": [
+        "F Super"
+      ],
+      "1938": [
+        "F Super"
+      ],
       "2011": [
         "Standard"
       ],
@@ -64726,6 +66337,12 @@
       ]
     },
     "Oxford": {
+      "1923": [
+        "Convertible"
+      ],
+      "1925": [
+        "Convertible"
+      ],
       "1954": [
         "Series II-VI"
       ],
@@ -65492,6 +67109,17 @@
       "1996": [
         "NA",
         "Turbo"
+      ],
+      "1997": [
+        "GZ32 2+2",
+        "Z32",
+        "Z32 Version S"
+      ],
+      "1998": [
+        "Z32"
+      ],
+      "2000": [
+        "GZ32 2+2"
       ]
     },
     "370Z": {
@@ -65549,6 +67177,9 @@
       ]
     },
     "GT-R": {
+      "2007": [
+        "R35 Premium"
+      ],
       "2008": [
         "Premium",
         "Track Edition"
@@ -66833,6 +68464,12 @@
         "ST-S",
         "Ti"
       ],
+      "2020": [
+        "F16 ST",
+        "F16 ST+",
+        "F16 ST-L",
+        "F16 Ti"
+      ],
       "2021": [
         "ST",
         "ST-L",
@@ -66873,6 +68510,24 @@
       ]
     },
     "Micra": {
+      "1995": [
+        "K11 LX",
+        "K11 SLX",
+        "K11 Super S"
+      ],
+      "1996": [
+        "K11 LX",
+        "K11 S2 LX",
+        "K11 S2 SLX",
+        "K11 S2 Super S",
+        "K11 SLX",
+        "K11 Super S"
+      ],
+      "1997": [
+        "K11 S2 LX",
+        "K11 S2 SLX",
+        "K11 S2 Super S"
+      ],
       "2003": [
         "ST"
       ],
@@ -67098,9 +68753,35 @@
       ],
       "1998": [
         "SR20DET"
+      ],
+      "1999": [
+        "S14 S2 Limited",
+        "S14 S2 Luxury",
+        "S14 S2 Sports"
+      ],
+      "2000": [
+        "S14 S2 Limited",
+        "S14 S2 Luxury",
+        "S14 S2 Sports",
+        "S15 Spec R",
+        "S15 Spec S"
+      ],
+      "2001": [
+        "S15 Spec R",
+        "S15 Spec S"
+      ],
+      "2002": [
+        "S15 Spec R",
+        "S15 Spec R GT",
+        "S15 Spec S",
+        "S15 Spec S GT"
       ]
     },
     "180SX": {
+      "1988": [
+        "S13 1.8",
+        "S13 1.8 T"
+      ],
       "1989": [
         "Type X"
       ],
@@ -67370,6 +69051,10 @@
       ]
     },
     "350Z": {
+      "2002": [
+        "Z33 Touring",
+        "Z33 Track"
+      ],
       "2003": [
         "Enthusiast",
         "Roadster",
@@ -67410,6 +69095,10 @@
       ]
     },
     "Z": {
+      "2022": [
+        "Z34",
+        "Z34 Proto"
+      ],
       "2023": [
         "Proto Spec",
         "ST Auto",
@@ -68592,6 +70281,9 @@
       "1991": [
         "1.4 GL",
         "GSi 16V"
+      ],
+      "1998": [
+        "200 is"
       ]
     },
     "Manta": {
@@ -70421,6 +72113,10 @@
         "SW",
         "XR",
         "XT"
+      ],
+      "2009": [
+        "T6 CC Dynamic",
+        "T6 CC Sport"
       ]
     },
     "308": {
@@ -70721,6 +72417,9 @@
       ]
     },
     "408": {
+      "2022": [
+        "P54 GT"
+      ],
       "2023": [
         "408",
         "408 GT",
@@ -72247,6 +73946,9 @@
       "1997": [
         "Standard"
       ],
+      "1998": [
+        "Convertible"
+      ],
       "1999": [
         "Standard"
       ],
@@ -72631,6 +74333,18 @@
       ]
     },
     "Grand Prix": {
+      "1963": [
+        "Coupe"
+      ],
+      "1965": [
+        "Coupe"
+      ],
+      "1967": [
+        "Convertible"
+      ],
+      "1968": [
+        "Coupe"
+      ],
       "1969": [
         "base",
         "SJ",
@@ -73995,6 +75709,14 @@
         "718 Cayman",
         "718 Cayman S"
       ],
+      "2017": [
+        "982 Boxster",
+        "982 Boxster GTS",
+        "982 Boxster S",
+        "982 Cayman",
+        "982 Cayman GTS",
+        "982 Cayman S"
+      ],
       "2018": [
         "718 Cayman GT4"
       ],
@@ -74538,8 +76260,17 @@
       "2002": [
         "S"
       ],
+      "2003": [
+        "9PA S",
+        "9PA Turbo"
+      ],
       "2004": [
         "Turbo"
+      ],
+      "2005": [
+        "9PA S 3.2",
+        "9PA S 4.5",
+        "9PA Turbo"
       ],
       "2006": [
         "S"
@@ -74549,6 +76280,29 @@
       ],
       "2008": [
         "GTS"
+      ],
+      "2009": [
+        "9PA",
+        "9PA Diesel",
+        "9PA GTS",
+        "9PA GTS Porsche Design Edition 3",
+        "9PA S",
+        "9PA S Transsyberia",
+        "9PA Turbo",
+        "9PA Turbo S"
+      ],
+      "2010": [
+        "92A",
+        "92A Diesel",
+        "92A S",
+        "92A S Hybrid",
+        "92A Turbo",
+        "9PA",
+        "9PA Diesel",
+        "9PA GTS",
+        "9PA S",
+        "9PA Turbo",
+        "9PA Turbo S"
       ],
       "2011": [
         "S",
@@ -74565,6 +76319,34 @@
       ],
       "2015": [
         "Turbo S"
+      ],
+      "2016": [
+        "92A",
+        "92A Diesel",
+        "92A Diesel Platinum Edition",
+        "92A GTS",
+        "92A Platinum Edition",
+        "92A S",
+        "92A S Diesel",
+        "92A S E-Hybrid",
+        "92A S E-Hybrid Platinum Edition",
+        "92A Turbo",
+        "92A Turbo S"
+      ],
+      "2017": [
+        "92A",
+        "92A Diesel",
+        "92A Diesel Platinum Edition",
+        "92A GTS",
+        "92A Platinum Edition",
+        "92A S",
+        "92A S Diesel",
+        "92A S Diesel Platinum Edition",
+        "92A S E-Hybrid",
+        "92A S E-Hybrid Platinum Edition",
+        "92A S Platinum Edition",
+        "92A Turbo",
+        "92A Turbo S"
       ],
       "2018": [
         "S",
@@ -74740,11 +76522,46 @@
         "Panamera S",
         "Panamera Turbo"
       ],
+      "2011": [
+        "970",
+        "970 4",
+        "970 4S",
+        "970 Diesel",
+        "970 S",
+        "970 S Hybrid",
+        "970 Turbo",
+        "970 Turbo S"
+      ],
+      "2012": [
+        "970",
+        "970 4",
+        "970 4S",
+        "970 Diesel",
+        "970 GTS",
+        "970 S",
+        "970 S Hybrid",
+        "970 Turbo",
+        "970 Turbo S"
+      ],
       "2013": [
         "Panamera GTS"
       ],
       "2014": [
         "Panamera S E-Hybrid"
+      ],
+      "2015": [
+        "970",
+        "970 4",
+        "970 4 Edition",
+        "970 4S",
+        "970 Diesel",
+        "970 Diesel Edition",
+        "970 Edition",
+        "970 GTS",
+        "970 S",
+        "970 S E-Hybrid",
+        "970 Turbo",
+        "970 Turbo S"
       ],
       "2016": [
         "Panamera 4S",
@@ -75874,6 +77691,16 @@
       ]
     },
     "Arkana": {
+      "2021": [
+        "JL1 Intens",
+        "JL1 R.S. Line",
+        "JL1 Zen"
+      ],
+      "2022": [
+        "JL1 Intens",
+        "JL1 R.S. Line",
+        "JL1 Zen"
+      ],
       "2023": [
         "RS Line E-Tech"
       ],
@@ -76292,6 +78119,11 @@
       ]
     },
     "Captur": {
+      "2014": [
+        "J87 Dynamique",
+        "J87 Expression 0.9 T",
+        "J87 Expression 1.2 T"
+      ],
       "2015": [
         "Intens"
       ],
@@ -76659,6 +78491,9 @@
       ]
     },
     "Kestrel": {
+      "1937": [
+        "Sedan"
+      ],
       "1965": [
         "1.1 Standard",
         "1.3 de Luxe"
@@ -76953,6 +78788,16 @@
       ],
       "1996": [
         "Convertible"
+      ],
+      "2000": [
+        "Convertible"
+      ],
+      "2001": [
+        "Convertible"
+      ],
+      "2002": [
+        "Convertible",
+        "Last of Line Series"
       ]
     },
     "Camargue": {
@@ -77094,6 +78939,18 @@
       ],
       "1994": [
         "Standard"
+      ],
+      "1995": [
+        "III"
+      ],
+      "1996": [
+        "Sedan"
+      ],
+      "1997": [
+        "Sedan"
+      ],
+      "1998": [
+        "Sedan"
       ]
     },
     "Silver Seraph": {
@@ -80138,6 +81995,9 @@
         "1.5 Sedan",
         "1.5 Convertible"
       ],
+      "1966": [
+        "Sedan"
+      ],
       "1967": [
         "1.5 Sedan",
         "1.5 Convertible"
@@ -80369,6 +82229,72 @@
       ]
     },
     "Superb": {
+      "2009": [
+        "3T Ambition 1.8 T",
+        "3T Ambition 2.0 TD",
+        "3T Elegance 1.8 T FWD",
+        "3T Elegance 2.0 TD FWD",
+        "3T Elegance 3.6 4x4"
+      ],
+      "2010": [
+        "3T Ambition 1.8 T",
+        "3T Ambition 118TSI",
+        "3T Ambition 125TDI",
+        "3T Ambition 2.0 TD",
+        "3T Elegance 1.8 T FWD",
+        "3T Elegance 118TSI",
+        "3T Elegance 125TDI",
+        "3T Elegance 191FSI",
+        "3T Elegance 2.0 TD FWD",
+        "3T Elegance 3.6 4x4"
+      ],
+      "2011": [
+        "3T Ambition 103TDI 4x4",
+        "3T Ambition 103TDI FWD",
+        "3T Ambition 118TSI",
+        "3T Ambition 125TDI",
+        "3T Elegance 103TDI",
+        "3T Elegance 118TSI",
+        "3T Elegance 125TDI",
+        "3T Elegance 191FSI"
+      ],
+      "2012": [
+        "3T Ambition 103TDI 4x4",
+        "3T Ambition 103TDI FWD",
+        "3T Ambition 118TSI",
+        "3T Elegance 103TDI",
+        "3T Elegance 118TSI",
+        "3T Elegance 125TDI",
+        "3T Elegance 191FSI"
+      ],
+      "2013": [
+        "3T Ambition 103TDI 4x4",
+        "3T Ambition 103TDI FWD",
+        "3T Ambition 118TSI",
+        "3T Elegance 103TDI",
+        "3T Elegance 118TSI",
+        "3T Elegance 125TDI",
+        "3T Elegance 191FSI"
+      ],
+      "2014": [
+        "3T Ambition 103TDI 4x4",
+        "3T Ambition 103TDI FWD",
+        "3T Ambition 118TSI",
+        "3T Elegance 103TDI",
+        "3T Elegance 118TSI",
+        "3T Elegance 125TDI",
+        "3T Elegance 191FSI",
+        "3T Outdoor 125TDI"
+      ],
+      "2015": [
+        "3T Ambition 118TSI",
+        "3T Elegance 118TSI",
+        "3T Elegance 125TDI",
+        "3T Outdoor 125TDI",
+        "NP 140TDI",
+        "NP 162TSI",
+        "NP 206TSI"
+      ],
       "2016": [
         "Sportline",
         "Style"
@@ -80416,6 +82342,9 @@
       ]
     },
     "Karoq": {
+      "2017": [
+        "NU 110TSI"
+      ],
       "2018": [
         "Sportline",
         "Style"
@@ -80662,6 +82591,11 @@
       ]
     },
     "Kamiq": {
+      "2020": [
+        "NW 110TSI Limited Edition",
+        "NW 110TSI Monte Carlo",
+        "NW 85TSI"
+      ],
       "2021": [
         "Ambition",
         "Style"
@@ -80673,6 +82607,23 @@
       "2023": [
         "Ambition",
         "Style"
+      ],
+      "2024": [
+        "NW 110TSI Monte Carlo",
+        "NW 110TSI Signature",
+        "NW 85TSI Runout",
+        "NW 85TSI Select",
+        "NW 85TSI Style"
+      ],
+      "2025": [
+        "NW 110TSI 130 Years Edition",
+        "NW 110TSI Monte Carlo",
+        "NW 85TSI Select"
+      ],
+      "2026": [
+        "NW 110TSI 130 Years Edition",
+        "NW 110TSI Monte Carlo",
+        "NW 85TSI Select"
       ]
     },
     "Scala": {
@@ -81123,6 +83074,10 @@
         "Sport 2.9D",
         "Standard"
       ],
+      "2006": [
+        "Sports 4x4",
+        "Sports RWD"
+      ],
       "2018": [
         "ELX",
         "EX",
@@ -81197,6 +83152,15 @@
       ],
       "2002": [
         "Standard"
+      ],
+      "2004": [
+        "SUV"
+      ],
+      "2005": [
+        "SUV"
+      ],
+      "2006": [
+        "SUV"
       ],
       "2010": [
         "EX",
@@ -81487,6 +83451,24 @@
       ],
       "2012": [
         "Standard"
+      ],
+      "2013": [
+        "Q150 SX 4x4",
+        "Q150 SX RWD",
+        "Q150 Tradie 4x4",
+        "Q150 Tradie RWD"
+      ],
+      "2014": [
+        "Q150 SX 4x4",
+        "Q150 SX RWD",
+        "Q150 Tradie 4x4",
+        "Q150 Tradie RWD"
+      ],
+      "2015": [
+        "Q150 SX 4x4",
+        "Q150 SX RWD",
+        "Q150 Tradie 4x4",
+        "Q150 Tradie RWD"
       ]
     }
   },
@@ -81706,6 +83688,9 @@
       ]
     },
     "Commander": {
+      "1938": [
+        "State"
+      ],
       "1940": [
         "Standard",
         "Regal"
@@ -82203,6 +84188,12 @@
       ]
     },
     "WRX": {
+      "2013": [
+        "VA",
+        "VA Premium",
+        "VA STI",
+        "VA STI Premium"
+      ],
       "2014": [
         "2.0i",
         "2.0i-L",
@@ -82952,6 +84943,11 @@
       ]
     },
     "XV": {
+      "2011": [
+        "G4X 2.0i",
+        "G4X 2.0i-L",
+        "G4X 2.0i-S"
+      ],
       "2012": [
         "2.0i",
         "2.0i-L"
@@ -83171,6 +85167,12 @@
   },
   "Sunbeam": {
     "Alpine": {
+      "1953": [
+        "Convertible"
+      ],
+      "1954": [
+        "Convertible"
+      ],
       "1959": [
         "Series I-III"
       ],
@@ -83244,6 +85246,16 @@
       ],
       "1963": [
         "Series I-IV"
+      ],
+      "1964": [
+        "Series IV"
+      ],
+      "1965": [
+        "Series IV",
+        "Series V"
+      ],
+      "1966": [
+        "Series V"
       ],
       "1967": [
         "H120"
@@ -83545,6 +85557,34 @@
       ]
     },
     "Jimny": {
+      "1988": [
+        "JA EPI Turbo Intercooler Panoramic Roof"
+      ],
+      "1991": [
+        "JA11"
+      ],
+      "1993": [
+        "JA11 Wild Wind Limited"
+      ],
+      "1996": [
+        "JA22W Wild Wind"
+      ],
+      "1998": [
+        "SN413 Type1 JLX",
+        "SN413 Type1 JX"
+      ],
+      "1999": [
+        "SN413 Type1 JLX",
+        "SN413 Type1 JX",
+        "XC"
+      ],
+      "2000": [
+        "SN413 JLX",
+        "SN413 JX",
+        "SN413 Type1 JLX",
+        "SN413 Type1 JX",
+        "SN413 Type2 JLX"
+      ],
       "2001": [
         "JLX",
         "JLX-L",
@@ -83685,6 +85725,10 @@
       ]
     },
     "Grand Vitara": {
+      "1998": [
+        "SQ420 Type1",
+        "SQ625 Type1"
+      ],
       "1999": [
         "GLS",
         "V6"
@@ -83762,6 +85806,22 @@
         "GL",
         "GLS",
         "Sport"
+      ],
+      "2016": [
+        "JB Navigator 4x4",
+        "JB Navigator RWD",
+        "JB Prestige",
+        "JB Sport"
+      ],
+      "2017": [
+        "JB Navigator 4x4",
+        "JB Navigator RWD",
+        "JB Sport"
+      ],
+      "2018": [
+        "JB Navigator 4x4",
+        "JB Navigator RWD",
+        "JB Sport"
       ],
       "2023": [
         "GL",
@@ -83929,6 +85989,56 @@
       ]
     },
     "Baleno": {
+      "1995": [
+        "GA",
+        "GL",
+        "GLX",
+        "GLXII",
+        "GS",
+        "GSII"
+      ],
+      "1996": [
+        "GA",
+        "GL",
+        "GLX",
+        "GLXII",
+        "GS",
+        "GSII",
+        "GTX"
+      ],
+      "1997": [
+        "GL",
+        "GLX",
+        "GLXII",
+        "GS",
+        "GSII",
+        "GTX"
+      ],
+      "1998": [
+        "GL",
+        "GLX",
+        "GS",
+        "GTX"
+      ],
+      "1999": [
+        "SY416 GA",
+        "SY416 GL",
+        "SY416 GLX",
+        "SY416 GTX",
+        "SY416 Special Edition GLX"
+      ],
+      "2000": [
+        "SY416 Cavaliero GL",
+        "SY416 GA",
+        "SY416 GL",
+        "SY416 GLX",
+        "SY416 GTX"
+      ],
+      "2001": [
+        "SY416 GL",
+        "SY416 GLX",
+        "SY416 GTX"
+      ],
       "2016": [
         "GL",
         "GLX"
@@ -85180,6 +87290,14 @@
       ]
     },
     "C-HR": {
+      "2016": [
+        "NGX10R",
+        "NGX10R Koba",
+        "NGX50R",
+        "NGX50R Koba",
+        "ZYX10R G",
+        "ZYX10R S"
+      ],
       "2017": [
         "GX",
         "GXL",
@@ -85282,6 +87400,18 @@
       ]
     },
     "Fortuner": {
+      "2005": [
+        "SUV"
+      ],
+      "2008": [
+        "SUV"
+      ],
+      "2009": [
+        "SUV"
+      ],
+      "2010": [
+        "SUV"
+      ],
       "2015": [
         "Crusade",
         "GX",
@@ -87353,6 +89483,17 @@
       ]
     },
     "Yaris Cross": {
+      "2020": [
+        "MXPB10R GX",
+        "MXPB10R GXL",
+        "MXPB10R Urban",
+        "MXPJ10R GX",
+        "MXPJ10R GXL",
+        "MXPJ10R Urban",
+        "MXPJ15R GX",
+        "MXPJ15R GXL",
+        "MXPJ15R Urban"
+      ],
       "2021": [
         "GX",
         "GX Hybrid",
@@ -87464,6 +89605,10 @@
       "1992": [
         "GX",
         "GXL"
+      ],
+      "1993": [
+        "MX83R GLX",
+        "MX83R Grande"
       ]
     },
     "Corona": {
@@ -87628,6 +89773,28 @@
       "1995": [
         "CS",
         "XL"
+      ],
+      "1996": [
+        "Glanza V",
+        "Group X",
+        "Life",
+        "Style"
+      ],
+      "1997": [
+        "Glanza V",
+        "Group X",
+        "Life",
+        "Style"
+      ],
+      "1998": [
+        "Glanza V",
+        "Life",
+        "MAX Life"
+      ],
+      "1999": [
+        "EP91",
+        "Life",
+        "MAX Life"
       ]
     },
     "Crown": {
@@ -88083,6 +90250,23 @@
       "1996": [
         "GX",
         "SR5"
+      ],
+      "1997": [
+        "SSR-G",
+        "SSR-X Wide Body 2.7",
+        "SSR-X Wide Body 3.0 TD"
+      ],
+      "1998": [
+        "SSR-X Wide Body 2.7",
+        "SSR-X Wide Body 3.0 TD"
+      ],
+      "2000": [
+        "KZN185W SSR-X Wide Body",
+        "RZN180W Sports Runner"
+      ],
+      "2001": [
+        "SSR-G",
+        "SSR-V Wide Body"
       ]
     },
     "Paseo": {
@@ -88109,6 +90293,9 @@
       ],
       "1998": [
         "Paseo"
+      ],
+      "1999": [
+        "EL54R"
       ]
     },
     "Corolla Cross": {
@@ -88175,6 +90362,26 @@
       ]
     },
     "Prius": {
+      "1998": [
+        "NHW10"
+      ],
+      "1999": [
+        "NHW10"
+      ],
+      "2000": [
+        "NHW10"
+      ],
+      "2001": [
+        "NHW11R"
+      ],
+      "2002": [
+        "NHW11R"
+      ],
+      "2003": [
+        "NHW11R",
+        "NHW20R",
+        "NHW20R i-Tech"
+      ],
       "2004": [
         "i"
       ],
@@ -88330,6 +90537,10 @@
         "Prius C Plus",
         "Q",
         "i-Tech"
+      ],
+      "2020": [
+        "NHP10R",
+        "NHP10R i-Tech"
       ]
     },
     "Prius V": {
@@ -88354,6 +90565,22 @@
       "2017": [
         "ZR",
         "i-Tech"
+      ],
+      "2018": [
+        "ZVW40R",
+        "ZVW40R i-Tech"
+      ],
+      "2019": [
+        "ZVW40R",
+        "ZVW40R i-Tech"
+      ],
+      "2020": [
+        "ZVW40R",
+        "ZVW40R i-Tech"
+      ],
+      "2021": [
+        "ZVW40R",
+        "ZVW40R i-Tech"
       ]
     },
     "Granvia": {
@@ -89437,6 +91664,9 @@
       ],
       "1957": [
         "Standard"
+      ],
+      "1962": [
+        "Convertible"
       ]
     },
     "TR3A": {
@@ -89493,6 +91723,10 @@
       "1967": [
         "Standard",
         "Surrey"
+      ],
+      "1968": [
+        "Convertible",
+        "IRS"
       ]
     },
     "TR5": {
@@ -89553,6 +91787,9 @@
       "1981": [
         "Coupe",
         "Drophead"
+      ],
+      "1982": [
+        "Convertible"
       ]
     },
     "TR8": {
@@ -89713,6 +91950,9 @@
       "1977": [
         "Standard",
         "Automatic"
+      ],
+      "1978": [
+        "Coupe"
       ]
     },
     "Herald": {
@@ -90067,6 +92307,9 @@
       "2002": [
         "4.0",
         "5.0"
+      ],
+      "2003": [
+        "500"
       ]
     },
     "Chimaera": {
@@ -90228,6 +92471,9 @@
       ],
       "2005": [
         "Standard"
+      ],
+      "2006": [
+        "C"
       ]
     }
   },
@@ -92457,6 +94703,14 @@
       ]
     },
     "Amarok": {
+      "2010": [
+        "2H TDI340",
+        "2H TDI400 4x4",
+        "2H TDI400 Highline",
+        "2H TDI400 RWD",
+        "2H TDI400 Trendline",
+        "2H TDI400 Ultimate"
+      ],
       "2011": [
         "TDI340 Trendline",
         "TDI400 Sportline"
@@ -92845,6 +95099,44 @@
       ]
     },
     "Jetta": {
+      "1984": [
+        "Sedan"
+      ],
+      "2003": [
+        "1J GLS"
+      ],
+      "2006": [
+        "1KM FSI",
+        "1KM TDI 1.9 TD",
+        "1KM TDI 2.0 TD",
+        "1KM Turbo"
+      ],
+      "2007": [
+        "1KM FSI",
+        "1KM TDI",
+        "1KM Turbo"
+      ],
+      "2008": [
+        "1KM 118TSI",
+        "1KM FSI",
+        "1KM TDI",
+        "1KM Turbo"
+      ],
+      "2009": [
+        "1KM 103TDI",
+        "1KM 118TSI",
+        "1KM 125TDI Highline",
+        "1KM 147TSI",
+        "1KM 147TSI Highline",
+        "1KM 77TDI"
+      ],
+      "2010": [
+        "1KM 103TDI",
+        "1KM 118TSI",
+        "1KM 125TDI Highline",
+        "1KM 147TSI Highline",
+        "1KM 77TDI"
+      ],
       "2011": [
         "118TSI Comfortline",
         "118TSI Highline",
@@ -92892,6 +95184,19 @@
       ]
     },
     "Scirocco": {
+      "1985": [
+        "MK II GT"
+      ],
+      "1986": [
+        "MK II GTX 16V"
+      ],
+      "1987": [
+        "MK II GTX"
+      ],
+      "2008": [
+        "3rd Gen GT",
+        "3rd Gen TSI"
+      ],
       "2009": [
         "118TSI",
         "155TSI",
@@ -92939,6 +95244,9 @@
       ]
     },
     "Arteon": {
+      "2017": [
+        "3H 206TSI R-Line"
+      ],
       "2018": [
         "206TSI",
         "206TSI R-Line",
@@ -93809,6 +96117,16 @@
   },
   "Volvo": {
     "S60": {
+      "2000": [
+        "20V SE",
+        "T",
+        "T5"
+      ],
+      "2001": [
+        "20V SE",
+        "T",
+        "T5"
+      ],
       "2002": [
         "2.4",
         "T5"
@@ -93942,6 +96260,21 @@
       ]
     },
     "S90": {
+      "1997": [
+        "Royal",
+        "SE"
+      ],
+      "1998": [
+        "Royal",
+        "SE"
+      ],
+      "2016": [
+        "D4 Momentum",
+        "D5 Inscription",
+        "T5 Momentum",
+        "T6 Inscription",
+        "T6 R-Design"
+      ],
       "2017": [
         "T5",
         "T6",
@@ -94058,6 +96391,12 @@
       ]
     },
     "V90": {
+      "1997": [
+        "SE"
+      ],
+      "1998": [
+        "SE"
+      ],
       "2017": [
         "T5",
         "T6",
@@ -95049,6 +97388,9 @@
         "1.5 Standard",
         "1.5 de Luxe"
       ],
+      "1959": [
+        "Sedan"
+      ],
       "1960": [
         "1.5 Standard",
         "1.5 de Luxe"
@@ -95063,6 +97405,9 @@
       ]
     },
     "6/80": {
+      "1949": [
+        "Sedan"
+      ],
       "1950": [
         "2.2 Sedan"
       ],
@@ -95122,6 +97467,9 @@
       ]
     },
     "Hornet": {
+      "1932": [
+        "Special"
+      ],
       "1962": [
         "0.85 Standard"
       ],
@@ -95138,6 +97486,9 @@
       ]
     },
     "18/85": {
+      "1948": [
+        "Sedan"
+      ],
       "1967": [
         "1.8 Standard"
       ],
@@ -95546,6 +97897,23 @@
   },
   "Proton": {
     "Satria": {
+      "1997": [
+        "GL",
+        "GLi",
+        "XLi"
+      ],
+      "1998": [
+        "GL",
+        "GLi",
+        "XLi"
+      ],
+      "1999": [
+        "GL 1.3",
+        "GL 1.5",
+        "GLi",
+        "GTi",
+        "XLi"
+      ],
       "2000": [
         "GLi",
         "GTi"
@@ -95569,6 +97937,29 @@
       "2005": [
         "GLi",
         "GTi"
+      ],
+      "2007": [
+        "BS Neo GX",
+        "BS Neo GXR"
+      ],
+      "2008": [
+        "BS Neo GX",
+        "BS Neo GXR"
+      ],
+      "2009": [
+        "BS Neo G",
+        "BS Neo GX",
+        "BS Neo GXR"
+      ],
+      "2010": [
+        "BS Neo G",
+        "BS Neo GX",
+        "BS Neo GXR"
+      ],
+      "2011": [
+        "BS Neo G",
+        "BS Neo GX",
+        "BS Neo GXR"
       ]
     },
     "Jumbuck": {
@@ -95618,6 +98009,19 @@
       ],
       "2010": [
         "GX"
+      ],
+      "2011": [
+        "CM G",
+        "CM GX",
+        "CM GXR"
+      ],
+      "2012": [
+        "CM GX",
+        "CM GXR"
+      ],
+      "2013": [
+        "CM GX",
+        "CM GXR"
       ]
     },
     "Persona": {
@@ -95734,6 +98138,31 @@
   },
   "Tata": {
     "Xenon": {
+      "2010": [
+        "Cab Chassis 4x4",
+        "Cab Chassis RWD",
+        "Premium 4x4",
+        "Premium RWD"
+      ],
+      "2011": [
+        "Cab Chassis 4x4",
+        "Cab Chassis RWD",
+        "Premium 4x4",
+        "Premium RWD"
+      ],
+      "2012": [
+        "Cab Chassis 4x4",
+        "Cab Chassis RWD",
+        "Premium 4x4",
+        "Premium RWD"
+      ],
+      "2013": [
+        "Base 4x4",
+        "Base RWD",
+        "Cab Chassis",
+        "Premium 4x4",
+        "Premium RWD"
+      ],
       "2014": [
         "Dual Cab"
       ],
@@ -95742,6 +98171,10 @@
       ],
       "2016": [
         "Dual Cab"
+      ],
+      "2017": [
+        "Base 4x4",
+        "Base RWD"
       ]
     }
   },

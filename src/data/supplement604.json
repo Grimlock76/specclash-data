@@ -1,0 +1,67 @@
+{
+  "make": "TVR",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "TVR|Griffith|2003|500": {
+      "fuelType": "premium unleaded",
+      "drivetrain": "RWD",
+      "transmission": "5-speed manual",
+      "seats": 2,
+      "cargo": null,
+      "acceleration": 4.4,
+      "topSpeed": 285,
+      "fuelTank": 57,
+      "engine": "5.0L V8 Petrol",
+      "displacement": 4997,
+      "cylinders": 8,
+      "aspiration": "NA",
+      "power": 255,
+      "torque": 475,
+      "fc": 19.3,
+      "fh": 10.6,
+      "fx": 15.4,
+      "weight": 1060,
+      "price": "$167,700",
+      "body": "Convertible",
+      "src": "/research/tvr/griffith/2003/500/7e8a4695-b641-4819-a82f-0df2e126fba5",
+      "accelClaimed": true,
+      "quarterMile": "~12.7 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ]
+    },
+    "TVR|T350|2006|C": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "5-speed manual",
+      "seats": 2,
+      "cargo": null,
+      "acceleration": 4.5,
+      "topSpeed": 265,
+      "fuelTank": 63,
+      "engine": "3.6L I6 Petrol (Speed 6)",
+      "displacement": 3605,
+      "cylinders": 6,
+      "aspiration": "NA",
+      "power": 258,
+      "torque": 390,
+      "fc": 17.4,
+      "fh": 9.6,
+      "fx": 13.9,
+      "weight": 1187,
+      "body": "Coupe",
+      "src": "/research/tvr/t350/2006/c/6b389c55-dd92-4a11-a206-00b6d85d5679",
+      "accelClaimed": true,
+      "quarterMile": "~12.8 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ]
+    }
+  }
+}

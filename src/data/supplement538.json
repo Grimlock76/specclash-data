@@ -1,0 +1,66 @@
+{
+  "make": "Alfa Romeo",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Alfa Romeo|Tonale|2022|Ti": {
+      "fuelType": "premium unleaded",
+      "drivetrain": null,
+      "transmission": "7-speed dual-clutch",
+      "seats": 5,
+      "cargo": 500,
+      "acceleration": 8.8,
+      "topSpeed": 190,
+      "towing": 1500,
+      "fuelTank": 55,
+      "engine": "1.5L I4 Turbo Petrol",
+      "displacement": 1469,
+      "cylinders": 4,
+      "aspiration": "Turbo",
+      "power": 118,
+      "torque": 240,
+      "fc": 5.7,
+      "fh": 5.5,
+      "fx": 5.6,
+      "weight": 1491,
+      "price": "$49,900",
+      "body": "SUV",
+      "src": "/research/alfa-romeo/tonale/2022/ti/51273ee9-d1f1-4c83-b215-4aab1943eecc",
+      "accelClaimed": true,
+      "quarterMile": "~16.8 sec",
+      "est": [
+        "topSpeed",
+        "cargo"
+      ]
+    },
+    "Alfa Romeo|Tonale|2022|Veloce": {
+      "fuelType": "premium unleaded",
+      "drivetrain": null,
+      "transmission": "7-speed dual-clutch",
+      "seats": 5,
+      "cargo": 500,
+      "acceleration": 8.8,
+      "topSpeed": 190,
+      "towing": 1500,
+      "fuelTank": 55,
+      "engine": "1.5L I4 Turbo Petrol",
+      "displacement": 1469,
+      "cylinders": 4,
+      "aspiration": "Turbo",
+      "power": 118,
+      "torque": 240,
+      "fc": 5.7,
+      "fh": 5.5,
+      "fx": 5.6,
+      "weight": 1491,
+      "price": "$57,900",
+      "body": "SUV",
+      "src": "/research/alfa-romeo/tonale/2022/veloce/d0032df5-f5b6-4376-b49d-0e9449fbf22b",
+      "accelClaimed": true,
+      "quarterMile": "~16.8 sec",
+      "est": [
+        "topSpeed",
+        "cargo"
+      ]
+    }
+  }
+}

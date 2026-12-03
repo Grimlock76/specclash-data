@@ -1,0 +1,30 @@
+{
+  "make": "Riley",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Riley|Kestrel|1937|Sedan": {
+      "fuelType": "petrol",
+      "drivetrain": null,
+      "transmission": "4-speed manual",
+      "seats": null,
+      "cargo": null,
+      "acceleration": null,
+      "topSpeed": null,
+      "engine": "2.4L I4 Petrol (16/4)",
+      "displacement": 2443,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 61,
+      "torque": 115,
+      "fc": null,
+      "fh": null,
+      "fx": null,
+      "weight": null,
+      "body": "Sedan",
+      "src": "/research/riley/kestrel/1937/no-badge/d9640fb7-7b4d-4320-8dbf-0a984fb1bdfd",
+      "est": [
+        "torque"
+      ]
+    }
+  }
+}

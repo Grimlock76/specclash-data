@@ -1,0 +1,35 @@
+{
+  "make": "Opel",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "Opel|Kadett|1998|200 is": {
+      "fuelType": "petrol",
+      "drivetrain": "FWD",
+      "transmission": "5-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 10.1,
+      "topSpeed": 180,
+      "fuelTank": 55,
+      "engine": "2.0L I4 Petrol",
+      "displacement": 1998,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 95,
+      "torque": 180,
+      "fc": 11.5,
+      "fh": 6.4,
+      "fx": 9.2,
+      "weight": 1200,
+      "body": null,
+      "src": "/research/opel/kadett/1998/200-is/4b4e5a2d-eb55-421e-8052-c7e812b06356",
+      "quarterMile": "~17.6 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ]
+    }
+  }
+}

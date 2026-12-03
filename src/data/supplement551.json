@@ -1,0 +1,66 @@
+{
+  "make": "FPV",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill, part 2)",
+  "specs": {
+    "FPV|F6|2013|FG MK II": {
+      "fuelType": "premium unleaded",
+      "drivetrain": "RWD",
+      "transmission": "6-speed manual / 6-speed automatic",
+      "seats": 2,
+      "cargo": 535,
+      "acceleration": 5.4,
+      "topSpeed": 250,
+      "towing": 1200,
+      "fuelTank": 68,
+      "engine": "4.0L I6 Turbo Petrol (F6310)",
+      "displacement": 3984,
+      "cylinders": 6,
+      "aspiration": "Turbo",
+      "power": 310,
+      "torque": 565,
+      "fc": 18.2,
+      "fh": 10.5,
+      "fx": 13.3,
+      "weight": 1762,
+      "price": "$55,990",
+      "body": null,
+      "src": "/research/ford-performance-vehicles/f6/2013/no-badge/9be0b7eb-3107-4d1e-99c4-5b400c35fecc",
+      "payload": 558,
+      "quarterMile": "~13.7 sec",
+      "est": [
+        "topSpeed",
+        "cargo"
+      ]
+    },
+    "FPV|F6|2014|FG MK II": {
+      "fuelType": "premium unleaded",
+      "drivetrain": "RWD",
+      "transmission": "6-speed manual / 6-speed automatic",
+      "seats": 2,
+      "cargo": 535,
+      "acceleration": 5.3,
+      "topSpeed": 250,
+      "towing": 1200,
+      "fuelTank": 68,
+      "engine": "4.0L I6 Turbo Petrol (F6310)",
+      "displacement": 3984,
+      "cylinders": 6,
+      "aspiration": "Turbo",
+      "power": 310,
+      "torque": 565,
+      "fc": 17.8,
+      "fh": 10.4,
+      "fx": 13.1,
+      "weight": 1755,
+      "price": "$55,990",
+      "body": null,
+      "src": "/research/ford-performance-vehicles/f6/2014/no-badge/a31bc457-d830-42f8-8660-94bbf29f9b40",
+      "payload": 565,
+      "quarterMile": "~13.6 sec",
+      "est": [
+        "topSpeed",
+        "cargo"
+      ]
+    }
+  }
+}
