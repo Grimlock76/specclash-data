@@ -5861,6 +5861,27 @@
       ]
     }
   },
+  "Bedford": {
+    "CF": {
+      "1976": [
+        "250"
+      ],
+      "1977": [
+        "250"
+      ]
+    },
+    "TJ": {
+      "1960": [
+        "Base"
+      ],
+      "1965": [
+        "Base"
+      ],
+      "1970": [
+        "CDJ3"
+      ]
+    }
+  },
   "Bentley": {
     "T-Series": {
       "1965": [
@@ -9337,6 +9358,36 @@
       ],
       "2026": [
         "F96 LCI Competition"
+      ]
+    }
+  },
+  "Bolwell": {
+    "Ikara": {
+      "1979": [
+        "Convertible"
+      ]
+    },
+    "Nagari": {
+      "1970": [
+        "Coupe"
+      ],
+      "1971": [
+        "Coupe"
+      ],
+      "1972": [
+        "Convertible",
+        "Coupe"
+      ],
+      "1973": [
+        "Convertible",
+        "Coupe"
+      ],
+      "1974": [
+        "Convertible",
+        "Coupe"
+      ],
+      "2006": [
+        "300"
       ]
     }
   },
@@ -20968,6 +21019,360 @@
       ]
     }
   },
+  "Daimler": {
+    "3.6 Litre": {
+      "1987": [
+        "XJ40"
+      ],
+      "1988": [
+        "XJ40"
+      ],
+      "1989": [
+        "XJ40"
+      ]
+    },
+    "4.2": {
+      "1986": [
+        "Series III"
+      ]
+    },
+    "4.0 Litre": {
+      "1989": [
+        "XJ40"
+      ],
+      "1990": [
+        "XJ40"
+      ],
+      "1991": [
+        "XJ40"
+      ],
+      "1992": [
+        "XJ40"
+      ],
+      "1993": [
+        "XJ40"
+      ],
+      "1994": [
+        "XJ40"
+      ]
+    },
+    "Conquest": {
+      "1953": [
+        "DJ250 MK I"
+      ],
+      "1954": [
+        "DJ256 Century"
+      ],
+      "1955": [
+        "DJ250 Mk II",
+        "DJ256 Century"
+      ],
+      "1956": [
+        "DJ250 Mk II",
+        "DJ256 Mk II Century"
+      ],
+      "1957": [
+        "DJ256 Mk II Century"
+      ],
+      "1958": [
+        "DJ256 Mk II Century",
+        "DJ260 Mk II Century"
+      ]
+    },
+    "DB18": {
+      "1948": [
+        "DB18",
+        "DB18 Special Sports by Barkers"
+      ],
+      "1949": [
+        "DB18 Special Sports by Barkers"
+      ],
+      "1950": [
+        "DB18 Consort",
+        "DB18 Special Sports by Barkers"
+      ],
+      "1951": [
+        "DB18 Consort",
+        "DB18 Special Sports by Barkers"
+      ],
+      "1952": [
+        "DB18 Consort",
+        "DB18 Special Sports by Barkers"
+      ]
+    },
+    "Double Six": {
+      "1973": [
+        "I Vanden Plas"
+      ],
+      "1976": [
+        "II"
+      ],
+      "1977": [
+        "II"
+      ],
+      "1978": [
+        "II"
+      ],
+      "1979": [
+        "III"
+      ],
+      "1980": [
+        "III"
+      ],
+      "1981": [
+        "Series III Vanden Plas"
+      ],
+      "1986": [
+        "Series III"
+      ],
+      "1987": [
+        "Series III"
+      ],
+      "1988": [
+        "Series III"
+      ],
+      "1990": [
+        "Series III"
+      ],
+      "1991": [
+        "Series III"
+      ],
+      "1992": [
+        "Series III"
+      ],
+      "1993": [
+        "XJ40 (XJ81)"
+      ],
+      "1994": [
+        "X300",
+        "XJ40 (XJ81)"
+      ],
+      "1995": [
+        "X300"
+      ],
+      "1996": [
+        "X300"
+      ],
+      "1997": [
+        "X300"
+      ]
+    },
+    "DS420": {
+      "1969": [
+        "Sedan"
+      ],
+      "1970": [
+        "Sedan"
+      ],
+      "1976": [
+        "Sedan"
+      ],
+      "1981": [
+        "Sedan"
+      ],
+      "1984": [
+        "Sedan"
+      ],
+      "1987": [
+        "Sedan"
+      ],
+      "1989": [
+        "Sedan"
+      ]
+    },
+    "Fifteen": {
+      "1934": [
+        "Coupe"
+      ]
+    },
+    "Limousine": {
+      "1968": [
+        "DS420"
+      ]
+    },
+    "Majestic": {
+      "1962": [
+        "DR450 Major Limousine"
+      ],
+      "1965": [
+        "Major"
+      ],
+      "1967": [
+        "Major"
+      ]
+    },
+    "One-O-Four": {
+      "1956": [
+        "Sedan"
+      ]
+    },
+    "Six": {
+      "1994": [
+        "X300"
+      ],
+      "1995": [
+        "X300"
+      ],
+      "1996": [
+        "X300"
+      ],
+      "1997": [
+        "X300"
+      ]
+    },
+    "SP250": {
+      "1959": [
+        "Convertible"
+      ],
+      "1960": [
+        "Coupe"
+      ],
+      "1961": [
+        "Coupe"
+      ],
+      "1962": [
+        "Coupe"
+      ],
+      "1963": [
+        "Coupe"
+      ],
+      "1964": [
+        "Coupe"
+      ],
+      "1965": [
+        "Coupe"
+      ]
+    },
+    "Straight Eight": {
+      "1937": [
+        "Light"
+      ]
+    },
+    "Super V8": {
+      "1997": [
+        "X308"
+      ],
+      "1998": [
+        "X308"
+      ],
+      "1999": [
+        "X308"
+      ],
+      "2000": [
+        "X308"
+      ],
+      "2001": [
+        "X308"
+      ],
+      "2002": [
+        "X308"
+      ]
+    },
+    "V8": {
+      "1997": [
+        "X308"
+      ],
+      "1998": [
+        "X308"
+      ],
+      "1999": [
+        "X308"
+      ]
+    },
+    "2.5 Litre": {
+      "1963": [
+        "Sedan"
+      ],
+      "1964": [
+        "Sedan"
+      ],
+      "1965": [
+        "Sedan"
+      ],
+      "1966": [
+        "Sedan"
+      ],
+      "1967": [
+        "Sedan"
+      ]
+    },
+    "250": {
+      "1968": [
+        "Sedan"
+      ],
+      "1969": [
+        "Sedan"
+      ]
+    },
+    "Sovereign": {
+      "1967": [
+        "Sedan"
+      ],
+      "1968": [
+        "Sedan"
+      ],
+      "1969": [
+        "Sedan"
+      ],
+      "1970": [
+        "I"
+      ],
+      "1971": [
+        "I"
+      ],
+      "1972": [
+        "I"
+      ],
+      "1973": [
+        "I"
+      ],
+      "1974": [
+        "II 4.2",
+        "II 5.3"
+      ],
+      "1975": [
+        "II",
+        "II Double Six",
+        "II Vanden Plas"
+      ],
+      "1976": [
+        "II 4.2",
+        "II 5.3",
+        "II Double Six",
+        "II Vanden Plas"
+      ],
+      "1977": [
+        "II",
+        "II Double Six",
+        "II Vanden Plas"
+      ],
+      "1978": [
+        "II",
+        "II Double Six",
+        "II Vanden Plas"
+      ],
+      "1979": [
+        "II",
+        "II Double Six",
+        "II Vanden Plas"
+      ],
+      "1980": [
+        "III",
+        "III Double Six",
+        "III Vanden Plas"
+      ],
+      "1981": [
+        "III",
+        "III Double Six",
+        "III Vanden Plas"
+      ],
+      "1982": [
+        "III",
+        "III Double Six",
+        "III Vanden Plas"
+      ]
+    }
+  },
   "Datsun": {
     "510": {
       "1968": [
@@ -23444,6 +23849,84 @@
     "Villager": {
       "1958": [
         "Wagon"
+      ]
+    }
+  },
+  "Elfin": {
+    "MS8 Clubman": {
+      "2006": [
+        "Convertible",
+        "Sportster"
+      ],
+      "2007": [
+        "Convertible"
+      ],
+      "2008": [
+        "Convertible"
+      ],
+      "2009": [
+        "Convertible"
+      ],
+      "2010": [
+        "Convertible"
+      ]
+    },
+    "MS8 Streamliner": {
+      "2006": [
+        "Streamliner"
+      ],
+      "2007": [
+        "Streamliner",
+        "Streamliner 50th Anniversary"
+      ],
+      "2008": [
+        "Streamliner"
+      ],
+      "2009": [
+        "Streamliner"
+      ],
+      "2010": [
+        "Streamliner"
+      ]
+    },
+    "Type 3": {
+      "1999": [
+        "Clubman"
+      ],
+      "2000": [
+        "Clubman"
+      ],
+      "2001": [
+        "Clubman"
+      ],
+      "2002": [
+        "Clubman"
+      ],
+      "2003": [
+        "Clubman"
+      ],
+      "2004": [
+        "Clubman"
+      ],
+      "2005": [
+        "Clubman"
+      ],
+      "2006": [
+        "Clubman"
+      ],
+      "2007": [
+        "Clubman"
+      ]
+    },
+    "Type 5": {
+      "2008": [
+        "Convertible"
+      ],
+      "2009": [
+        "Convertible"
+      ],
+      "2010": [
+        "Convertible"
       ]
     }
   },

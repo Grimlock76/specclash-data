@@ -136,3 +136,28 @@ I checked all 841 hybrid and PHEV trims against carsales' published "Combined Po
 - Gen-1 Outlander PHEV, which never had an official combined figure.
 
 Not checked: models not sold here (no carsales data, e.g. Acura, Lincoln, Chrysler Pacifica).
+
+## v3.45: Daimler, Bolwell, Elfin and Bedford
+Four makes that were still missing, 161 trim-years. Structure and price come from carsales.
+
+- **Daimler:** DB18, Conquest, One-O-Four, Majestic, SP250, 2.5 Litre, 250, Sovereign, Double Six, DS420, 4.2, 3.6/4.0 Litre, Six, V8, Super V8, plus the 1930s Fifteen and Straight Eight.
+- **Bolwell:** Nagari (1970–74 and the 2006 Nagari 300), Ikara.
+- **Elfin:** Type 3 Clubman, Type 5, MS8 Clubman and Streamliner.
+- **Bedford:** CF and TJ.
+
+Carsales has no power figures for some of these, so they come from other sources (named in each entry's `src`):
+
+| Model | Years | Figures | Source |
+|---|---|---|---|
+| Bolwell Nagari 302 | 1970–74 | 180 kW / 300 Nm, 920 kg, 0-100 6.4 s, 1/4 mile 14.3 s, 209 km/h | carsales editorial road-test figures |
+| Daimler 2.5 Litre / 250 | 1963–69 | 104 kW / 210 Nm (140 bhp / 155 lb-ft), 1375 kg | Grace's Guide, JEC, Wikipedia |
+| Daimler SP250 | 1960–65 | 104 kW / 210 Nm | carsales 1959 SP250 + Wikipedia |
+| Daimler Sovereign 4.2 | 1967–73 | 183 kW (245 bhp gross factory rating) | Wikipedia (Jaguar 420/Sovereign) |
+| Daimler Sovereign 4.2 Series II | 1974–79 | 127 kW (173 hp DIN) | auto-data |
+| Daimler Sovereign 4.2 Series III | 1980–82 | 149 kW | carsales 1986 Daimler 4.2 Series III |
+| Daimler V12s (Double Six, Sovereign Double Six/Vanden Plas) | 1974–82 | 211 kW / 400 Nm | carsales 1979–80 Double Six |
+| Daimler Double Six Series III | 1986–88, 1992 | 197 kW / 384 Nm | carsales 1990–91 Double Six |
+
+Torque with no source is a "~" estimate.
+
+**Still out:** Bolwell Mk IV–VII, Elfin Streamliner/Clubman (1960s), Daimler 1974 Series I Double Six, Bedford CFL/CFS, PC and WS. Nothing published gives their power.
