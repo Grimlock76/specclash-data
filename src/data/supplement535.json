@@ -1,0 +1,63 @@
+{
+  "make": "Triumph",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (year-gap fill)",
+  "specs": {
+    "Triumph|2000|1948|TDA": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 20,
+      "topSpeed": 130,
+      "engine": "2.1L I4 Petrol",
+      "displacement": 2088,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 51,
+      "torque": 146,
+      "fc": 18,
+      "fh": 10,
+      "fx": 14.4,
+      "weight": 1283,
+      "body": "Sedan",
+      "src": "/research/triumph/2000/1948/no-badge/22370361-a476-4324-8821-f61a4545dc68",
+      "quarterMile": "~22.5 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ]
+    },
+    "Triumph|2000|1948|Convertible": {
+      "fuelType": "petrol",
+      "drivetrain": "RWD",
+      "transmission": "3-speed manual",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 17.8,
+      "topSpeed": 135,
+      "fuelTank": 45,
+      "engine": "2.1L I4 Petrol",
+      "displacement": 2088,
+      "cylinders": 4,
+      "aspiration": "NA",
+      "power": 51,
+      "torque": 146,
+      "fc": 17.4,
+      "fh": 9.6,
+      "fx": 13.9,
+      "weight": 1116,
+      "body": "Convertible",
+      "src": "/research/triumph/2000/1948/no-badge/338bdd60-497e-4c20-a103-35c112c3d748",
+      "quarterMile": "~21.5 sec",
+      "est": [
+        "topSpeed",
+        "fx",
+        "fc",
+        "fh"
+      ]
+    }
+  }
+}

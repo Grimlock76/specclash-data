@@ -161,3 +161,15 @@ Carsales has no power figures for some of these, so they come from other sources
 Torque with no source is a "~" estimate.
 
 **Still out:** Bolwell Mk IV–VII, Elfin Streamliner/Clubman (1960s), Daimler 1974 Series I Double Six, Bedford CFL/CFS, PC and WS. Nothing published gives their power.
+
+## v3.46: year gaps
+Re-ran the gap check model by model: every catalogue model was compared with the years carsales lists for it. 408 models were missing about 2,700 model-years between them. This release fills the 130 biggest gaps.
+
+- **Added:** 1,479 model-years (5,775 trims) across 121 models. Structure, specs and price-when-new come straight from carsales variant pages, using the same trim rules as v3.41.
+- **Biggest fills:** Mustang 1964–2014, F-150 1978–2025, BMW M3 and M5 back to 1986, Transporter 1990–2019, Porsche 911 1967–99, BMW 3/5/6/7 Series back to the late '70s, S-Class, C-Class, G-Class, Sprinter, Vito, Range Rover 1987–2002, Defender and Discovery, Skyline 1970–2024, Crown, Century, Alphard/Vellfire, Golf, Beetle 1952–79, Accord, Legend, CR-V, Lexus LS/LX/ES, Sonata, Sportage, Swift, Clio, Megane, Trafic, Ducato, Capri 1971–94 and more.
+- **Not added on purpose:** LandCruiser 2008–26, Quattroporte 2003–12, Phantom 2017–26, DBS 2018–23 and Ghibli 1969–72. Those cars are already listed under their own model names (LandCruiser 200/300, Quattroporte V, Phantom VIII, DBS Superleggera/770, Ghibli Classic).
+- **Skipped:** years where carsales lists the car but has no power figure (for example most 1960s–80s LandCruisers).
+- **Fixes:** a few entries where carsales has city and highway fuel swapped were corrected, and impossible 0-100 estimates were removed for 10–13 kW Fiat 500s that can't reach 100 km/h.
+- **Checked:** 10 random new trims re-read from the live carsales pages, and all 10 matched on power, torque and weight. All 52,871 trim-years resolve.
+
+**Still to do:** the remaining 278 smaller year gaps (about 725 model-years).
