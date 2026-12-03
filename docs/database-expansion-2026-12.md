@@ -182,3 +182,12 @@ The other 278 models from the year-gap check.
 - **Checked:** 8 random new trims re-read from the live carsales pages, and all 8 matched. All 54,288 trim-years resolve.
 
 **What's left:** model-years carsales lists but publishes no power figure for, and models whose carsales name doesn't match ours (about 740 of the 1,854 models aren't on carsales under the same name).
+
+## v3.48: models carsales names differently
+770 of our models have no carsales page under the same name. They were matched by hand where the car is clearly the same, for example Mercedes "SL" to carsales "sl-class", Prado to "landcruiser-prado", LandCruiser 70/200/300 to "landcruiser" filtered by series code, Citroën (the "ë" broke the old slug match), MGA/MGB/MGC, Lancia Aprilia/Montecarlo/037.
+
+- **Added:** 245 trims, covering Mercedes SL 1993–2020, SLK, SLC, CLS, GLS 2016–18 and CLE 2023, Prado 1990–95, LandCruiser 200 for 2007, LandCruiser 300 for 2021, Citroën C3/C5 Aircross 2024, and Datsun 620 1970–71.
+- **Most matched models were already complete.** All the Citroëns, the GLA/GLB/GLC/GLE/CLA, MGs, 360 Modena and the rest had every year carsales lists.
+- **Not matched on purpose:** models we split by generation where carsales lumps them together (Falcon XA–FG X, Esprit S1–V8, Spitfire Mk1–4, Austin-Healey 100/3000/Sprite marks, Ferrari 308/328 GTB/GTS), and look-alike names that are a different car (Riley 1.5 vs carsales' RMA 1.5 Litre, Mini Cooper classic vs modern).
+- **Not on carsales at all:** about 480 models, mostly US-only or rare makes (Acura, AMC, Saturn, Scion, Shelby, Duesenberg, etc.).
+- **Checked:** 5 random new trims matched live carsales. All 54,533 trim-years resolve.

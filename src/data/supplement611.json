@@ -1,0 +1,65 @@
+{
+  "make": "Citroën",
+  "source": "carsales.com.au research (Price when new + published specs), imported 2026-12 (name-matched gap fill)",
+  "specs": {
+    "Citroën|C3|2024|B618 Shine": {
+      "fuelType": "petrol",
+      "drivetrain": "FWD",
+      "transmission": "6-speed automatic",
+      "seats": 5,
+      "cargo": 300,
+      "acceleration": 10.9,
+      "topSpeed": 170,
+      "towing": 450,
+      "fuelTank": 45,
+      "engine": "1.2L I3 Turbo Petrol (HN04)",
+      "displacement": 1199,
+      "cylinders": 3,
+      "aspiration": "Turbo",
+      "power": 81,
+      "torque": 205,
+      "fc": 6.8,
+      "fh": 4.2,
+      "fx": 5.2,
+      "weight": 1090,
+      "price": "$32,267",
+      "body": null,
+      "src": "/research/citroen/c3/2024/shine/cf65b38d-c943-4b96-88e2-05c3e0832c09",
+      "accelClaimed": true,
+      "quarterMile": "~18.1 sec",
+      "est": [
+        "topSpeed",
+        "cargo"
+      ]
+    },
+    "Citroën|C5 Aircross|2024|C84 Sport": {
+      "fuelType": "premium unleaded",
+      "drivetrain": "FWD",
+      "transmission": "8-speed automatic",
+      "seats": 5,
+      "cargo": null,
+      "acceleration": 8.2,
+      "topSpeed": 215,
+      "towing": 1200,
+      "fuelTank": 53,
+      "engine": "1.6L I4 Turbo Petrol",
+      "displacement": 1598,
+      "cylinders": 4,
+      "aspiration": "Turbo",
+      "power": 133,
+      "torque": 250,
+      "fc": 6.3,
+      "fh": 5.4,
+      "fx": 5.7,
+      "weight": 1402,
+      "price": "$54,990",
+      "body": "SUV",
+      "src": "/research/citroen/c5-aircross/2024/sport/55cf4464-a4d0-48e7-b415-825043fb37f8",
+      "accelClaimed": true,
+      "quarterMile": "~16.2 sec",
+      "est": [
+        "topSpeed"
+      ]
+    }
+  }
+}

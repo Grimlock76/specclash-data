@@ -20038,6 +20038,9 @@
         "Exclusive",
         "Seduction",
         "Shine"
+      ],
+      "2024": [
+        "B618 Shine"
       ]
     },
     "C4": {
@@ -21058,6 +21061,9 @@
       "2023": [
         "Plug-in Hybrid",
         "Shine"
+      ],
+      "2024": [
+        "C84 Sport"
       ]
     }
   },
@@ -58437,6 +58443,24 @@
       ]
     },
     "GLS": {
+      "2016": [
+        "X166 GLS350 d",
+        "X166 GLS350 d Sport",
+        "X166 GLS500",
+        "X166 GLS63 AMG"
+      ],
+      "2017": [
+        "X166 GLS350 d",
+        "X166 GLS350 d Sport",
+        "X166 GLS500",
+        "X166 GLS63 AMG"
+      ],
+      "2018": [
+        "X166 GLS350 d",
+        "X166 GLS350 d Sport",
+        "X166 GLS500",
+        "X166 GLS63 AMG"
+      ],
       "2019": [
         "AMG GLS63",
         "GLS400d",
@@ -58987,20 +59011,96 @@
       "2004": [
         "CLS 350"
       ],
+      "2005": [
+        "C219 CLS350",
+        "C219 CLS500",
+        "C219 CLS55 AMG",
+        "C219 CLS55 AMG IWC Ingenieur"
+      ],
       "2006": [
         "CLS 500",
         "CLS 55 AMG"
       ],
+      "2007": [
+        "C219 CLS320",
+        "C219 CLS350",
+        "C219 CLS500",
+        "C219 CLS63 AMG"
+      ],
+      "2008": [
+        "C219 CLS320",
+        "C219 CLS350",
+        "C219 CLS350 Designo",
+        "C219 CLS500",
+        "C219 CLS63 AMG"
+      ],
+      "2009": [
+        "C219 CLS350",
+        "C219 CLS350 CDI Grand Edition",
+        "C219 CLS500",
+        "C219 CLS63 AMG"
+      ],
       "2010": [
         "CLS 350"
+      ],
+      "2011": [
+        "C218 CLS350 BlueEFFICIENCY",
+        "C218 CLS350 CDI BlueEFFICIENCY",
+        "C218 CLS500 BlueEFFICIENCY",
+        "C218 CLS63 AMG",
+        "C219 CLS320",
+        "C219 CLS350",
+        "C219 CLS500",
+        "C219 CLS63 AMG"
       ],
       "2012": [
         "CLS 350",
         "CLS 500",
         "CLS 63 AMG"
       ],
+      "2013": [
+        "C218 CLS250 CDI",
+        "C218 CLS350",
+        "C218 CLS350 BlueEFFICIENCY",
+        "C218 CLS350 CDI",
+        "C218 CLS350 CDI BlueEFFICIENCY",
+        "C218 CLS500",
+        "C218 CLS500 BlueEFFICIENCY",
+        "C218 CLS63 AMG",
+        "C218 CLS63 AMG S",
+        "X218 CLS250 CDI BlueEFFICIENCY",
+        "X218 CLS350 BlueEFFICIENCY",
+        "X218 CLS63 AMG S"
+      ],
+      "2014": [
+        "C218 CLS250 CDI",
+        "C218 CLS250 CDI Avantgarde 10 Edition",
+        "C218 CLS400",
+        "C218 CLS500",
+        "C218 CLS500 Avantgarde 10 Edition",
+        "C218 CLS63 AMG S",
+        "X218 CLS250 CDI",
+        "X218 CLS250 CDI Avantgarde 10 Edition",
+        "X218 CLS500",
+        "X218 CLS63 AMG S"
+      ],
       "2015": [
         "CLS 400"
+      ],
+      "2016": [
+        "C218 CLS250 d",
+        "C218 CLS400",
+        "C218 CLS500",
+        "C218 CLS63 AMG S",
+        "X218 CLS250 d",
+        "X218 CLS500"
+      ],
+      "2017": [
+        "C218 CLS250 d",
+        "C218 CLS400",
+        "C218 CLS500",
+        "C218 CLS63 AMG S",
+        "X218 CLS250 d"
       ],
       "2018": [
         "CLS 350",
@@ -59059,14 +59159,40 @@
       "1996": [
         "SLK 200"
       ],
+      "1997": [
+        "R170 SLK200",
+        "R170 SLK230 Kompressor"
+      ],
       "1998": [
         "SLK 230"
+      ],
+      "1999": [
+        "R170 SLK200",
+        "R170 SLK230 Kompressor"
       ],
       "2000": [
         "SLK 320"
       ],
       "2001": [
         "SLK 32 AMG"
+      ],
+      "2002": [
+        "R170 SLK200 Kompressor",
+        "R170 SLK200 Kompressor Special Edition",
+        "R170 SLK230 Kompressor",
+        "R170 SLK230 Kompressor Special Edition",
+        "R170 SLK32 AMG",
+        "R170 SLK320",
+        "R170 SLK320 Special Edition"
+      ],
+      "2003": [
+        "R170 SLK200 Kompressor",
+        "R170 SLK200 Kompressor Special Edition",
+        "R170 SLK230 Kompressor",
+        "R170 SLK230 Kompressor Special Edition",
+        "R170 SLK32 AMG",
+        "R170 SLK320",
+        "R170 SLK320 Special Edition"
       ],
       "2004": [
         "SLK 200",
@@ -59075,8 +59201,32 @@
       "2005": [
         "SLK 55 AMG"
       ],
+      "2006": [
+        "R171 SLK200 Kompressor",
+        "R171 SLK280",
+        "R171 SLK350",
+        "R171 SLK55 AMG"
+      ],
+      "2007": [
+        "R171 SLK200 Kompressor",
+        "R171 SLK280",
+        "R171 SLK350",
+        "R171 SLK350 Designo",
+        "R171 SLK55 AMG"
+      ],
       "2008": [
         "SLK 200"
+      ],
+      "2009": [
+        "R171 SLK200 Kompressor",
+        "R171 SLK350",
+        "R171 SLK55 AMG"
+      ],
+      "2010": [
+        "R171 SLK200 Kompressor",
+        "R171 SLK300",
+        "R171 SLK350",
+        "R171 SLK55 AMG"
       ],
       "2011": [
         "SLK 200",
@@ -59084,6 +59234,22 @@
       ],
       "2012": [
         "SLK 55 AMG"
+      ],
+      "2013": [
+        "R172 SLK200",
+        "R172 SLK200 BlueEFFICIENCY",
+        "R172 SLK250",
+        "R172 SLK250 Special Edition",
+        "R172 SLK350",
+        "R172 SLK55 AMG"
+      ],
+      "2014": [
+        "R172 SLK200",
+        "R172 SLK200 Carbon",
+        "R172 SLK250",
+        "R172 SLK250 Carbon",
+        "R172 SLK350",
+        "R172 SLK55 AMG"
       ],
       "2015": [
         "SLK 200",
@@ -59107,26 +59273,163 @@
         "SL 500",
         "SL 600"
       ],
+      "1993": [
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "1994": [
+        "R129 SL280",
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "1995": [
+        "R129 SL280",
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "1996": [
+        "R129 SL280",
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "1997": [
+        "R129 SL280",
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "1998": [
+        "R129 SL280 2.8",
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "1999": [
+        "R129 SL280",
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
+      "2000": [
+        "R129 SL320",
+        "R129 SL500",
+        "R129 SL600"
+      ],
       "2001": [
         "SL 500",
         "SL 55 AMG"
+      ],
+      "2002": [
+        "R230 SL500",
+        "R230 SL55 AMG"
+      ],
+      "2003": [
+        "R230 SL350",
+        "R230 SL500",
+        "R230 SL55 AMG",
+        "R230 SL600"
+      ],
+      "2004": [
+        "R230 SL350",
+        "R230 SL500",
+        "R230 SL55 AMG",
+        "R230 SL600",
+        "R230 SL65 AMG"
+      ],
+      "2005": [
+        "R230 SL350",
+        "R230 SL500",
+        "R230 SL55 AMG",
+        "R230 SL600",
+        "R230 SL65 AMG"
       ],
       "2006": [
         "SL 350",
         "SL 500",
         "SL 63 AMG"
       ],
+      "2007": [
+        "R230 SL350",
+        "R230 SL500",
+        "R230 SL55 AMG",
+        "R230 SL600",
+        "R230 SL65 AMG"
+      ],
+      "2008": [
+        "R230 SL350",
+        "R230 SL500",
+        "R230 SL55 AMG",
+        "R230 SL600",
+        "R230 SL63 AMG",
+        "R230 SL65 AMG"
+      ],
       "2009": [
         "SL 350"
+      ],
+      "2010": [
+        "R230 SL350",
+        "R230 SL350 Night Edition",
+        "R230 SL500",
+        "R230 SL600",
+        "R230 SL63 AMG",
+        "R230 SL65 AMG"
+      ],
+      "2011": [
+        "R230 SL350",
+        "R230 SL500",
+        "R230 SL600",
+        "R230 SL63 AMG",
+        "R230 SL65 AMG"
       ],
       "2012": [
         "SL 350",
         "SL 500",
         "SL 63 AMG"
       ],
+      "2013": [
+        "R231 SL350",
+        "R231 SL350 BlueEFFICIENCY",
+        "R231 SL500",
+        "R231 SL500 BlueEFFICIENCY",
+        "R231 SL63 AMG",
+        "R231 SL65 AMG"
+      ],
+      "2014": [
+        "R231 SL350",
+        "R231 SL400",
+        "R231 SL500",
+        "R231 SL63 AMG",
+        "R231 SL65 AMG"
+      ],
+      "2015": [
+        "R231 SL400",
+        "R231 SL500",
+        "R231 SL63 AMG",
+        "R231 SL65 AMG"
+      ],
       "2016": [
         "SL 400",
         "SL 500"
+      ],
+      "2017": [
+        "R231 SL400",
+        "R231 SL500",
+        "R231 SL63 AMG"
+      ],
+      "2018": [
+        "R231 SL400",
+        "R231 SL500",
+        "R231 SL63 AMG"
+      ],
+      "2019": [
+        "R231 SL400",
+        "R231 SL500"
+      ],
+      "2020": [
+        "R231 SL500"
       ],
       "2021": [
         "SL 55 AMG"
@@ -59597,6 +59900,10 @@
       ]
     },
     "CLE": {
+      "2023": [
+        "C236 CLE200",
+        "C236 CLE300"
+      ],
       "2024": [
         "AMG CLE53 4MATIC+",
         "CLE200",
@@ -60084,6 +60391,29 @@
         "SLC 180",
         "SLC 300",
         "SLC 43 AMG"
+      ],
+      "2017": [
+        "R172 SLC180",
+        "R172 SLC200",
+        "R172 SLC300",
+        "R172 SLC43 AMG"
+      ],
+      "2018": [
+        "R172 SLC180",
+        "R172 SLC200",
+        "R172 SLC300",
+        "R172 SLC43 AMG"
+      ],
+      "2019": [
+        "R172 SLC180",
+        "R172 SLC200",
+        "R172 SLC300",
+        "R172 SLC43 AMG"
+      ],
+      "2020": [
+        "R172 SLC200",
+        "R172 SLC300",
+        "R172 SLC43 AMG"
       ]
     },
     "V-Class": {
@@ -88215,6 +88545,21 @@
       ]
     },
     "Prado": {
+      "1990": [
+        "LJ78 SX5"
+      ],
+      "1993": [
+        "KZJ78W SX Wide",
+        "LJ78W SX Wide Limited"
+      ],
+      "1994": [
+        "KZJ71 SX Wide"
+      ],
+      "1995": [
+        "KZJ71 SX Wide",
+        "KZJ78 EX Wide",
+        "KZJ78 SX"
+      ],
       "1996": [
         "GX",
         "GXL",
@@ -91219,6 +91564,14 @@
       ]
     },
     "LandCruiser 200": {
+      "2007": [
+        "UZJ200R GXL",
+        "UZJ200R Sahara",
+        "UZJ200R VX",
+        "VDJ200R GXL",
+        "VDJ200R Sahara",
+        "VDJ200R VX"
+      ],
       "2008": [
         "GX",
         "GXL",
@@ -91306,6 +91659,14 @@
       ]
     },
     "LandCruiser 300": {
+      "2021": [
+        "FJA300R GR Sport",
+        "FJA300R GX",
+        "FJA300R GXL",
+        "FJA300R Sahara",
+        "FJA300R Sahara ZX",
+        "FJA300R VX"
+      ],
       "2022": [
         "GX",
         "GXL",
