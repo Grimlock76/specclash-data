@@ -1,0 +1,35 @@
+{
+  "makeA": "Hyundai",
+  "makeB": "Kia",
+  "eyebrow": "Korean EV Weapons · 2026",
+  "a": "IONIQ 5 N",
+  "b": "EV6 GT",
+  "hook": "Same 478 kW. Same 770 Nm. Same 84 kWh battery. So why is one nearly $13k dearer?",
+  "cta": "IONIQ 5 N or EV6 GT? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Power (boost)", "a": "478 kW", "b": "478 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque (boost)", "a": "770 Nm", "b": "770 Nm", "m": "high" },
+    { "g": "Engine room", "l": "Battery", "a": "84 kWh", "b": "84 kWh", "m": "high" },
+    { "g": "Daily life", "l": "Range (WLTP)", "a": "448 km", "b": "450 km", "m": "high" },
+    { "g": "Daily life", "l": "Weight (kerb)", "a": "2,230 kg", "b": "2,220 kg", "m": "low" },
+    { "g": "The wallet", "l": "Price (+ORC)", "a": "$115,000", "b": "$102,142", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Twins with different jobs",
+      "a": "Hyundai's N division went full track toy: fake gearshifts, a synthetic engine note and a drift mode.",
+      "b": "The same 84 kWh battery and boost power in a sleeker, lower crossover. The grown-up sibling.",
+      "take": "Same heart. Is the N badge worth thirteen grand?"
+    }
+  ],
+  "_sources": [
+    "CarExpert 'Hyundai IONIQ 5 N (2026) price & specs' https://www.carexpert.com.au/hyundai/ioniq-5/2026-n-suv-4x4-electric-jsfsfmmm20251203 : $115,000 before on-roads, 478 kW, 770 Nm, 84 kWh, 448 km WLTP, kerb 2,230 kg",
+    "CarsGuide 'Big shake-up for ballistic EV' (3 Dec 2025, upd. 5 Mar 2026): IONIQ 5 N $115,000 before on-roads, 478 kW / 770 Nm with boost",
+    "carsales 'Hyundai IONIQ 5 2026 overview' (N): 84.0 kWh, 448 km",
+    "CarExpert 'Kia EV6 GT (2026) price & specs' https://www.carexpert.com.au/kia/ev6/2026-gt-suv-4x4-electric-jsfkwag520260115 : $102,142, 478 kW (175 kW front + 303 kW rear), 770 Nm, 84 kWh, 450 km WLTP, kerb 2,220 kg",
+    "EV Central 2026 EV6 GT review: 448 kW / 740 Nm normal, 478 kW / 770 Nm in launch control; 84 kWh; 450 km WLTP",
+    "Price note: CarExpert's Jan 2026 pricing news lists the EV6 GT at $99,660 before on-roads; video uses the CarExpert variant page figure ($102,142) for like-for-like with the IONIQ 5 N page",
+    "Dropped: 0-100 (3.4 vs 3.5 s claims vary by source) and towing (EV6 GT listed as both 1,600 and 1,800 kg)"
+  ]
+}

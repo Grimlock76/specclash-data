@@ -1,0 +1,32 @@
+{
+  "makeA": "Ford",
+  "makeB": "Toyota",
+  "eyebrow": "Best-Selling Utes · 2026",
+  "a": "Ranger XLT",
+  "b": "HiLux SR5",
+  "hook": "Australia's two favourite utes. New-gen HiLux vs the Ranger. Same torque, same towing, $2,100 apart.",
+  "cta": "Ranger or HiLux? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "2.0 bi-turbo diesel", "b": "2.8 diesel 48V", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "154 kW", "b": "150 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "500 Nm", "b": "500 Nm", "m": "high" },
+    { "g": "Work ready", "l": "Payload", "a": "1,021 kg", "b": "965 kg", "m": "high" },
+    { "g": "Work ready", "l": "Weight (kerb)", "a": "2,209 kg", "b": "2,155 kg", "m": "low" },
+    { "g": "The wallet", "l": "Price (+ORC)", "a": "$63,890", "b": "$65,990", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Ten gears vs six",
+      "a": "Twin-turbo four-cylinder and a 10-speed auto. More payload and a smaller price.",
+      "b": "All-new HiLux with a 48V mild-hybrid helping the 2.8. Lighter, and the Toyota badge farmers trust.",
+      "take": "Both tow 3,500 kg and use 7.2 L/100km. It comes down to badge loyalty."
+    }
+  ],
+  "_sources": [
+    "CarExpert 'Ford Ranger XLT (2026) price & specs' (2.0L double cab utility 4x4 diesel auto) https://www.carexpert.com.au/ford/ranger/2026-xlt-2l-utility-4x4-diesel-automatic-jmwwk55s20260901 : $63,890 before on-roads, 2.0L 4cyl diesel, 154 kW, 500 Nm, 7.2 L/100km, kerb 2,209 kg, 3,500 kg braked, payload 1,021 kg, 10-speed auto",
+    "CarExpert 'Toyota HiLux SR5 (2026) price & specs' (2.8L pickup crew cab 4x4 auto) https://www.carexpert.com.au/toyota/hilux/2026-sr5-2-8l-utility-4x4-diesel-automatic-jo8gwkkm20251112 : $65,990, 150 kW, 500 Nm, 7.2 L/100km, kerb 2,155 kg, 3,500 kg braked, payload 965 kg, 6-speed auto, 48V belt-integrated starter generator",
+    "CarExpert '2026 Toyota HiLux price and specs' https://www.carexpert.com.au/car-news/2026-toyota-hilux-price-and-specs : SR5 2.8 48V 6AT double-cab pickup $65,990 before on-roads; on sale 9 Dec 2025",
+    "0-100 dropped: no like-for-like published test found for both"
+  ]
+}

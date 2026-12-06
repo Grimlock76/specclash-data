@@ -1,0 +1,31 @@
+{
+  "makeA": "Holden",
+  "makeB": "Ford",
+  "eyebrow": "VX II vs AU III · 2002",
+  "a": "Commodore SS",
+  "b": "Falcon XR8",
+  "hook": "The Gen III 5.7 vs Ford's pushrod 5.0. Both manual, $2,500 apart. Who really had the better V8?",
+  "cta": "SS or XR8? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "5.7 V8 Gen III", "b": "5.0 V8", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "225 kW", "b": "220 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "460 Nm", "b": "435 Nm", "m": "high" },
+    { "g": "Feel", "l": "Weight (kerb)", "a": "1,602 kg", "b": "1,500 kg", "m": "low" },
+    { "g": "Feel", "l": "Fuel city (L/100km)", "a": "13", "b": "15", "m": "low" },
+    { "g": "The wallet", "l": "Price new", "a": "$47,370", "b": "$49,880", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Six gears vs five",
+      "a": "The American Gen III with a six-speed manual. More grunt, cheaper, and easier on fuel.",
+      "b": "Ford's last pushrod XR8 before the BA arrived. Five-speed manual and 100 kg lighter.",
+      "take": "Holden won the spec sheet. Ford had the lighter car."
+    }
+  ],
+  "_sources": [
+    "carsales 'Holden Commodore 2001 overview' (SS, VX II, 6-speed manual) https://www.carsales.com.au/research/holden/commodore/2001/ss/aa5d34b4-4349-485b-9903-d3f3060453db/ : $47,370 when new, 5.7 L GEN III V8, 225 kW @ 5200, 460 Nm @ 4400, 13 city / 7.4 hwy L/100km, kerb 1602 kg",
+    "carsales 'Ford Falcon 2002 overview' (XR8, AU III, 5-speed manual) https://www.carsales.com.au/research/ford/falcon/2002/xr8/3aef321b-e4c0-41db-8673-d5c7b989c6dd/ : $49,880 when new, 5.0 L pushrod V8, 220 kW @ 5250, 435 Nm @ 4000, 15 city / 9 hwy L/100km, kerb 1500 kg",
+    "0-100 dropped: no matching published test found for both manuals"
+  ]
+}
