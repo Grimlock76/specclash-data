@@ -210,3 +210,13 @@ Carsales lists about 2,000 classic variants with structure and price but no powe
 - **App:** power now shows a "~" when it is an estimate (only the HDT VK Retro uses this so far).
 - **Engine labels:** flat engines (911, Boxster, Beetle, early Transporter, Subaru) now show "H" instead of "I". Carsales calls them "Horizontal", and the importer didn't know that word.
 - **Still unfilled:** about 1,200 classic variants with no same-engine carsales entry nearby and no published figure found yet (mostly US trucks, the early HiAce, Crown, Rodeo and pre-war cars).
+
+## Rezvani (`supplement639.json`, Dec 2026)
+New make, 10 models, 98 trim-years: Tank (gen 1/2 2017–25 and gen 3 2026), Hercules 6x6, Vengeance, Arsenal, Knight, Beast (Atom-based 2015 and C8-based 2024–26), Beast Alpha, Beast X (2016 Atom-based and 2027 E-Ray-based), Dune, RR1.
+
+- Never sold here, so there's no carsales data. Power, torque, weight and quarter-mile figures are Rezvani's own claims as reported by the press; each entry's `src` names where they came from.
+- 0-100 times come from Rezvani's 0-60 mph claims, or are estimated, so they all show "~".
+- Prices are the US list price × 1.43 (USD→AUD, Dec 2026) and show "~". They're left blank where Rezvani only prices the conversion and the customer supplies the donor car (Knight, RR1), where there's no final price yet (Beast X, Dune), for options with no published price, and for the 2015–18 Atom-based cars.
+- Top speeds are set by hand from the donor car's limiter and tyre rating, because the gap-filler's power-to-weight curve gave 300+ km/h for lifted Wranglers. All are "~".
+- Arsenal supercharged V8: listed at Rezvani's quoted 700 hp. The same Escalade-V engine is 682 hp in the Vengeance.
+- Rebuild with `node scripts/add-rezvani.cjs && python3 scripts/add-rezvani-index.py`, then `node scripts/estimate-gaps.cjs --write` (and revert anything it touches outside supplement639).
