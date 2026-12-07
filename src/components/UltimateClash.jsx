@@ -4,6 +4,14 @@ import CarSilhouette from './CarSilhouette.jsx'
 import CountUp from './CountUp.jsx'
 import { pickArchetype } from '../utils/archetype.js'
 import { getBodyType } from '../utils/bodyType.js'
+import './UltimateClash.anim.css'
+
+// Verdict confetti: 18 sparks fanned out in a circle, in the winner's colour
+// (every third one white). Positions are fixed so recordings look the same.
+const SPARKS = Array.from({ length: 18 }, (_, i) => {
+  const ang = (i / 18) * Math.PI * 2, dist = 120 + (i % 3) * 55
+  return { x: `${Math.round(Math.cos(ang) * dist)}px`, y: `${Math.round(Math.sin(ang) * dist * 0.7)}px`, d: `${(i % 6) * 0.04}s`, white: i % 3 === 2 }
+})
 
 // Ultimate Clash: a full-screen, round-by-round face-off of the first two loaded
 // cars. Built to be watched (or screen-recorded), not read like the table.
@@ -110,7 +118,8 @@ export default function UltimateClash({ cars, onClose }) {
           <span style={{ width: `${100 - pull}%`, background: COLORS[b.idx] }} />
         </div>
         <div className="uc-score" aria-live="polite">
-          <b style={{ color: COLORS[a.idx] }}>{score[0]}</b><i>–</i><b style={{ color: COLORS[b.idx] }}>{score[1]}</b>
+          {/* keyed on the value so the pop replays each time a side scores */}
+          <b key={`a${score[0]}`} style={{ color: COLORS[a.idx] }}>{score[0]}</b><i>–</i><b key={`b${score[1]}`} style={{ color: COLORS[b.idx] }}>{score[1]}</b>
         </div>
 
         {stage === -1 && (
@@ -157,6 +166,13 @@ export default function UltimateClash({ cars, onClose }) {
 
         {stage >= total && (
           <div className="uc-verdict">
+            {leader !== -1 && (
+              <div className="uc-sparks" aria-hidden="true">
+                {SPARKS.map((s, i) => (
+                  <i key={i} style={{ '--x': s.x, '--y': s.y, '--d': s.d, '--c': s.white ? '#fff' : COLORS[[a, b][leader].idx] }} />
+                ))}
+              </div>
+            )}
             <div className="uc-vlabel">{leader === -1 ? 'All square' : 'Winner on paper'}</div>
             <div className="uc-vname" style={{ '--c': leader === -1 ? '#fff' : COLORS[[a, b][leader].idx] }}>
               {leader === -1 ? 'Dead heat' : name([a, b][leader])}

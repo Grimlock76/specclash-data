@@ -1,0 +1,94 @@
+/* Ultimate Clash: animation layer (Dec 2026).
+   Loaded after index.css by UltimateClash.jsx, so these rules sit on top of
+   the base .uc styles. Pure CSS, so screen recordings capture it 1:1.
+   Everything here switches off under prefers-reduced-motion. */
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* ── intro: cars charge in, VS slams down, screen flashes ─────────────── */
+  .uc .uc-intro { position: relative; }
+  .uc .uc-intro::after {                       /* white flash on the VS hit */
+    content: ''; position: absolute; inset: -40vh -40vw; pointer-events: none;
+    background: #fff; opacity: 0;
+    animation: ucFlash 0.5s ease-out 1.05s both;
+  }
+  .uc .uc-in-left  { animation: ucChargeL 0.9s cubic-bezier(.2,1.25,.4,1) 0.15s both; }
+  .uc .uc-in-right { animation: ucChargeR 0.9s cubic-bezier(.2,1.25,.4,1) 0.15s both; }
+  .uc .uc-in-left svg, .uc .uc-in-right svg { animation: ucRumble 0.18s linear 1.1s 6; }
+  .uc .uc-vs {
+    animation: ucSlam 0.55s cubic-bezier(.3,1.6,.5,1) 0.9s both, ucPulseText 1.6s ease-in-out 1.6s infinite;
+  }
+  .uc .uc-name, .uc .uc-trim { animation: ucRise 0.5s ease-out 1.25s both; }
+  .uc .uc-stage:has(.uc-intro) { animation: ucShake 0.4s ease-out 1.05s; }
+
+  /* ── rounds ──────────────────────────────────────────────────────────── */
+  .uc .uc-round { animation: ucRoundIn 0.45s cubic-bezier(.2,1.2,.4,1) both; }
+  .uc .uc-rnum { animation: ucRise 0.35s ease-out both; }
+  .uc .uc-rlabel { animation: ucStamp 0.5s cubic-bezier(.3,1.6,.5,1) 0.05s both; }
+  .uc .uc-row:nth-of-type(1) { animation: ucSlideL 0.45s ease-out 0.15s both; }
+  .uc .uc-row:nth-of-type(2) { animation: ucSlideR 0.45s ease-out 0.25s both; }
+  .uc .uc-fill {
+    transform-origin: left center;
+    animation: ucFill 1.2s cubic-bezier(.2,.8,.2,1) 0.3s both;
+    box-shadow: 0 0 0 transparent;
+  }
+  /* winner: bar glows in its own colour once the count-up lands */
+  .uc .uc-win .uc-fill { animation: ucFill 1.2s cubic-bezier(.2,.8,.2,1) 0.3s both, ucBarGlow 1s ease-in-out 1.5s infinite alternate; }
+  .uc .uc-win .uc-val { animation: ucWinPop 0.45s cubic-bezier(.3,1.8,.5,1) 1.5s both; }
+  .uc .uc-arrow { display: inline-block; animation: ucArrow 0.5s cubic-bezier(.3,1.8,.5,1) 1.5s both; }
+  .uc .uc-lose { transition: opacity 0.5s 1.5s, filter 0.5s 1.5s; }
+  .uc .uc-lose .uc-val, .uc .uc-lose .uc-who { animation: ucDim 0.5s ease-out 1.5s both; }
+  .uc .uc-rverdict { animation: ucRise 0.4s ease-out 1.75s both; }
+
+  /* ── score + tug-of-war ──────────────────────────────────────────────── */
+  .uc .uc-tug span { transition: width 0.8s cubic-bezier(.3,1.4,.5,1); }
+  .uc .uc-score b { display: inline-block; animation: ucScorePop 0.5s cubic-bezier(.3,1.8,.5,1) both; }
+
+  /* ── verdict: winner zooms in, sparks burst, summary ticks down ──────── */
+  .uc .uc-verdict { position: relative; }
+  .uc .uc-vlabel { animation: ucRise 0.4s ease-out both; }
+  .uc .uc-vname {
+    animation: ucZoomWin 0.8s cubic-bezier(.2,1.5,.4,1) 0.2s both, ucNameGlow 1.4s ease-in-out 1s infinite alternate;
+  }
+  .uc .uc-vscore { animation: ucStamp 0.5s cubic-bezier(.3,1.6,.5,1) 0.7s both; }
+  .uc .uc-summary li { animation: ucSlideL 0.35s ease-out both; }
+  .uc .uc-summary li:nth-child(1) { animation-delay: 0.9s; }
+  .uc .uc-summary li:nth-child(2) { animation-delay: 0.98s; }
+  .uc .uc-summary li:nth-child(3) { animation-delay: 1.06s; }
+  .uc .uc-summary li:nth-child(4) { animation-delay: 1.14s; }
+  .uc .uc-summary li:nth-child(5) { animation-delay: 1.22s; }
+  .uc .uc-summary li:nth-child(6) { animation-delay: 1.3s; }
+  .uc .uc-summary li:nth-child(7) { animation-delay: 1.38s; }
+  .uc .uc-summary li:nth-child(8) { animation-delay: 1.46s; }
+  .uc .uc-summary li:nth-child(9) { animation-delay: 1.54s; }
+  .uc .uc-actions { animation: ucRise 0.4s ease-out 1.7s both; }
+
+  .uc-sparks { position: absolute; left: 50%; top: 22%; width: 0; height: 0; pointer-events: none; }
+  .uc-sparks i {
+    position: absolute; left: 0; top: 0; width: 8px; height: 8px; border-radius: 2px;
+    background: var(--c, #fff); opacity: 0;
+    animation: ucSpark 1.1s cubic-bezier(.1,.8,.3,1) calc(0.45s + var(--d, 0s)) both;
+  }
+}
+
+@keyframes ucFlash   { 0% { opacity: 0 } 8% { opacity: .55 } 100% { opacity: 0 } }
+@keyframes ucChargeL { 0% { transform: translateX(-120vw) skewX(-12deg) } 70% { transform: translateX(4vw) skewX(6deg) } 100% { transform: none } }
+@keyframes ucChargeR { 0% { transform: translateX(120vw) skewX(12deg) } 70% { transform: translateX(-4vw) skewX(-6deg) } 100% { transform: none } }
+@keyframes ucRumble  { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-1.5px) } }
+@keyframes ucSlam    { 0% { transform: scale(4) rotate(-12deg); opacity: 0 } 60% { transform: scale(.85) rotate(3deg); opacity: 1 } 100% { transform: none; opacity: 1 } }
+@keyframes ucPulseText { 0%,100% { text-shadow: 0 0 0 transparent } 50% { text-shadow: 0 0 24px rgba(169,112,255,.9) } }
+@keyframes ucShake   { 0%,100% { transform: none } 20% { transform: translate(-6px,3px) } 40% { transform: translate(5px,-4px) } 60% { transform: translate(-3px,2px) } 80% { transform: translate(2px,-1px) } }
+@keyframes ucRise    { from { transform: translateY(14px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes ucRoundIn { from { transform: scale(.92); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes ucStamp   { 0% { transform: scale(2.4); opacity: 0; letter-spacing: .4em } 60% { transform: scale(.94); opacity: 1 } 100% { transform: none; opacity: 1 } }
+@keyframes ucSlideL  { from { transform: translateX(-40px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes ucSlideR  { from { transform: translateX(40px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes ucFill    { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+@keyframes ucBarGlow { from { box-shadow: 0 0 4px var(--c) } to { box-shadow: 0 0 18px var(--c), 0 0 34px var(--c) } }
+@keyframes ucWinPop  { 0% { transform: scale(1) } 50% { transform: scale(1.22) } 100% { transform: scale(1.08) } }
+@keyframes ucArrow   { from { transform: translateY(10px) scale(0); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes ucDim     { to { opacity: .45; filter: grayscale(.6) } }
+@keyframes ucScorePop { 0% { transform: scale(2); filter: brightness(2) } 100% { transform: none; filter: none } }
+@keyframes ucZoomWin { 0% { transform: scale(.2); opacity: 0; filter: blur(8px) } 70% { transform: scale(1.12); opacity: 1; filter: none } 100% { transform: none; opacity: 1 } }
+@keyframes ucNameGlow { from { text-shadow: 0 0 6px var(--c) } to { text-shadow: 0 0 22px var(--c), 0 0 44px var(--c) } }
+@keyframes ucSpark   { 0% { transform: translate(0,0) scale(1) rotate(0); opacity: 1 } 100% { transform: translate(var(--x), var(--y)) scale(.3) rotate(540deg); opacity: 0 } }

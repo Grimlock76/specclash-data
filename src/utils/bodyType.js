@@ -1,8 +1,11 @@
-const BODY_TYPES = ['All', 'Sedan', 'Wagon', 'Ute', 'SUV', 'Coupe', 'Hatch', 'Van']
+const BODY_TYPES = ['All', 'Sedan', 'Wagon', 'Ute', 'SUV', 'Coupe', 'Hatch', 'Van', '6x6']
 
 function baseBodyType(model, trim = '') {
   const m = model.toLowerCase()
   const t = trim.toLowerCase()
+
+  // Six-wheelers get their own category (Rezvani Hercules 6x6, Brabus XLP 800 6x6, G 63 AMG 6x6…)
+  if (/\b6x6\b|\b6×6\b/.test(m) || /\b6x6\b|\b6×6\b/.test(t)) return '6x6'
 
   // Trim-level checks first (specific trims within mixed models)
   if (/sportwagon|wagon|\bshooting brake\b|\balltrack\b|\bavant\b|\badventra\b/.test(t)) return 'Wagon'
@@ -582,6 +585,17 @@ function getBodyType(model, trim = '', make = '') {
   if (make === 'HSV' && (m === 'gts' || m === 'manta')) return 'Sedan'
   if (make === 'FPV' && m === 'gt') return 'Sedan'
   if (make === 'Bugatti' && m === 'eb110') return 'Coupe'
+  if (make === 'Rezvani') {
+    if (/6x6/.test(m)) return '6x6'
+    if (/\btank\b|vengeance|arsenal|knight/.test(m)) return 'SUV'
+    return 'Coupe'                                // Beast, Beast Alpha, Beast X, Dune, RR1
+  }
+  if (make === 'Brabus') {
+    if (/6x6/.test(t)) return '6x6'
+    if (/pickup/.test(m)) return 'Ute'
+    if (m === 'gt coupe' || m === 'continental gt' || (m === 'rocket' && /gtc/.test(t))) return 'Coupe'
+    if (m === 'rocket') return 'Wagon'            // Rocket GTS is a shooting brake
+  }
   const base = baseBodyType(model, trim)
   // Two-door supercars were falling through to the Sedan default (F355, F430, McLaren F1, P1…)
   if (base === 'Sedan' && SUPERCAR_MAKES.has(make)) return 'Coupe'

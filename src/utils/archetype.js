@@ -20,7 +20,7 @@ export function pickArchetype(bodyType, { year, make, model, trim } = {}) {
   const y = +year || 2015
   const m = (model || '').toLowerCase()
   const mt = `${model || ''} ${trim || ''}`
-  const notTall = !['SUV', 'Ute', 'Van', 'Wagon'].includes(bodyType)
+  const notTall = !['SUV', 'Ute', 'Van', 'Wagon', '6x6'].includes(bodyType)
   if (notTall && OPEN_TOP.test(mt)) return 'convertible'
   // Exotic makes get the wedge whatever their nominal body type (except
   // genuine SUVs/utes/vans like the Purosangue or Urus).
@@ -33,6 +33,7 @@ export function pickArchetype(bodyType, { year, make, model, trim } = {}) {
     case 'SUV': return (y < 1996 || BOXY_4X4.test(m)) ? 'fourWD' : 'suv'
     case 'Ute': return (CAR_UTE.test(m) || y < 1985) ? 'streetUte' : 'dualCab'
     case 'Van': return 'van'
+    case '6x6': return 'sixWheeler'
     default: return 'sedan'
   }
 }

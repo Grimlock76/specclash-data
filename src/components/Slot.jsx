@@ -39,7 +39,7 @@ function buildTrimGroups(trims, modelYears) {
 }
 const BODY_LABELS = {
   All: '— Body Type —', Sedan: 'Sedan', Wagon: 'Wagon',
-  Ute: 'Ute', SUV: 'SUV', Coupe: 'Coupe', Hatch: 'Hatchback', Van: 'Van / Commercial'
+  Ute: 'Ute', SUV: 'SUV', Coupe: 'Coupe', Hatch: 'Hatchback', Van: 'Van / Commercial', '6x6': '6x6'
 }
 
 export default function Slot({ index, initial, onResult, onClear }) {

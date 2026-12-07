@@ -195,6 +195,23 @@ export const SHAPES = {
     ],
     wheels: [{ x: 68, y: 94, k: 'mud' }, { x: 236, y: 94, k: 'mud' }],
   },
+
+  // Six-wheeler (Dec 2026): dual-cab front end, long tub over two rear axles
+  // with a sports bar. Rezvani Hercules 6x6, Brabus XLP 800 6x6, G 63 6x6.
+  sixWheeler: {
+    dx: 0, dy: -18, shadow: [149, 119, 148],
+    pre: [RAILS('M8,39 L134,39 M20,39 L20,44 M76,39 L76,44 M130,39 L130,44'), TRIM('M126,44 L132,26 L138,26 L138,44 Z')],
+    body: 'M4,80 L4,44 L138,44 L142,16 C143,12 146,10 152,10 L196,10 C204,10 208,14 214,22 L228,40 L278,44 C288,45 294,50 294,58 L294,76 L288,80 L272.1,80 A31,31 0 0 0 215.9,80 L134.1,80 A31,31 0 0 0 77.9,80 L72.1,80 A31,31 0 0 0 15.9,80 Z',
+    glass: 'M148,16 L176,16 L176,38 L146,38 Z M182,16 L198,16 C204,16 208,19 212,24 L224,38 L182,38 Z',
+    post: [
+      LINE('M139,44 L139,80 M144,38 L144,76 L222,76 L224,38 M179,38 L179,76 M228,47 L288,51 M12,46 L12,79 M75,46 L75,52'),
+      HANDLES([164, 43], [206, 43]), FUEL(120, 54),
+      FLARES('M13.7,80 A33,33 0 0 1 74.3,80 M75.7,80 A33,33 0 0 1 136.3,80 M213.7,80 A33,33 0 0 1 274.3,80', 4.5),
+      TRIM('M278,76 L294,72 L294,78 L286,84 L276,84 Z'),
+      HEAD('M285,49 L294,52 L294,58 L285,56 Z'), TAILL('M4,46 L10,46 L10,57 L4,57 Z'),
+    ],
+    wheels: [{ x: 44, y: 93, k: 'mud25' }, { x: 106, y: 93, k: 'mud25' }, { x: 244, y: 93, k: 'mud25' }],
+  },
 }
 
 // Old archetype keys (v1 lineup) → v2 shapes. Era-specific old-school shapes
