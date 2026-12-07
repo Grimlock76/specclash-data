@@ -220,3 +220,26 @@ New make, 10 models, 98 trim-years: Tank (gen 1/2 2017–25 and gen 3 2026), Her
 - Top speeds are set by hand from the donor car's limiter and tyre rating, because the gap-filler's power-to-weight curve gave 300+ km/h for lifted Wranglers. All are "~".
 - Arsenal supercharged V8: listed at Rezvani's quoted 700 hp. The same Escalade-V engine is 682 hp in the Vengeance.
 - Rebuild with `node scripts/add-rezvani.cjs && python3 scripts/add-rezvani-index.py`, then `node scripts/estimate-gaps.cjs --write` (and revert anything it touches outside supplement639).
+
+## Brabus (`supplement640.json`, Dec 2026)
+New make, 12 models, 50 trim-years of Brabus complete cars from 2018 to 2026:
+- G-Class: 700 Widestar, 800 (W463A and W465), XL 800, 800 Cabrio, 900 Rocket Edition (W463A and W465)
+- G-Class Pickup: P 900 Rocket Edition, XLP 800 Adventure, XLP 800 6x6 Adventure (W463A and W465)
+- GT 4-Door: Rocket 900, Rocket 1000
+- GT Coupe: 1000
+- Rocket: GTS, GTC
+- GLE Coupe: 900 Rocket Edition
+- S-Class: 1000
+- Cullinan: 700
+- Ghost: 700
+- Continental GT: 900 Superblack Coupe, 900 Cabrio
+- Urus: 900
+- 911 Turbo S: 820 Cabriolet
+
+Notes:
+- Power, torque, 0-100, top speed and fuel are Brabus's published figures. 0-100 is marked claimed. Brabus quotes metric hp, so kW comes straight from Brabus.
+- Prices are Brabus's net export price (ex German VAT) × 1.66 EUR→AUD and show "~". Several are prices of cars Brabus has listed for sale, not a base list price. Cars that are "price on request" have no price.
+- Weights are Brabus or press figures where published, otherwise the donor car's kerb weight with "~".
+- Fuel uses the app's convention: fc = city, fh = highway, fx = combined. PHEVs use the charge-depleted combined figure.
+- Smart Brabus models stay under Smart.
+- Rebuild with `python3 scripts/add-brabus.py`, then `node scripts/estimate-gaps.cjs --write` (and revert anything it touches outside supplement640).

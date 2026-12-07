@@ -161,7 +161,7 @@ const TOP = {
   'Dune|800 Supercharged V10': 270, 'RR1|600': 310, 'RR1|750': 330,
   'Beast|300 Speedster': 250, 'Beast|500 Speedster': 270, 'Beast X|700 Atom-based': 290,
 }
-// Mild-hybrid 2.0T: the fuel curve reads it as a full hybrid, so scale from the V6 instead
+// Mild-hybrid 2.0T: the fuel curve reads it as a full hybrid, so scale from the V6 instead (fc = city, fh = highway, fx = combined)
 const FUEL = { 'Tank|2.0 Turbo Hybrid': { fc: 12.0, fh: 6.6, fx: 9.6 } }
 for (const [key, e] of Object.entries(specs)) {
   const [, model, , trim] = key.split('|')
