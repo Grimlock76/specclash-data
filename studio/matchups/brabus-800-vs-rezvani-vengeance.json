@@ -1,0 +1,33 @@
+{
+  "makeA": "Brabus",
+  "makeB": "Rezvani",
+  "eyebrow": "Apocalypse SUVs · 2026",
+  "a": "Brabus 800",
+  "b": "Rezvani Vengeance",
+  "hook": "A tuned G 63 vs a bulletproof Escalade from a video game. Both V8. Over $250k apart.",
+  "cta": "Brabus or Rezvani? Pick your bunker 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "4.0 TT V8", "b": "6.2 s/c V8", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "588 kW", "b": "509 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "1,000 Nm", "b": "885 Nm", "m": "high" },
+    { "g": "On the road", "l": "0-100 km/h", "a": "4.0 s", "b": "~5.0 s", "m": "low" },
+    { "g": "On the road", "l": "Top speed", "a": "240 km/h", "b": "~200 km/h", "m": "high" },
+    { "g": "Bunker life", "l": "Seats", "a": "5", "b": "8", "m": "high" },
+    { "g": "The wallet", "l": "Price (converted to AUD)", "a": "~$840,000", "b": "~$586,000", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Missile vs bunker",
+      "a": "An AMG G 63 rebuilt in Bottrop with bigger turbos. 1,000 Nm and 100 km/h in 4.0 seconds.",
+      "b": "Escalade-V running gear under sci-fi armour. Options include bulletproof glass, thermal night vision and electrified door handles.",
+      "take": "One gets you out fast. The other means you never have to leave."
+    }
+  ],
+  "_sources": [
+    "Brabus 800 (W465 Mercedes-AMG G 63), brabus.com: 3,982 cc twin-turbo V8 (PowerXtra B40S-800), 588 kW / 800 hp, 1,000 Nm, 0-100 4.0 s, 240 km/h limited, 5 seats; Brabus-listed car EUR 506,298 net (~AU$840k converted, as in Spec-Clash data)",
+    "Rezvani Vengeance supercharged, Wikipedia / TopGear PH / Men's Gear / TFL Truck: Escalade-V 6.2 supercharged V8, 682 hp (509 kW), 653 lb-ft (885 Nm), 10-speed auto, up to 8 seats; US$285,000 base (Jan 2023) + supercharged option (~AU$586k converted, as in Spec-Clash data)",
+    "Estimates (~): Vengeance 0-100 and top speed are not published by Rezvani; based on the Escalade-V with extra weight and 35-inch tyres",
+    "Military/armour options (bulletproof glass, thermal night vision, electrified door handles): duPont Registry"
+  ]
+}

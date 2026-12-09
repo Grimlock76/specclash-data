@@ -370,7 +370,7 @@ try{state=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){state=null}
 if(!state||!state.specs)state=structuredClone(PRESETS.aussie);
 /* Make colours: the car glows in this when it wins a spec */
 const MAKE_COLOURS={Holden:"#ff2b2b",HSV:"#ff2b2b",Ford:"#2f7dff",FPV:"#2f7dff",Nissan:"#3aa0ff",Toyota:"#ff3b41",
-  Subaru:"#4f7dff",Mitsubishi:"#ff3b41",Mazda:"#d9d9d9",Honda:"#ff3b41",Kia:"#ff4d6d",Hyundai:"#4f8cff",White:"#ffffff"};
+  Subaru:"#4f7dff",Mitsubishi:"#ff3b41",Mazda:"#d9d9d9",Honda:"#ff3b41",Kia:"#ff4d6d",Hyundai:"#4f8cff",Brabus:"#ff2b2b",Rezvani:"#2f7dff",White:"#ffffff"};
 if(!state.makeA)state.makeA="Holden";
 if(!state.makeB)state.makeB="Ford";
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
