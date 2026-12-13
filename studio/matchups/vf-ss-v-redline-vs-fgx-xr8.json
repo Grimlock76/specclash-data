@@ -1,0 +1,33 @@
+{
+  "makeA": "Holden",
+  "makeB": "Ford",
+  "eyebrow": "VF II vs FG X · The Last Ones",
+  "a": "SS-V Redline",
+  "b": "Falcon XR8",
+  "hook": "The final Aussie-built V8s. 6.2 LS3 vs a supercharged 5.0 Coyote. Same torque, $1,500 apart.",
+  "cta": "Redline or XR8? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "6.2 V8 LS3", "b": "5.0 V8 supercharged", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "304 kW", "b": "335 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "570 Nm", "b": "570 Nm", "m": "high" },
+    { "g": "Feel", "l": "Weight (tare)", "a": "1,748 kg", "b": "1,815 kg", "m": "low" },
+    { "g": "Feel", "l": "Fuel combined (L/100km)", "a": "12.6", "b": "13.6", "m": "low" },
+    { "g": "Work ready", "l": "Towing (braked)", "a": "1,600 kg", "b": "1,200 kg", "m": "high" },
+    { "g": "The wallet", "l": "Price new", "a": "$54,990", "b": "$53,490", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "End of an era",
+      "a": "Big naturally aspirated LS3, six-speed manual, Brembos. Lighter, thirstier-sounding and it tows more.",
+      "b": "Blown Coyote with 31 kW extra and torque from just 2,200 rpm. The last Falcon XR8, and it was cheaper.",
+      "take": "Ford had the power. Holden had everything else on paper."
+    }
+  ],
+  "_sources": [
+    "carsales 'Holden Commodore 2017 overview' (SS-V Redline, VF Series II, 6-speed manual sedan) https://www.carsales.com.au/research/holden/commodore/2017/ss-v-redline/7aa90427-0ec4-4bcc-ab98-3371a5a6be49/ : $54,990 when new, 6.2 L LS3 V8, 304 kW @ 6000, 570 Nm @ 4400, 12.6 L/100km combined, tare 1748 kg, 1600 kg braked towing",
+    "carsales 'Ford Falcon 2016 overview' (XR8, FG X, 6-speed manual) https://www.carsales.com.au/research/ford/falcon/2016/xr8/4acaf2f4-572f-4994-99c4-c9e925a50d2c/ : $53,490 when new, 5.0 L supercharged V8, 335 kW @ 5750, 570 Nm @ 2200-5500, 13.6 L/100km combined, tare 1815 kg (kerb 1858), 1200 kg braked towing",
+    "Weight compared as tare because carsales lists no kerb weight for the Holden",
+    "0-100 dropped: no like-for-like published test found for both manuals"
+  ]
+}

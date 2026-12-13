@@ -1,0 +1,77 @@
+{
+  "makeA": "Toyota",
+  "makeB": "Kia",
+  "eyebrow": "7-Seat Hybrids · 2026",
+  "a": "Kluger Grande",
+  "b": "Sorento GT-Line",
+  "hook": "Two top-spec seven-seat hybrids. Almost the same fuel use. One's $10,450 cheaper.",
+  "cta": "Kluger or Sorento? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    {
+      "g": "Engine room",
+      "l": "Engine",
+      "a": "2.5 hybrid AWD",
+      "b": "1.6 turbo hybrid AWD",
+      "m": "none"
+    },
+    {
+      "g": "Engine room",
+      "l": "Gearbox",
+      "a": "CVT",
+      "b": "6-speed auto",
+      "m": "none"
+    },
+    {
+      "g": "Engine room",
+      "l": "Power (combined)",
+      "a": "184 kW",
+      "b": "169 kW",
+      "m": "high"
+    },
+    {
+      "g": "Family duty",
+      "l": "Fuel combined (L/100km)",
+      "a": "5.6",
+      "b": "5.7",
+      "m": "low"
+    },
+    {
+      "g": "Family duty",
+      "l": "Weight (kerb)",
+      "a": "2,095 kg",
+      "b": "1,972 kg",
+      "m": "low"
+    },
+    {
+      "g": "Family duty",
+      "l": "Towing (braked)",
+      "a": "2,000 kg",
+      "b": "1,650 kg",
+      "m": "high"
+    },
+    {
+      "g": "The wallet",
+      "l": "Price (+ORC)",
+      "a": "$85,065",
+      "b": "$74,615",
+      "m": "low"
+    }
+  ],
+  "stories": [
+    {
+      "t": "Badge vs bang for buck",
+      "a": "More power, tows 350 kg more and sips 0.1 L less. Toyota's resale and that hybrid track record.",
+      "b": "Turbo hybrid with a proper six-speed auto. Lighter, loaded GT-Line kit and over ten grand cheaper.",
+      "take": "Toyota wins the specs by a hair. Kia wins the wallet by a mile."
+    }
+  ],
+  "_sources": [
+    "CarExpert 'Toyota Kluger Grande (2026) price & specs' (2.5L hybrid 4x4) https://www.carexpert.com.au/toyota/kluger/2026-grande-2-5l-suv-4x4-petrol-automatic-jsaksmfs20260701 : $85,065 before on-roads, 184 kW, 5.6 L/100km, kerb 2,095 kg, 2,000 kg braked, 7 seats",
+    "CarsGuide 'Toyota hybrid SUV price jump' https://www.carsguide.com.au/car-news/toyota-hybrid-suv-price-jump-2026-toyota-kluger-spec-and-cost-of-entry-rise-as-non-hybrid : confirms 184 kW from 2.5L hybrid; Grande Hybrid AWD only Grande grade (listed $84,080 as of Mar 2026; CarExpert's July 2026 listing used)",
+    "CarExpert 'Kia Sorento GT-Line (2027) price & specs' (1.6L turbo hybrid 4x4, 6-speed auto) https://www.carexpert.com.au/kia/sorento/2027-gt-line-1-6l-suv-4x4-petrol-automatic-jsf8gfoo20260515 : $74,615 before on-roads, 169 kW combined, 350 Nm, 5.7 L/100km, kerb 1,972 kg, 1,650 kg braked, 7 seats",
+    "Torque dropped: Toyota quotes engine-only torque (242 Nm) while Kia quotes system torque, not comparable",
+    "0-100 dropped: Kluger 8.4 s listed but no matching figure for the Sorento",
+    "Gearbox: CarsGuide (Kluger hybrid uses a CVT) and CarExpert (Sorento 6-speed automatic), same pages as above"
+  ]
+}

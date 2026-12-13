@@ -7,67 +7,8 @@ X-WR-CALNAME:Spec Clash posts
 X-WR-TIMEZONE:Australia/Perth
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
-UID:prado-gxl-vs-everest-sport-v6@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
-DTSTART:20261117T101000Z
-DTEND:20261117T102500Z
-SUMMARY:Post TikTok: Prado 250 GXL vs Everest Sport V6
-DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
- on:\nNew Prado vs the V6 Everest. Ford has the grunt and the cheaper stic
- ker\, Toyota has the range. Which one's doing the lap of Oz? 👇\n#prado #
- fordeverest #4x4australia #4wd #caravanning #carsoftiktok #specclash\n\nS
- ound ideas:\n- Search 'road trip' or 'outback' for an open-road vibe\n- S
- earch 'country rock' for something with a bit of dirt on it\n- Any sound 
- from your For You page that keeps popping up this week
-URL:https://spec-clash.vercel.app/queue/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Post Prado 250 GXL vs Everest Sport V6 in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:nissan-z-vs-gr-supra-gts@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
-DTSTART:20261119T092500Z
-DTEND:20261119T094000Z
-SUMMARY:Post TikTok: Nissan Z vs GR Supra GTS
-DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
- on:\nZ has more power and costs $21k less. Supra has more torque and BMW 
- bones. Real JDM or half German? 👇\n#nissanz #supra #grsupra #jdm #nissan
-  #carsoftiktok #specclash\n\nSound ideas:\n- Search 'eurobeat' or 'initia
- l d' and pick a remix\n- Search 'phonk drift' for a heavy drop on the pow
- er reveal\n- Search 'tokyo night drive' for something chilled and moody
-URL:https://spec-clash.vercel.app/queue/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Post Nissan Z vs GR Supra GTS in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:xr8-sprint-vs-clubsport-r8-lsa@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
-DTSTART:20261121T104500Z
-DTEND:20261121T110000Z
-SUMMARY:Post TikTok: Falcon XR8 Sprint vs HSV Clubsport R8 LSA
-DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
- on:\nThe last blown Falcon vs the blown Clubsport. Same strip\, same day\
- , half a second apart and $21k apart. Sprint or LSA? 👇\n#xr8sprint #falc
- on #hsv #clubsport #holdenvsford #aussiemuscle #specclash\n\nSound ideas:
- \n- Search 'supercharger whine' or 'V8 launch' for a real engine note\n- 
- Search 'aussie rock' for a pub-anthem feel\n- A trending Holden vs Ford m
- eme sound to get the comments going
-URL:https://spec-clash.vercel.app/queue/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Post Falcon XR8 Sprint vs HSV Clubsport R8 LSA in 15 min
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:tasman-xpro-vs-ranger-wildtrak@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261124T095000Z
 DTEND:20261124T100500Z
 SUMMARY:Post TikTok: Kia Tasman X-Pro vs Ranger Wildtrak
@@ -88,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:civic-type-r-vs-gr-corolla@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261126T103500Z
 DTEND:20261126T105000Z
 SUMMARY:Post TikTok: Civic Type R vs GR Corolla GTS
@@ -108,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vz-ss-vs-bf-xr8@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261128T092000Z
 DTEND:20261128T093500Z
 SUMMARY:Post TikTok: VZ Commodore SS vs BF Falcon XR8
@@ -128,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:triton-gsr-vs-hilux-sr5@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261201T095500Z
 DTEND:20261201T101000Z
 SUMMARY:Post TikTok: Triton GSR vs HiLux SR5
@@ -149,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mx5-gt-sp-vs-gr86-gts@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261203T104000Z
 DTEND:20261203T105500Z
 SUMMARY:Post TikTok: Mazda MX-5 GT SP vs Toyota GR86 GTS
@@ -168,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ve-ss-vs-fg-xr8@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261205T091000Z
 DTEND:20261205T092500Z
 SUMMARY:Post TikTok: VE Commodore SS vs FG Falcon XR8
@@ -188,7 +129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rav4-gxl-hybrid-vs-cx5-gt-sp@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261208T101500Z
 DTEND:20261208T103000Z
 SUMMARY:Post TikTok: Toyota RAV4 GXL Hybrid vs Mazda CX-5 GT SP
@@ -208,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gr-yaris-vs-wrx-ts-spec-b@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261210T094500Z
 DTEND:20261210T100000Z
 SUMMARY:Post TikTok: Toyota GR Yaris GTS vs Subaru WRX tS Spec B
@@ -227,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vy-ss-vs-ba-xr8@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261212T103000Z
 DTEND:20261212T104500Z
 SUMMARY:Post TikTok: VY Commodore SS vs BA Falcon XR8
@@ -247,7 +188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ranger-xlt-vs-hilux-sr5@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261215T102000Z
 DTEND:20261215T103500Z
 SUMMARY:Post TikTok: Ford Ranger XLT vs Toyota HiLux SR5
@@ -267,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ioniq-5-n-vs-ev6-gt@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261217T093000Z
 DTEND:20261217T094500Z
 SUMMARY:Post TikTok: Hyundai IONIQ 5 N vs Kia EV6 GT
@@ -287,7 +228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vx-ss-vs-au-xr8@spec-clash.vercel.app
-DTSTAMP:20261206T002403Z
+DTSTAMP:20261213T002720Z
 DTSTART:20261219T105500Z
 DTEND:20261219T111000Z
 SUMMARY:Post TikTok: VX II Commodore SS vs AU III Falcon XR8
@@ -302,6 +243,70 @@ URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Post VX II Commodore SS vs AU III Falcon XR8 in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:vf-ss-v-redline-vs-fgx-xr8@spec-clash.vercel.app
+DTSTAMP:20261213T002720Z
+DTSTART:20261221T101200Z
+DTEND:20261221T102700Z
+SUMMARY:Post TikTok: VF II Commodore SS-V Redline vs FG X Falcon XR8
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nThe last Aussie-built V8s. LS3 vs supercharged Coyote\, both 570 Nm\
+ , $1\,500 apart. Ford had 31 kW more. Which one belongs in your shed? 👇\
+ n#commodore #falcon #xr8 #ssvredline #holdenvsford #aussiemuscle #speccla
+ sh\n\nSound ideas:\n- Search 'LS3 exhaust' or 'supercharger whine' for a 
+ real engine-note intro\n- Search 'emotional piano' or 'end of an era' for
+  the last-of-the-line angle\n- A Holden vs Ford meme sound to get the com
+ ments going
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post VF II Commodore SS-V Redline vs FG X Falcon XR8 in 15 mi
+ n
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kluger-grande-vs-sorento-gt-line-hybrid@spec-clash.vercel.app
+DTSTAMP:20261213T002720Z
+DTSTART:20261223T093800Z
+DTEND:20261223T095300Z
+SUMMARY:Post TikTok: Toyota Kluger Grande Hybrid vs Kia Sorento GT-Line H
+ ybrid
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nSeven seats\, hybrid\, AWD\, both under 6 L/100km. Kluger tows more\
+ , Sorento's $10k cheaper. Which one's doing the Christmas road trip? 👇\n
+ #kluger #sorento #toyota #kia #familysuv #hybrid #specclash\n\nSound idea
+ s:\n- Search 'road trip' or 'summer holiday' for a family-trip feel\n- Se
+ arch 'christmas lo-fi' for a festive but chill vibe\n- Search 'which one 
+ would you pick' or 'debate' meme sounds to drive comments
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Toyota Kluger Grande Hybrid vs Kia Sorento GT-Line Hybri
+ d in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rx8-vs-350z-track@spec-clash.vercel.app
+DTSTAMP:20261213T002720Z
+DTSTART:20261226T105200Z
+DTEND:20261226T110700Z
+SUMMARY:Post TikTok: Mazda RX-8 vs Nissan 350Z Track
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\n9\,000 rpm rotary vs a torquey 3.5 V6. Z had 152 Nm more\, the RX-8 
+ was lighter and $11.5k cheaper. Rotary or V6? 👇\n#rx8 #350z #mazda #niss
+ an #jdm #rotary #specclash\n\nSound ideas:\n- Search 'rotary brap' or '13
+ B exhaust' for a real engine-note intro\n- Search 'tokyo drift' or 'eurob
+ eat' for the mid-2000s JDM feel\n- Search 'phonk' and time the drop to th
+ e torque reveal
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Mazda RX-8 vs Nissan 350Z Track in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

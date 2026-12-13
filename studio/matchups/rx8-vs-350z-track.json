@@ -1,0 +1,34 @@
+{
+  "makeA": "Mazda",
+  "makeB": "Nissan",
+  "eyebrow": "JDM Coupes · 2004-05 manuals",
+  "a": "RX-8",
+  "b": "350Z Track",
+  "hook": "A 1.3 rotary that revs past 9,000 vs a 3.5 V6 with torque everywhere. The RX-8 was $11.5k cheaper.",
+  "cta": "Rotary or V6? Comment 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "1.3 rotary 13B", "b": "3.5 V6", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "177 kW", "b": "206 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "211 Nm", "b": "363 Nm", "m": "high" },
+    { "g": "Feel", "l": "Weight (kerb)", "a": "1,337 kg", "b": "1,450 kg", "m": "low" },
+    { "g": "Feel", "l": "Fuel combined (L/100km)", "a": "12.6", "b": "11.1", "m": "low" },
+    { "g": "Feel", "l": "Seats", "a": "4", "b": "2", "m": "high" },
+    { "g": "The wallet", "l": "Price new", "a": "$54,465", "b": "$65,990", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Revs vs grunt",
+      "a": "Peak power at 8,200 rpm, suicide doors and four seats. Lighter, cheaper and it drank more.",
+      "b": "Big VQ V6 with 152 Nm more torque. Two seats, more power and easier on fuel.",
+      "take": "Nissan wins the numbers. The rotary wins the arguments."
+    }
+  ],
+  "_sources": [
+    "carsales 'Mazda RX-8 2004 overview' (FE Series 1, 6-speed manual) https://www.carsales.com.au/research/mazda/rx-8/2004/no-badge : $54,465 when new, 1.3 L 13B rotary, 177 kW @ 8200, 211 Nm @ 5500, 12.6 L/100km combined, kerb 1337 kg, 4 seats",
+    "carsales 'Nissan 350Z 2005 overview' (Track, Z33, 6-speed manual) https://www.carsales.com.au/research/nissan/350z/2005/track/d18006b0-7184-4201-b75d-5b983e7a6fe6/ : $65,990 when new, 3.5 L VQ35DE V6, 206 kW @ 6200, 363 Nm @ 4800, 11.1 L/100km combined, kerb 1450 kg, 2 seats",
+    "CarsGuide 2004 350Z Track (6-speed manual) https://www.carsguide.com.au/nissan/350z/price/2004/track : confirms 206 kW / 363 Nm, 2 seats",
+    "Model years differ (RX-8 2004, 350Z 2005) because carsales shows no 2004 350Z price when new",
+    "0-100 dropped: carsales lists 6.2 s for the RX-8 but nothing for the 350Z"
+  ]
+}
