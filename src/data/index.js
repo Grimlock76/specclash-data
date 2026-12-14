@@ -307,5 +307,14 @@ export async function lookup(make, model, year, trim) {
       if (cache[k2]) return withPC(normalizeSpec(cache[k2], make, model, trim))
     }
   }
+  // Older saved/shared comparisons use trim names from before series/body labels were added
+  // ("XR6 Turbo" is now "Mk1 XR6 Turbo", Mazda 3 "SP25" is now "SP25 Hatch").
+  if (trim) {
+    const pre = [`${make}|${model}|${year}|`, `${model}|${year}|`]
+    const keys = Object.keys(cache).filter(k => pre.some(p => k.startsWith(p)))
+    const tOf = k => k.slice(k.lastIndexOf('|') + 1)
+    const hit = keys.find(k => tOf(k).endsWith(' ' + trim)) || keys.find(k => tOf(k).startsWith(trim + ' Hatch'))
+    if (hit) return withPC(normalizeSpec(cache[hit], make, model, tOf(hit)))
+  }
   return null
 }
