@@ -153,7 +153,8 @@ export default function Slot({ index, initial, onResult, onClear }) {
       <div className="car-silhouette" style={{ margin: '0 6px 8px' }}>
         <CarSilhouette
           archetype={model
-            ? pickArchetype(getBodyType(model, trim, make), {
+            // No trim picked yet: follow the body-type dropdown (Mazda 3 "Sedan" shouldn't draw a hatch)
+            ? pickArchetype(!trim && bodyType !== 'All' ? bodyType : getBodyType(model, trim, make), {
                 year: year || resolveYear() || Object.keys(modelYears).sort().pop(),
                 make, model, trim,
               })
