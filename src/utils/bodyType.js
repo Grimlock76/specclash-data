@@ -8,6 +8,9 @@ function baseBodyType(model, trim = '') {
   if (/\b6x6\b|\b6×6\b/.test(m) || /\b6x6\b|\b6×6\b/.test(t)) return '6x6'
 
   // Trim-level checks first (specific trims within mixed models)
+  // A trim that names its body wins (Corolla "ZR Hybrid Hatch" / "SX Hybrid Sedan", Mazda 3 "SP25 Sedan", i30 "N Line Sedan"…)
+  if (/\bsedan\b|\bsaloon\b/.test(t) && !/sedan delivery/.test(t)) return 'Sedan'
+  if (/\bhatch(back)?\b/.test(t)) return 'Hatch'
   if (/sportwagon|wagon|\bshooting brake\b|\balltrack\b|\bavant\b|\badventra\b/.test(t)) return 'Wagon'
   if (/sportback/.test(t)) return 'Hatch'
   if (/\bute\b/.test(t) || /\butility\b/.test(t) || /kingswood ute/.test(t)) return 'Ute'

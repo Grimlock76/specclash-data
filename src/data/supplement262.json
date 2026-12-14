@@ -1,6 +1,6 @@
 {
   "specs": {
-    "Mazda|3|2026|G20 Pure": {
+    "Mazda|3|2026|G20 Pure Hatch": {
       "acceleration": 9.2,
       "topSpeed": 200,
       "seats": 5,
@@ -25,7 +25,32 @@
         "topSpeed"
       ]
     },
-    "Mazda|3|2026|G20 Evolve": {
+    "Mazda|3|2026|G20 Pure Sedan": {
+      "acceleration": 9.2,
+      "topSpeed": 200,
+      "seats": 5,
+      "cylinders": 4,
+      "transmission": "6-speed automatic",
+      "drivetrain": "FWD",
+      "fuelType": "petrol",
+      "aspiration": "Naturally Aspirated",
+      "fuelTank": 51,
+      "cargo": 444,
+      "engine": "2.0L I4 Petrol (Skyactiv-G)",
+      "displacement": 1998,
+      "power": 114,
+      "torque": 200,
+      "fc": 7.3,
+      "fh": 5,
+      "fx": 5.9,
+      "weight": 1418,
+      "price": "$31,610",
+      "quarterMile": "~17.1 sec",
+      "est": [
+        "topSpeed"
+      ]
+    },
+    "Mazda|3|2026|G20 Evolve Hatch": {
       "acceleration": 9.2,
       "topSpeed": 200,
       "seats": 5,
@@ -50,7 +75,32 @@
         "topSpeed"
       ]
     },
-    "Mazda|3|2026|G20 Touring": {
+    "Mazda|3|2026|G20 Evolve Sedan": {
+      "acceleration": 9.2,
+      "topSpeed": 200,
+      "seats": 5,
+      "cylinders": 4,
+      "transmission": "6-speed automatic",
+      "drivetrain": "FWD",
+      "fuelType": "petrol",
+      "aspiration": "Naturally Aspirated",
+      "fuelTank": 51,
+      "cargo": 444,
+      "engine": "2.0L I4 Petrol (Skyactiv-G)",
+      "displacement": 1998,
+      "power": 114,
+      "torque": 200,
+      "fc": 7.3,
+      "fh": 5,
+      "fx": 5.9,
+      "weight": 1418,
+      "price": "$33,410",
+      "quarterMile": "~17.1 sec",
+      "est": [
+        "topSpeed"
+      ]
+    },
+    "Mazda|3|2026|G20 Touring Hatch": {
       "acceleration": 9.2,
       "topSpeed": 200,
       "seats": 5,
@@ -75,7 +125,32 @@
         "topSpeed"
       ]
     },
-    "Mazda|3|2026|G25 Evolve SP": {
+    "Mazda|3|2026|G20 Touring Sedan": {
+      "acceleration": 9.2,
+      "topSpeed": 200,
+      "seats": 5,
+      "cylinders": 4,
+      "transmission": "6-speed automatic",
+      "drivetrain": "FWD",
+      "fuelType": "petrol",
+      "aspiration": "Naturally Aspirated",
+      "fuelTank": 51,
+      "cargo": 444,
+      "engine": "2.0L I4 Petrol (Skyactiv-G)",
+      "displacement": 1998,
+      "power": 114,
+      "torque": 200,
+      "fc": 7.3,
+      "fh": 5,
+      "fx": 5.9,
+      "weight": 1418,
+      "price": "$37,410",
+      "quarterMile": "~17.1 sec",
+      "est": [
+        "topSpeed"
+      ]
+    },
+    "Mazda|3|2026|G25 Evolve SP Hatch": {
       "acceleration": 8,
       "topSpeed": 215,
       "seats": 5,
@@ -100,7 +175,32 @@
         "topSpeed"
       ]
     },
-    "Mazda|3|2026|G25 GT": {
+    "Mazda|3|2026|G25 Evolve SP Sedan": {
+      "acceleration": 8,
+      "topSpeed": 215,
+      "seats": 5,
+      "cylinders": 4,
+      "transmission": "6-speed automatic",
+      "drivetrain": "FWD",
+      "fuelType": "petrol",
+      "aspiration": "Naturally Aspirated",
+      "fuelTank": 51,
+      "cargo": 444,
+      "engine": "2.5L I4 Petrol (Skyactiv-G)",
+      "displacement": 2488,
+      "power": 139,
+      "torque": 252,
+      "fc": 8.6,
+      "fh": 5.4,
+      "fx": 6.6,
+      "weight": 1417,
+      "price": "$37,410",
+      "quarterMile": "~16.1 sec",
+      "est": [
+        "topSpeed"
+      ]
+    },
+    "Mazda|3|2026|G25 GT Hatch": {
       "acceleration": 8,
       "topSpeed": 215,
       "seats": 5,
@@ -125,7 +225,32 @@
         "topSpeed"
       ]
     },
-    "Mazda|3|2026|G25 Astina": {
+    "Mazda|3|2026|G25 GT Sedan": {
+      "acceleration": 8,
+      "topSpeed": 215,
+      "seats": 5,
+      "cylinders": 4,
+      "transmission": "6-speed automatic",
+      "drivetrain": "FWD",
+      "fuelType": "petrol",
+      "aspiration": "Naturally Aspirated",
+      "fuelTank": 51,
+      "cargo": 444,
+      "engine": "2.5L I4 Petrol (Skyactiv-G)",
+      "displacement": 2488,
+      "power": 139,
+      "torque": 252,
+      "fc": 8.6,
+      "fh": 5.4,
+      "fx": 6.6,
+      "weight": 1417,
+      "price": "$40,410",
+      "quarterMile": "~16.1 sec",
+      "est": [
+        "topSpeed"
+      ]
+    },
+    "Mazda|3|2026|G25 Astina Hatch": {
       "acceleration": 8,
       "topSpeed": 215,
       "seats": 5,
@@ -136,6 +261,31 @@
       "aspiration": "Naturally Aspirated",
       "fuelTank": 51,
       "cargo": 295,
+      "engine": "2.5L I4 Petrol (Skyactiv-G)",
+      "displacement": 2488,
+      "power": 139,
+      "torque": 252,
+      "fc": 8.6,
+      "fh": 5.4,
+      "fx": 6.6,
+      "weight": 1429,
+      "price": "$43,610",
+      "quarterMile": "~16.1 sec",
+      "est": [
+        "topSpeed"
+      ]
+    },
+    "Mazda|3|2026|G25 Astina Sedan": {
+      "acceleration": 8,
+      "topSpeed": 215,
+      "seats": 5,
+      "cylinders": 4,
+      "transmission": "6-speed automatic",
+      "drivetrain": "FWD",
+      "fuelType": "petrol",
+      "aspiration": "Naturally Aspirated",
+      "fuelTank": 51,
+      "cargo": 444,
       "engine": "2.5L I4 Petrol (Skyactiv-G)",
       "displacement": 2488,
       "power": 139,

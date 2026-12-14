@@ -1,6 +1,6 @@
 {
   "specs": {
-    "Mazda|3|2019|G20 Pure": {
+    "Mazda|3|2019|G20 Pure Hatch": {
       "engine": "2.0L I4 NA Skyactiv-G 20",
       "fuelType": "petrol",
       "displacement": 1998,
@@ -19,12 +19,32 @@
       "price": "~$24,990",
       "aspiration": "NA",
       "quarterMile": "~17.2 sec",
-      "cargo": 283,
-      "est": [
-        "cargo"
-      ]
+      "cargo": 295,
+      "est": []
     },
-    "Mazda|3|2019|G20 Evolve": {
+    "Mazda|3|2019|G20 Pure Sedan": {
+      "engine": "2.0L I4 NA Skyactiv-G 20",
+      "fuelType": "petrol",
+      "displacement": 1998,
+      "cylinders": 4,
+      "drivetrain": "FWD",
+      "transmission": "6-speed manual",
+      "power": 115,
+      "torque": 213,
+      "weight": 1305,
+      "seats": 5,
+      "fc": 9,
+      "fh": 5.4,
+      "fx": 6.8,
+      "acceleration": 9.5,
+      "topSpeed": 195,
+      "price": "~$24,990",
+      "aspiration": "NA",
+      "quarterMile": "~17.2 sec",
+      "cargo": 444,
+      "est": []
+    },
+    "Mazda|3|2019|G20 Evolve Hatch": {
       "engine": "2.0L I4 NA Skyactiv-G 20",
       "fuelType": "petrol",
       "displacement": 1998,
@@ -43,12 +63,32 @@
       "price": "~$29,990",
       "aspiration": "NA",
       "quarterMile": "~17.4 sec",
-      "cargo": 283,
-      "est": [
-        "cargo"
-      ]
+      "cargo": 295,
+      "est": []
     },
-    "Mazda|3|2019|G25 GT": {
+    "Mazda|3|2019|G20 Evolve Sedan": {
+      "engine": "2.0L I4 NA Skyactiv-G 20",
+      "fuelType": "petrol",
+      "displacement": 1998,
+      "cylinders": 4,
+      "drivetrain": "FWD",
+      "transmission": "6-speed auto",
+      "power": 115,
+      "torque": 213,
+      "weight": 1325,
+      "seats": 5,
+      "fc": 9.5,
+      "fh": 5.7,
+      "fx": 7.2,
+      "acceleration": 9.8,
+      "topSpeed": 195,
+      "price": "~$29,990",
+      "aspiration": "NA",
+      "quarterMile": "~17.4 sec",
+      "cargo": 444,
+      "est": []
+    },
+    "Mazda|3|2019|G25 GT Hatch": {
       "engine": "2.5L I4 NA Skyactiv-G 25",
       "fuelType": "petrol",
       "displacement": 2488,
@@ -67,10 +107,30 @@
       "price": "~$39,990",
       "aspiration": "NA",
       "quarterMile": "~16.7 sec",
-      "cargo": 285,
-      "est": [
-        "cargo"
-      ]
+      "cargo": 295,
+      "est": []
+    },
+    "Mazda|3|2019|G25 GT Sedan": {
+      "engine": "2.5L I4 NA Skyactiv-G 25",
+      "fuelType": "petrol",
+      "displacement": 2488,
+      "cylinders": 4,
+      "drivetrain": "AWD",
+      "transmission": "6-speed auto",
+      "power": 139,
+      "torque": 252,
+      "weight": 1455,
+      "seats": 5,
+      "fc": 9.9,
+      "fh": 5.9,
+      "fx": 7.4,
+      "acceleration": 8.7,
+      "topSpeed": 200,
+      "price": "~$39,990",
+      "aspiration": "NA",
+      "quarterMile": "~16.7 sec",
+      "cargo": 444,
+      "est": []
     },
     "Mazda|CX-3|2019|sTouring+": {
       "engine": "2.0L I4 NA Skyactiv-G",
