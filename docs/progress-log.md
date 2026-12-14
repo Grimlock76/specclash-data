@@ -10,6 +10,7 @@ Bugs found and fixed, plus what's been added, for the next "what we've added" / 
 - **Car image showed a hatch after picking "Sedan".** Before a trim was chosen, the silhouette ignored the body-type dropdown. It now follows it.
 - **FG Mk1 and Mk2 Falcons weren't told apart.** Trims are now labelled by series: FG Mk1 (2008–2011) and FG Mk2 (2012–2013), FG ute Mk1/Mk2 (to 2014), BF Mk1 (2005–06) and BF Mk2 (2007–08), and the AU/BA/BF/BF Mk2 utes.
 - **2011 FG Mk1 Falcons showed Mk2 prices.** XT, G6E, XR6 and XR6 Turbo now use the Mk1 carsales figures (e.g. XR6 Turbo $48,990, not the Mk2's $46,235).
+- **FG gearboxes now named properly.** Every FG six-speed auto is labelled as the ZF. The 5-speed auto is shown up to the July 2010 update, when the ZF replaced it across the NA sixes (XT, G6, G6E, XR6), before the Mk2.
 - Old shared/saved comparisons that use the previous trim names (e.g. "XR6 Turbo", Mazda 3 "SP25") still load.
 
 ### Bugs fixed (TikTok tools)
