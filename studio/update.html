@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spec-Clash Update</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* "What we've added" update video. Same look as Studio (index.html): black, purple accent, make colours.
+   Data comes from window.__UPDATE (see studio/updates/*.json); window.__go() plays it, body.done when finished. */
+:root{--ink:#0b0b0b;--line:#262626;--fg:#eee;--muted:#8f8f8f;--lime:#a970ff;--ease:cubic-bezier(.16,1,.3,1);
+  --f-display:"Anton",Impact,sans-serif;--f-cond:"Barlow Condensed","Arial Narrow",sans-serif;--f-body:"Barlow",system-ui,sans-serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#000}
+.stage{position:relative;height:100vh;aspect-ratio:9/16;margin:0 auto;background:var(--ink);overflow:hidden;container-type:inline-size;font-family:var(--f-cond);color:var(--fg)}
+.bg{position:absolute;inset:-8cqw;animation:drift 24s linear infinite;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:8cqw 8cqw;opacity:.45;mask-image:radial-gradient(ellipse at 50% 45%,#000 30%,transparent 80%)}
+.glow{position:absolute;left:50%;top:44%;width:120cqw;height:120cqw;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(150,90,255,.13),transparent 60%);animation:breathe 7s ease-in-out infinite}
+@keyframes drift{to{transform:translate(8cqw,8cqw)}}@keyframes breathe{0%,100%{opacity:.7}50%{opacity:1}}
+.brand{position:absolute;left:0;right:0;bottom:4cqw;text-align:center;font:600 3cqw var(--f-cond);letter-spacing:.5em;color:var(--lime);opacity:.8}
+/* TikTok safe zone, same as Studio */
+section{position:absolute;inset:11% 19% 22% 10%;container-type:inline-size;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:3cqw;opacity:0;transition:opacity .6s var(--ease),transform .7s var(--ease),filter .6s var(--ease)}
+section.in{opacity:1}
+section.away{opacity:0!important;transform:scale(.94);filter:blur(6px)}
+section>*,.chips>*{opacity:0;transform:translateY(4cqw);filter:blur(8px);transition:opacity .7s var(--ease),transform .8s var(--ease),filter .7s var(--ease)}
+section>.in,.chips>.in{opacity:1;transform:none;filter:none}
+.eyebrow{font:600 4cqw var(--f-cond);letter-spacing:.35em;color:var(--lime);text-transform:uppercase}
+.big{font:400 30cqw/.9 var(--f-display);color:var(--c,#fff);text-shadow:0 0 3cqw color-mix(in srgb,var(--c,#fff) 55%,transparent),0 0 9cqw color-mix(in srgb,var(--c,#fff) 28%,transparent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.big small{font-size:.42em;margin-left:2cqw;letter-spacing:.02em}
+.sub{font:500 6.4cqw/1.3 var(--f-body);text-wrap:balance}
+.name{font:400 19cqw/.92 var(--f-display);text-transform:uppercase;color:var(--c,#fff);text-shadow:0 0 3cqw color-mix(in srgb,var(--c,#fff) 45%,transparent)}
+.plus{font:400 10cqw var(--f-display);color:var(--lime)}
+.stat{font:600 6.6cqw/1.2 var(--f-cond);text-transform:uppercase;letter-spacing:.04em}
+.stat b{color:var(--lime);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:2.2cqw;margin-top:2cqw;opacity:1;transform:none;filter:none}
+.chip{font:600 5cqw/1 var(--f-cond);text-transform:uppercase;letter-spacing:.04em;padding:2.2cqw 3.2cqw;border:.4cqw solid color-mix(in srgb,var(--c) 70%,transparent);border-radius:2.5cqw;background:color-mix(in srgb,var(--c) 12%,transparent)}
+.take{font:600 5.6cqw/1.25 var(--f-cond);text-transform:uppercase;letter-spacing:.03em;color:var(--lime);border-top:.3cqw solid var(--line);padding-top:4cqw;margin-top:2cqw;text-wrap:balance}
+.vrow{display:grid;grid-template-columns:1fr;gap:1cqw;width:100%;padding:3cqw 0;border-bottom:.3cqw solid var(--line)}
+.vrow .mk{font:600 4cqw var(--f-cond);letter-spacing:.3em;text-transform:uppercase;color:var(--c)}
+.vrow .md{font:400 10cqw/1 var(--f-display);text-transform:uppercase}
+.vrow .sp{font:500 5cqw var(--f-body);color:var(--muted)}
+.handle{font:500 4.2cqw var(--f-body);color:var(--muted)}
+.cta{font:600 7cqw/1.2 var(--f-cond);text-transform:uppercase;letter-spacing:.03em;text-wrap:balance;margin-top:3cqw}
+</style></head><body>
+<div class="stage" id="stage"><div class="bg"></div><div class="glow"></div><div id="scenes"></div><div class="brand">SPEC-CLASH</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const U=window.__UPDATE||{colours:{},scenes:[{type:"title",eyebrow:"Spec-Clash update",lines:["Load studio/updates/*.json"]}]};
+const col=m=>U.colours[m]||"#ffffff";
+let timers=[];const at=(ms,fn)=>timers.push(setTimeout(fn,ms));
+
+// Each scene builder returns [html, [[ms, selector-index-of-child-to-reveal]...], duration]
+const build={
+  hook(s){return{html:`<div class="eyebrow">${esc(s.eyebrow)}</div><div class="big" style="--c:${col(s.make)}" data-count="${s.num}"><span>0</span><small>${esc(s.unit)}</small></div><div class="sub">${esc(s.sub)}</div><div class="take">${esc(s.take)}</div>`,
+    steps:[200,600,1800,2800],dur:s.dur||5000}},
+  makes(s){return{html:`<div class="eyebrow">${esc(s.eyebrow)}</div><div class="name" style="--c:${col(s.a)}">${esc(s.a)}</div><div class="plus">+</div><div class="name" style="--c:${col(s.b)}">${esc(s.b)}</div><div class="stat">${s.stat}</div>`,
+    steps:[200,600,1100,1400,2100],dur:s.dur||4400}},
+  make(s){const c=col(s.make);return{html:`<div class="eyebrow">${esc(s.eyebrow||"New make")}</div><div class="name" style="--c:${c}">${esc(s.make)}</div><div class="stat">${s.stat}</div><div class="chips" style="--c:${c}">${s.chips.map(x=>`<span class="chip">${esc(x)}</span>`).join("")}</div>${s.take?`<div class="take">${esc(s.take)}</div>`:""}`,
+    steps:[200,600,1300],chips:1700,chipGap:160,dur:s.dur||6900}},
+  list(s){return{html:`<div class="eyebrow">${esc(s.eyebrow)}</div><div class="big" style="--c:var(--lime);font-size:26cqw">${esc(s.big)}</div><div class="sub">${esc(s.sub)}</div>${s.rows.map(r=>`<div class="vrow" style="--c:${col(r.make)}"><span class="mk">${esc(r.make)}</span><span class="md">${esc(r.model)}</span><span class="sp">${esc(r.spec)}</span></div>`).join("")}${s.take?`<div class="take">${esc(s.take)}</div>`:""}`,
+    steps:[200,500,1100,1900,2600,3600],dur:s.dur||6600}},
+  outro(s){return{html:`<div class="eyebrow">${esc(s.eyebrow)}</div><div class="name" style="font-size:15cqw">${esc(s.title)}</div><div class="sub">${esc(s.sub)}</div><div class="cta">${esc(s.cta)}</div><div class="handle">${esc(U.handle||"@specclash05")}</div>`,
+    steps:[200,500,1000,1800,2300],dur:s.dur||5500}}
+};
+function countUp(el,n,dur){const sp=el.querySelector("span"),t0=performance.now();
+  (function tick(t){const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,4);sp.textContent=Math.round(n*e).toLocaleString("en-AU");if(k<1)requestAnimationFrame(tick)})(t0)}
+function play(){
+  const root=$("scenes");root.innerHTML="";let t=300;
+  U.scenes.forEach((s,i)=>{
+    const b=build[s.type](s);const sec=document.createElement("section");sec.innerHTML=b.html;root.appendChild(sec);
+    const kids=[...sec.children].filter(k=>!k.classList.contains("chips"));
+    const start=t;
+    at(start,()=>sec.classList.add("in"));
+    b.steps.forEach((ms,k)=>kids[k]&&at(start+ms,()=>{kids[k].classList.add("in");const n=kids[k].dataset.count;if(n)countUp(kids[k],+n,1600)}));
+    const chips=sec.querySelector(".chips");
+    if(chips){[...chips.children].forEach((c,k)=>at(start+b.chips+k*b.chipGap,()=>c.classList.add("in")));
+      const tk=sec.querySelector(".take");if(tk)at(start+b.chips+chips.children.length*b.chipGap+500,()=>tk.classList.add("in"))}
+    t+=b.dur;
+    if(i<U.scenes.length-1){at(t,()=>sec.classList.add("away"));t+=700}
+  });
+  at(t+400,()=>document.body.classList.add("done"));
+}
+window.__go=play;
+if(!window.__UPDATE||location.search.includes("autoplay"))setTimeout(play,500);
+</script></body></html>
