@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Owner access · Spec Clash</title>
+<link rel="icon" href="/favicon.svg">
+<style>
+  :root{--bg:#0a0a0a;--panel:#141414;--line:#262626;--fg:#eee;--muted:#9a9a9a;--lime:#a970ff;--red:#ff5a4f;color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:24px}
+  form{width:100%;max-width:360px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px}
+  h1{margin:0;font-size:24px;letter-spacing:.03em}
+  h1 b{color:var(--lime)}
+  p{margin:0;color:var(--muted);font-size:14px}
+  input{font:600 18px system-ui;letter-spacing:.12em;text-transform:uppercase;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);width:100%}
+  input:focus{outline:2px solid var(--lime);outline-offset:1px}
+  button{font:700 15px system-ui;letter-spacing:.08em;text-transform:uppercase;padding:14px;border-radius:10px;border:0;background:var(--lime);color:var(--bg);cursor:pointer}
+  button:disabled{opacity:.6}
+  #msg{min-height:1.4em;font-size:14px}
+  #msg.err{color:var(--red)}
+</style>
+</head>
+<body>
+<form id="f" autocomplete="off">
+  <h1>SPEC<b>CLASH</b> owner</h1>
+  <p>Enter your owner code to open the post queue.</p>
+  <input id="code" type="password" inputmode="text" autocapitalize="characters" spellcheck="false" placeholder="Owner code" aria-label="Owner code" required>
+  <button id="go" type="submit">Unlock queue</button>
+  <div id="msg" role="status"></div>
+</form>
+<script src="/owner/owner.js"></script>
+</body>
+</html>
