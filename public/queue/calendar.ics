@@ -8,7 +8,7 @@ X-WR-TIMEZONE:Australia/Perth
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 BEGIN:VEVENT
 UID:tasman-xpro-vs-ranger-wildtrak@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261124T095000Z
 DTEND:20261124T100500Z
 SUMMARY:Post TikTok: Kia Tasman X-Pro vs Ranger Wildtrak
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:civic-type-r-vs-gr-corolla@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261126T103500Z
 DTEND:20261126T105000Z
 SUMMARY:Post TikTok: Civic Type R vs GR Corolla GTS
@@ -49,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vz-ss-vs-bf-xr8@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261128T092000Z
 DTEND:20261128T093500Z
 SUMMARY:Post TikTok: VZ Commodore SS vs BF Falcon XR8
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:triton-gsr-vs-hilux-sr5@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261201T095500Z
 DTEND:20261201T101000Z
 SUMMARY:Post TikTok: Triton GSR vs HiLux SR5
@@ -90,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mx5-gt-sp-vs-gr86-gts@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261203T104000Z
 DTEND:20261203T105500Z
 SUMMARY:Post TikTok: Mazda MX-5 GT SP vs Toyota GR86 GTS
@@ -109,7 +109,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ve-ss-vs-fg-xr8@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261205T091000Z
 DTEND:20261205T092500Z
 SUMMARY:Post TikTok: VE Commodore SS vs FG Falcon XR8
@@ -129,7 +129,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rav4-gxl-hybrid-vs-cx5-gt-sp@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261208T101500Z
 DTEND:20261208T103000Z
 SUMMARY:Post TikTok: Toyota RAV4 GXL Hybrid vs Mazda CX-5 GT SP
@@ -149,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gr-yaris-vs-wrx-ts-spec-b@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261210T094500Z
 DTEND:20261210T100000Z
 SUMMARY:Post TikTok: Toyota GR Yaris GTS vs Subaru WRX tS Spec B
@@ -168,7 +168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vy-ss-vs-ba-xr8@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261212T103000Z
 DTEND:20261212T104500Z
 SUMMARY:Post TikTok: VY Commodore SS vs BA Falcon XR8
@@ -188,17 +188,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ranger-xlt-vs-hilux-sr5@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261215T102000Z
 DTEND:20261215T103500Z
 SUMMARY:Post TikTok: Ford Ranger XLT vs Toyota HiLux SR5
 DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
  on:\nSame 500 Nm. Same 3.5-tonne tow. Ranger's $2\,100 cheaper with more 
  payload\, HiLux is lighter and brand new. Which one's in your driveway? �
- �\n#ranger #hilux #ford #toyota #ute #4x4australia #specclash\n\nSound id
- eas:\n- Search 'country rock' or 'aussie ute' for a tradie/farm feel\n- S
- earch 'diesel start up' for a real engine-note intro\n- Search 'which one
- ' or 'debate' meme sounds to drive comments
+ �\n#ranger #hilux #4x4australia #specclash\n\nSound ideas:\n- Search 'cou
+ ntry rock' or 'aussie ute' for a tradie/farm feel\n- Search 'diesel start
+  up' for a real engine-note intro\n- Search 'which one' or 'debate' meme 
+ sounds to drive comments
 URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -207,18 +207,38 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:update-rezvani-brabus@spec-clash.vercel.app
+DTSTAMP:20261214T115750Z
+DTSTART:20261216T100500Z
+DTEND:20261216T102000Z
+SUMMARY:Post TikTok: Update: Rezvani + Brabus added
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nTwo new makes just dropped 🔥 Rezvani and Brabus are in Spec-Clash: 
+ 22 models\, a 1\,300 hp six-wheeler and a brand new 6x6 category. Which o
+ ne are you comparing first? 👇\n#specclash #brabus #rezvani #carsoftiktok
+ \n\nSound ideas:\n- Search 'phonk' and time the drop to the 1\,300 HP cou
+ nt-up\n- Search 'new update' or 'just dropped' trending sounds\n- Search 
+ 'V8 supercharger whine' for a real engine-note intro
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Update: Rezvani + Brabus added in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ioniq-5-n-vs-ev6-gt@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261217T093000Z
 DTEND:20261217T094500Z
 SUMMARY:Post TikTok: Hyundai IONIQ 5 N vs Kia EV6 GT
 DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
  on:\nSame 478 kW\, same battery\, same 770 Nm. The N costs about $13k mor
- e. Worth it for the fake gearshifts? 👇\n#ioniq5n #ev6gt #hyundai #kia #e
- lectriccar #carsoftiktok #specclash\n\nSound ideas:\n- Search 'synthwave'
-  or 'cyberpunk drive' for an EV\, neon feel\n- Search 'twins' or 'spot th
- e difference' meme sounds for the same-car joke\n- Search 'phonk' and tim
- e the drop to the price reveal
+ e. Worth it for the fake gearshifts? 👇\n#ioniq5n #ev6gt #electriccar #sp
+ ecclash\n\nSound ideas:\n- Search 'synthwave' or 'cyberpunk drive' for an
+  EV\, neon feel\n- Search 'twins' or 'spot the difference' meme sounds fo
+ r the same-car joke\n- Search 'phonk' and time the drop to the price reve
+ al
 URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -228,17 +248,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vx-ss-vs-au-xr8@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261219T105500Z
 DTEND:20261219T111000Z
 SUMMARY:Post TikTok: VX II Commodore SS vs AU III Falcon XR8
 DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
  on:\n2002. Gen III 5.7 and six gears vs Ford's 5.0 and 100 kg less weight
  . Holden was cheaper too. Whose side were you on? 👇\n#commodore #falcon 
- #xr8 #vxss #holdenvsford #aussiemuscle #specclash\n\nSound ideas:\n- Sear
- ch 'V8 burnout' or 'LS1 exhaust' for a real engine note\n- Search 'early 
- 2000s aussie rock' for a throwback feel\n- A Holden vs Ford meme sound to
-  get the comments going
+ #holdenvsford #specclash\n\nSound ideas:\n- Search 'V8 burnout' or 'LS1 e
+ xhaust' for a real engine note\n- Search 'early 2000s aussie rock' for a 
+ throwback feel\n- A Holden vs Ford meme sound to get the comments going
 URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -248,18 +267,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vf-ss-v-redline-vs-fgx-xr8@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261221T101200Z
 DTEND:20261221T102700Z
 SUMMARY:Post TikTok: VF II Commodore SS-V Redline vs FG X Falcon XR8
 DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
  on:\nThe last Aussie-built V8s. LS3 vs supercharged Coyote\, both 570 Nm\
  , $1\,500 apart. Ford had 31 kW more. Which one belongs in your shed? 👇\
- n#commodore #falcon #xr8 #ssvredline #holdenvsford #aussiemuscle #speccla
- sh\n\nSound ideas:\n- Search 'LS3 exhaust' or 'supercharger whine' for a 
- real engine-note intro\n- Search 'emotional piano' or 'end of an era' for
-  the last-of-the-line angle\n- A Holden vs Ford meme sound to get the com
- ments going
+ n#commodore #falcon #holdenvsford #specclash\n\nSound ideas:\n- Search 'L
+ S3 exhaust' or 'supercharger whine' for a real engine-note intro\n- Searc
+ h 'emotional piano' or 'end of an era' for the last-of-the-line angle\n- 
+ A Holden vs Ford meme sound to get the comments going
 URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -270,7 +288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kluger-grande-vs-sorento-gt-line-hybrid@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261223T093800Z
 DTEND:20261223T095300Z
 SUMMARY:Post TikTok: Toyota Kluger Grande Hybrid vs Kia Sorento GT-Line H
@@ -278,10 +296,10 @@ SUMMARY:Post TikTok: Toyota Kluger Grande Hybrid vs Kia Sorento GT-Line H
 DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
  on:\nSeven seats\, hybrid\, AWD\, both under 6 L/100km. Kluger tows more\
  , Sorento's $10k cheaper. Which one's doing the Christmas road trip? 👇\n
- #kluger #sorento #toyota #kia #familysuv #hybrid #specclash\n\nSound idea
- s:\n- Search 'road trip' or 'summer holiday' for a family-trip feel\n- Se
- arch 'christmas lo-fi' for a festive but chill vibe\n- Search 'which one 
- would you pick' or 'debate' meme sounds to drive comments
+ #kluger #sorento #familysuv #specclash\n\nSound ideas:\n- Search 'road tr
+ ip' or 'summer holiday' for a family-trip feel\n- Search 'christmas lo-fi
+ ' for a festive but chill vibe\n- Search 'which one would you pick' or 'd
+ ebate' meme sounds to drive comments
 URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -292,21 +310,78 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rx8-vs-350z-track@spec-clash.vercel.app
-DTSTAMP:20261213T002720Z
+DTSTAMP:20261214T115750Z
 DTSTART:20261226T105200Z
 DTEND:20261226T110700Z
 SUMMARY:Post TikTok: Mazda RX-8 vs Nissan 350Z Track
 DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
  on:\n9\,000 rpm rotary vs a torquey 3.5 V6. Z had 152 Nm more\, the RX-8 
- was lighter and $11.5k cheaper. Rotary or V6? 👇\n#rx8 #350z #mazda #niss
- an #jdm #rotary #specclash\n\nSound ideas:\n- Search 'rotary brap' or '13
- B exhaust' for a real engine-note intro\n- Search 'tokyo drift' or 'eurob
- eat' for the mid-2000s JDM feel\n- Search 'phonk' and time the drop to th
- e torque reveal
+ was lighter and $11.5k cheaper. Rotary or V6? 👇\n#rx8 #350z #jdm #speccl
+ ash\n\nSound ideas:\n- Search 'rotary brap' or '13B exhaust' for a real e
+ ngine-note intro\n- Search 'tokyo drift' or 'eurobeat' for the mid-2000s 
+ JDM feel\n- Search 'phonk' and time the drop to the torque reveal
 URL:https://spec-clash.vercel.app/queue/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Post Mazda RX-8 vs Nissan 350Z Track in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hercules-6x6-vs-xlp-800-6x6@spec-clash.vercel.app
+DTSTAMP:20261214T115750Z
+DTSTART:20261228T095000Z
+DTEND:20261228T100500Z
+SUMMARY:Post TikTok: Rezvani Hercules 6x6 vs Brabus XLP 800 6x6
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\n1\,300 hp Demon-powered Gladiator vs an 800 hp G 63 pickup. Six whee
+ ls each. The Brabus costs more than double. Which six-wheeler are you tak
+ ing? 👇\n#6x6 #rezvani #brabus #specclash\n\nSound ideas:\n- Search 'supe
+ rcharger whine' or 'hellcat exhaust' for a real engine-note intro\n- Sear
+ ch 'epic trailer' or 'monster truck' for the big-truck feel\n- Search 'ph
+ onk' and time the drop to the power reveal
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Rezvani Hercules 6x6 vs Brabus XLP 800 6x6 in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:brabus-800-vs-amg-g63@spec-clash.vercel.app
+DTSTAMP:20261214T115750Z
+DTSTART:20261230T103500Z
+DTEND:20261230T105000Z
+SUMMARY:Post TikTok: Brabus 800 vs Mercedes-AMG G 63
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nSame G-Wagon\, same 4.0 twin-turbo V8. Brabus adds 158 kW and around
+  half a million bucks. Worth it or not? 👇\n#brabus #gwagon #amg #speccla
+ sh\n\nSound ideas:\n- Search 'G63 exhaust' or 'brabus exhaust' for a real
+  engine-note intro\n- Search 'luxury' or 'rich life' trending sounds\n- S
+ earch 'worth it' or 'is it worth it' meme sounds to drive comments
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post Brabus 800 vs Mercedes-AMG G 63 in 15 min
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:golf-gti-vs-wrx-ts-spec-b@spec-clash.vercel.app
+DTSTAMP:20261214T115750Z
+DTSTART:20270102T092000Z
+DTEND:20270102T093500Z
+SUMMARY:Post TikTok: VW Golf GTI vs Subaru WRX tS Spec B
+DESCRIPTION:Open the queue: https://spec-clash.vercel.app/queue/\n\nCapti
+ on:\nSixty grand of Christmas cash. German hot hatch or a manual AWD WRX?
+  $2\,300 apart and the GTI takes 5 of 6. Two pedals or three? 👇\n#golfgt
+ i #wrx #hothatch #specclash\n\nSound ideas:\n- Search 'boxer rumble' or '
+ WRX exhaust' for a real engine-note intro\n- Search 'summer drive' or 'ne
+ w year' trending sounds\n- Search 'phonk' and time the drop to the result
+URL:https://spec-clash.vercel.app/queue/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Post VW Golf GTI vs Subaru WRX tS Spec B in 15 min
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT

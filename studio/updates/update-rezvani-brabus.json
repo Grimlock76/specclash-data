@@ -1,0 +1,97 @@
+{
+  "handle": "@specclash05",
+  "colours": {
+    "Rezvani": "#2f7dff",
+    "Brabus": "#ff2b2b"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "eyebrow": "Spec-Clash update",
+      "make": "Rezvani",
+      "num": 1300,
+      "unit": "HP",
+      "sub": "In a six-wheeled ute.",
+      "take": "Two new makes just landed in the app"
+    },
+    {
+      "type": "makes",
+      "eyebrow": "New makes",
+      "a": "Rezvani",
+      "b": "Brabus",
+      "stat": "<b>22</b> models · <b>148</b> trim-years"
+    },
+    {
+      "type": "make",
+      "make": "Rezvani",
+      "stat": "<b>10</b> models · <b>98</b> trim-years",
+      "chips": [
+        "Tank",
+        "Vengeance",
+        "Hercules 6x6",
+        "Arsenal",
+        "Knight",
+        "Dune",
+        "Beast",
+        "Beast X",
+        "Beast Alpha",
+        "RR1"
+      ],
+      "take": "Armoured SUVs, a 6x6 ute and supercars"
+    },
+    {
+      "type": "make",
+      "make": "Brabus",
+      "stat": "<b>12</b> models · <b>50</b> trim-years",
+      "chips": [
+        "G 800",
+        "G 900 Rocket",
+        "XLP 800 6x6",
+        "P 900 Rocket",
+        "Rocket GTS",
+        "GT 1000",
+        "S-Class 1000",
+        "GLE 900",
+        "Urus 900",
+        "Cullinan 700",
+        "Ghost 700",
+        "Conti GT 900",
+        "911 Turbo S 820"
+      ],
+      "take": "Up to 1,000 PS. Even the S-Class."
+    },
+    {
+      "type": "list",
+      "eyebrow": "New body type",
+      "big": "6x6",
+      "sub": "Six-wheelers get their own category now.",
+      "rows": [
+        {
+          "make": "Rezvani",
+          "model": "Hercules 6x6",
+          "spec": "Up to 969 kW · 1,341 Nm"
+        },
+        {
+          "make": "Brabus",
+          "model": "XLP 800 6x6",
+          "spec": "588 kW · 1,000 Nm"
+        }
+      ],
+      "take": "These two clash soon 👀"
+    },
+    {
+      "type": "outro",
+      "eyebrow": "Compare them free",
+      "title": "Spec-Clash",
+      "sub": "Link in bio",
+      "cta": "Which one are you comparing first? 👇"
+    }
+  ],
+  "_sources": [
+    "Counts from src/data/supplement639.json (Rezvani: 10 models, 98 trim-years, 2015-2027) and supplement640.json (Brabus: 12 models, 50 trim-years, 2018-2026)",
+    "Hercules 6x6: 1,300 hp (969 kW) / 989 lb-ft (1,341 Nm) supercharged 7.0 V8 (CarScoops, Paul Tan, Motor Authority, Nov 2020)",
+    "Brabus XLP 800 6x6 Adventure: 588 kW / 1,000 Nm (brabus.com)",
+    "Brabus '1,000 PS': Rocket 1000 / GT Coupe 1000 / S-Class 1000 at 735 kW in the app data",
+    "6x6 body type: src/utils/bodyType.js"
+  ]
+}

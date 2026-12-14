@@ -1,0 +1,35 @@
+{
+  "makeA": "Rezvani",
+  "makeB": "Brabus",
+  "eyebrow": "6x6 Showdown · Six wheels each",
+  "a": "Hercules 6x6",
+  "b": "XLP 800 6x6",
+  "hook": "A Jeep Gladiator with a 1,300 hp Demon V8 vs a G 63 pickup with portal axles. Six wheels each.",
+  "cta": "Hercules or XLP? Pick your six-wheeler 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "7.0 s/c V8", "b": "4.0 TT V8", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "969 kW", "b": "588 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "1,341 Nm", "b": "1,000 Nm", "m": "high" },
+    { "g": "Engine room", "l": "Gearbox", "a": "8-spd auto (Ram TRX)", "b": "9-spd auto", "m": "none" },
+    { "g": "On the road", "l": "0-100 km/h", "a": "~4.6 s", "b": "5.8 s", "m": "low" },
+    { "g": "On the road", "l": "Top speed", "a": "Not published", "b": "210 km/h (limited)", "m": "none" },
+    { "g": "The wallet", "l": "Price range (converted to AUD)", "a": "~$680k–$820k", "b": "~$1.8M–$2.2M", "m": "none" }
+  ],
+  "stories": [
+    {
+      "t": "Monster vs masterpiece",
+      "a": "A stretched Gladiator with a third Dana 60 axle, Fox suspension and a Demon V8 bored to 7.0 litres. Military Edition adds armour and thermal night vision.",
+      "b": "A G 63 rebuilt in Bottrop on portal axles, with a carbon tray, a 4.5-tonne winch and 22-inch Monoblocks. Brabus builds every one to order.",
+      "take": "Hercules has the numbers. The Brabus costs more than double."
+    }
+  ],
+  "_sources": [
+    "Rezvani Hercules 6x6: 7.0 supercharged V8 (Demon-based), 1,300 hp (969 kW) and 989 lb-ft (1,341 Nm), ZF 8-speed from the Ram TRX (CarScoops, Paul Tan, Motor Authority, The Drive, Nov 2020)",
+    "Hercules price: US$225,000 base + US$249,000 for the 1,300 hp V8 (Motor1, Motor Illustrated, Gear Patrol); Military Edition from US$325,000 (CarBuzz) -> US$474k-US$574k with the 1,300 hp engine, ~A$680k-A$820k at ~1.43 AUD/USD",
+    "Hercules 0-100 and top speed are not published by Rezvani; 0-100 is the app's ~ estimate",
+    "Brabus XLP 800 6x6 Adventure, brabus.com: 3,982 cc twin-turbo V8, 588 kW, 1,000 Nm (electronically limited), 0-100 5.8 s, 210 km/h limited for the all-terrain tyres, 9-speed auto (WhichCar)",
+    "XLP price: brabus.com cars-for-sale EUR 1,101,084 net (W463A) to EUR 1,333,775 gross (W465) -> ~A$1.8M-A$2.2M at ~1.65 AUD/EUR",
+    "Military Edition kit (FLIR thermal night vision, armour): duPont Registry"
+  ]
+}

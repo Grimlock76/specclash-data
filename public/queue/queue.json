@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:28:23.983Z",
+  "updated": "2026-12-14T11:57:50.672Z",
   "posts": [
     {
       "slug": "tasman-xpro-vs-ranger-wildtrak",
@@ -256,9 +256,6 @@
       "hashtags": [
         "#ranger",
         "#hilux",
-        "#ford",
-        "#toyota",
-        "#ute",
         "#4x4australia",
         "#specclash"
       ],
@@ -276,6 +273,31 @@
       ]
     },
     {
+      "slug": "update-rezvani-brabus",
+      "title": "Update: Rezvani + Brabus added",
+      "post_at": "2026-12-16T18:05:00+08:00",
+      "caption": "Two new makes just dropped 🔥 Rezvani and Brabus are in Spec-Clash: 22 models, a 1,300 hp six-wheeler and a brand new 6x6 category. Which one are you comparing first? 👇",
+      "hashtags": [
+        "#specclash",
+        "#brabus",
+        "#rezvani",
+        "#carsoftiktok"
+      ],
+      "sounds": [
+        "Search 'phonk' and time the drop to the 1,300 HP count-up",
+        "Search 'new update' or 'just dropped' trending sounds",
+        "Search 'V8 supercharger whine' for a real engine-note intro"
+      ],
+      "video": "/queue/update-rezvani-brabus.mp4",
+      "sources": [
+        "Counts from src/data/supplement639.json (Rezvani: 10 models, 98 trim-years, 2015-2027) and supplement640.json (Brabus: 12 models, 50 trim-years, 2018-2026)",
+        "Hercules 6x6: 1,300 hp (969 kW) / 989 lb-ft (1,341 Nm) supercharged 7.0 V8 (CarScoops, Paul Tan, Motor Authority, Nov 2020)",
+        "Brabus XLP 800 6x6 Adventure: 588 kW / 1,000 Nm (brabus.com)",
+        "Brabus '1,000 PS': Rocket 1000 / GT Coupe 1000 / S-Class 1000 at 735 kW in the app data",
+        "6x6 body type: src/utils/bodyType.js"
+      ]
+    },
+    {
       "slug": "ioniq-5-n-vs-ev6-gt",
       "title": "Hyundai IONIQ 5 N vs Kia EV6 GT",
       "post_at": "2026-12-17T17:30:00+08:00",
@@ -283,10 +305,7 @@
       "hashtags": [
         "#ioniq5n",
         "#ev6gt",
-        "#hyundai",
-        "#kia",
         "#electriccar",
-        "#carsoftiktok",
         "#specclash"
       ],
       "sounds": [
@@ -313,10 +332,7 @@
       "hashtags": [
         "#commodore",
         "#falcon",
-        "#xr8",
-        "#vxss",
         "#holdenvsford",
-        "#aussiemuscle",
         "#specclash"
       ],
       "sounds": [
@@ -339,10 +355,7 @@
       "hashtags": [
         "#commodore",
         "#falcon",
-        "#xr8",
-        "#ssvredline",
         "#holdenvsford",
-        "#aussiemuscle",
         "#specclash"
       ],
       "sounds": [
@@ -366,10 +379,7 @@
       "hashtags": [
         "#kluger",
         "#sorento",
-        "#toyota",
-        "#kia",
         "#familysuv",
-        "#hybrid",
         "#specclash"
       ],
       "sounds": [
@@ -395,10 +405,7 @@
       "hashtags": [
         "#rx8",
         "#350z",
-        "#mazda",
-        "#nissan",
         "#jdm",
-        "#rotary",
         "#specclash"
       ],
       "sounds": [
@@ -413,6 +420,78 @@
         "CarsGuide 2004 350Z Track (6-speed manual) https://www.carsguide.com.au/nissan/350z/price/2004/track : confirms 206 kW / 363 Nm, 2 seats",
         "Model years differ (RX-8 2004, 350Z 2005) because carsales shows no 2004 350Z price when new",
         "0-100 dropped: carsales lists 6.2 s for the RX-8 but nothing for the 350Z"
+      ]
+    },
+    {
+      "slug": "hercules-6x6-vs-xlp-800-6x6",
+      "title": "Rezvani Hercules 6x6 vs Brabus XLP 800 6x6",
+      "post_at": "2026-12-28T17:50:00+08:00",
+      "caption": "1,300 hp Demon-powered Gladiator vs an 800 hp G 63 pickup. Six wheels each. The Brabus costs more than double. Which six-wheeler are you taking? 👇",
+      "hashtags": [
+        "#6x6",
+        "#rezvani",
+        "#brabus",
+        "#specclash"
+      ],
+      "sounds": [
+        "Search 'supercharger whine' or 'hellcat exhaust' for a real engine-note intro",
+        "Search 'epic trailer' or 'monster truck' for the big-truck feel",
+        "Search 'phonk' and time the drop to the power reveal"
+      ],
+      "video": "/queue/hercules-6x6-vs-xlp-800-6x6.mp4",
+      "sources": [
+        "Rezvani Hercules 6x6: 7.0 supercharged V8 (Demon-based), 1,300 hp (969 kW) and 989 lb-ft (1,341 Nm), ZF 8-speed from the Ram TRX (CarScoops, Paul Tan, Motor Authority, The Drive, Nov 2020)",
+        "Hercules price: US$225,000 base + US$249,000 for the 1,300 hp V8 (Motor1, Motor Illustrated, Gear Patrol); Military Edition from US$325,000 (CarBuzz) -> US$474k-US$574k with the 1,300 hp engine, ~A$680k-A$820k at ~1.43 AUD/USD",
+        "Hercules 0-100 and top speed are not published by Rezvani; 0-100 is the app's ~ estimate",
+        "Brabus XLP 800 6x6 Adventure, brabus.com: 3,982 cc twin-turbo V8, 588 kW, 1,000 Nm (electronically limited), 0-100 5.8 s, 210 km/h limited for the all-terrain tyres, 9-speed auto (WhichCar)",
+        "XLP price: brabus.com cars-for-sale EUR 1,101,084 net (W463A) to EUR 1,333,775 gross (W465) -> ~A$1.8M-A$2.2M at ~1.65 AUD/EUR",
+        "Military Edition kit (FLIR thermal night vision, armour): duPont Registry"
+      ]
+    },
+    {
+      "slug": "brabus-800-vs-amg-g63",
+      "title": "Brabus 800 vs Mercedes-AMG G 63",
+      "post_at": "2026-12-30T18:35:00+08:00",
+      "caption": "Same G-Wagon, same 4.0 twin-turbo V8. Brabus adds 158 kW and around half a million bucks. Worth it or not? 👇",
+      "hashtags": [
+        "#brabus",
+        "#gwagon",
+        "#amg",
+        "#specclash"
+      ],
+      "sounds": [
+        "Search 'G63 exhaust' or 'brabus exhaust' for a real engine-note intro",
+        "Search 'luxury' or 'rich life' trending sounds",
+        "Search 'worth it' or 'is it worth it' meme sounds to drive comments"
+      ],
+      "video": "/queue/brabus-800-vs-amg-g63.mp4",
+      "sources": [
+        "Brabus 800 (W465 G 63), brabus.com (800 Superblack / Deep Red / Deep Blue pages): 3,982 cc twin-turbo V8, 588 kW, 1,000 Nm (electronically regulated), 0-100 4.0 s, 240 km/h limited, 9-speed SPEEDSHIFT TCT",
+        "Brabus 800 price: no list price (built to order); ~A$840k-A$1M from Brabus cars-for-sale listings EUR 506,298 net to EUR 602,494 gross at ~1.65 AUD/EUR (same range as the Brabus 800 vs Vengeance post)",
+        "Mercedes-AMG G 63 W465 (2025, AU): $368,400 before on-roads (Carsales editorial 20 Nov 2024, WhichCar, CarExpert); 430 kW / 850 Nm plus 15 kW / 200 Nm ISG; 0-100 4.4 s (4.3 s with optional AMG Performance Package); 220 km/h (240 with the package) per Carsales spec page and CarExpert; 3,500 kg braked towing (CarExpert)"
+      ]
+    },
+    {
+      "slug": "golf-gti-vs-wrx-ts-spec-b",
+      "title": "VW Golf GTI vs Subaru WRX tS Spec B",
+      "post_at": "2027-01-02T17:20:00+08:00",
+      "caption": "Sixty grand of Christmas cash. German hot hatch or a manual AWD WRX? $2,300 apart and the GTI takes 5 of 6. Two pedals or three? 👇",
+      "hashtags": [
+        "#golfgti",
+        "#wrx",
+        "#hothatch",
+        "#specclash"
+      ],
+      "sounds": [
+        "Search 'boxer rumble' or 'WRX exhaust' for a real engine-note intro",
+        "Search 'summer drive' or 'new year' trending sounds",
+        "Search 'phonk' and time the drop to the result"
+      ],
+      "video": "/queue/golf-gti-vs-wrx-ts-spec-b.mp4",
+      "sources": [
+        "carsales 'Volkswagen Golf 2026 overview' (GTI 8.5 MY26, 7-speed DSG) https://www.carsales.com.au/research/volkswagen/golf/2026/gti : $59,890 when new, 195 kW @ 6500, 370 Nm @ 1600-4500, 0-100 5.9 s, 7.2 L/100km combined, tare 1,448 kg (carsales also lists kerb 1,435 kg)",
+        "carsales 'Subaru WRX 2026 overview' (tS Spec B VB manual AWD MY26) https://www.carsales.com.au/research/subaru/wrx/2026/ts-spec-b/ : $62,190 when new, 202 kW @ 5600, 350 Nm @ 2000-5200, 0-100 6 s, 10.4 L/100km combined (spec table; overview text says 9.9 for manuals), tare 1,522 kg (kerb 1,562)",
+        "Weight compared as tare for both"
       ]
     }
   ]

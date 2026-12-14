@@ -1,0 +1,31 @@
+{
+  "makeA": "Brabus",
+  "makeB": "Mercedes-AMG",
+  "eyebrow": "Is the tuner worth it? · W465 G 63",
+  "a": "Brabus 800",
+  "b": "AMG G 63",
+  "hook": "Same G-Wagon, same 4.0 twin-turbo V8. Brabus adds 158 kW and around half a million dollars.",
+  "cta": "Brabus or stock G? Worth it or not? 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "4.0 TT V8 (Brabus turbos)", "b": "4.0 TT V8 + 48V", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "588 kW", "b": "430 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "1,000 Nm", "b": "850 Nm", "m": "high" },
+    { "g": "On the road", "l": "0-100 km/h", "a": "4.0 s", "b": "4.4 s", "m": "low" },
+    { "g": "On the road", "l": "Top speed", "a": "240 km/h", "b": "220 km/h", "m": "high" },
+    { "g": "The wallet", "l": "Price (AUD)", "a": "~$840,000+", "b": "$368,400", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Worth the extra?",
+      "a": "Bottrop swaps in its own turbos and tune, a valve exhaust, Widestar body and a hand-made Masterpiece interior. Built to order.",
+      "b": "The factory G 63 already runs 100 in 4.4 with a 48V boost, tows 3.5 tonnes and has a dealer down the road.",
+      "take": "Brabus wins on paper. The G 63 is the one you can actually buy here."
+    }
+  ],
+  "_sources": [
+    "Brabus 800 (W465 G 63), brabus.com (800 Superblack / Deep Red / Deep Blue pages): 3,982 cc twin-turbo V8, 588 kW, 1,000 Nm (electronically regulated), 0-100 4.0 s, 240 km/h limited, 9-speed SPEEDSHIFT TCT",
+    "Brabus 800 price: no list price (built to order); ~A$840k-A$1M from Brabus cars-for-sale listings EUR 506,298 net to EUR 602,494 gross at ~1.65 AUD/EUR (same range as the Brabus 800 vs Vengeance post)",
+    "Mercedes-AMG G 63 W465 (2025, AU): $368,400 before on-roads (Carsales editorial 20 Nov 2024, WhichCar, CarExpert); 430 kW / 850 Nm plus 15 kW / 200 Nm ISG; 0-100 4.4 s (4.3 s with optional AMG Performance Package); 220 km/h (240 with the package) per Carsales spec page and CarExpert; 3,500 kg braked towing (CarExpert)"
+  ]
+}

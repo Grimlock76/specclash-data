@@ -34,7 +34,12 @@ for (const p of posts) {
   const src = path.join(OUT, `${p.slug}.mp4`)
   if (!fs.existsSync(src)) {
     console.log(`rendering ${p.slug}…`)
-    const r = spawnSync('node', ['scripts/render-studio-video.mjs', `studio/matchups/${p.slug}.json`, src], { cwd: ROOT, stdio: 'inherit' })
+    // "what we've added" update videos live in studio/updates/, matchups in studio/matchups/
+    const upd = path.join(ROOT, 'studio/updates', `${p.slug}.json`)
+    const args = fs.existsSync(upd)
+      ? ['scripts/render-update-video.mjs', upd, src]
+      : ['scripts/render-studio-video.mjs', `studio/matchups/${p.slug}.json`, src]
+    const r = spawnSync('node', args, { cwd: ROOT, stdio: 'inherit' })
     if (r.status) process.exit(r.status)
   }
   fs.copyFileSync(src, path.join(V, `${p.slug}.mp4`))
@@ -47,7 +52,8 @@ for (const f of fs.readdirSync(V)) if (f.endsWith('.mp4') && !keep.has(f)) fs.rm
 for (const f of fs.readdirSync(Q)) if (f.endsWith('.mp4')) fs.rmSync(path.join(Q, f))
 
 const queue = posts.map(p => {
-  const m = JSON.parse(fs.readFileSync(path.join(ROOT, 'studio/matchups', `${p.slug}.json`), 'utf8'))
+  const mf = ['matchups', 'updates'].map(d => path.join(ROOT, 'studio', d, `${p.slug}.json`)).find(fs.existsSync)
+  const m = JSON.parse(fs.readFileSync(mf, 'utf8'))
   // placeholder path; the deploy build swaps in the Blob URL
   return { ...p, video: `/queue/${p.slug}.mp4`, sources: m._sources || [] }
 })

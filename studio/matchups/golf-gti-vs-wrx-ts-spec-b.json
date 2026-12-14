@@ -1,0 +1,33 @@
+{
+  "makeA": "Volkswagen",
+  "makeB": "Subaru",
+  "eyebrow": "Christmas Cash Battle · MY26",
+  "a": "Golf GTI",
+  "b": "WRX tS Spec B",
+  "hook": "Sixty grand to spend. German hot hatch or a manual AWD WRX? They're only $2,300 apart.",
+  "cta": "GTI or WRX? Spend the Christmas cash 👇",
+  "handle": "@specclash05",
+  "specs": [
+    { "g": "Engine room", "l": "Engine", "a": "2.0 turbo 4", "b": "2.4 turbo boxer 4", "m": "none" },
+    { "g": "Engine room", "l": "Power", "a": "195 kW", "b": "202 kW", "m": "high" },
+    { "g": "Engine room", "l": "Torque", "a": "370 Nm", "b": "350 Nm", "m": "high" },
+    { "g": "Engine room", "l": "Gearbox · drive", "a": "7-spd DSG · FWD", "b": "6-spd manual · AWD", "m": "none" },
+    { "g": "On the road", "l": "0-100 km/h", "a": "5.9 s", "b": "6.0 s", "m": "low" },
+    { "g": "On the road", "l": "Weight (tare)", "a": "1,448 kg", "b": "1,522 kg", "m": "low" },
+    { "g": "The wallet", "l": "Fuel combined (L/100km)", "a": "7.2", "b": "10.4", "m": "low" },
+    { "g": "The wallet", "l": "Price new", "a": "$59,890", "b": "$62,190", "m": "low" }
+  ],
+  "stories": [
+    {
+      "t": "Two pedals or three",
+      "a": "The Mk8.5 GTI gets 195 kW from the EA888, a 7-speed DSG and front drive. Lighter, quicker to 100 and far easier on fuel.",
+      "b": "Turbo boxer, symmetrical AWD and a six-speed manual. A touch more power, and the only one here you row yourself.",
+      "take": "GTI wins the spec sheet. WRX is the one with three pedals."
+    }
+  ],
+  "_sources": [
+    "carsales 'Volkswagen Golf 2026 overview' (GTI 8.5 MY26, 7-speed DSG) https://www.carsales.com.au/research/volkswagen/golf/2026/gti : $59,890 when new, 195 kW @ 6500, 370 Nm @ 1600-4500, 0-100 5.9 s, 7.2 L/100km combined, tare 1,448 kg (carsales also lists kerb 1,435 kg)",
+    "carsales 'Subaru WRX 2026 overview' (tS Spec B VB manual AWD MY26) https://www.carsales.com.au/research/subaru/wrx/2026/ts-spec-b/ : $62,190 when new, 202 kW @ 5600, 350 Nm @ 2000-5200, 0-100 6 s, 10.4 L/100km combined (spec table; overview text says 9.9 for manuals), tare 1,522 kg (kerb 1,562)",
+    "Weight compared as tare for both"
+  ]
+}
